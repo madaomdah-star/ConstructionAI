@@ -9,7 +9,14 @@ from app.schemas.geometry import BoundingBox
 
 
 class DetectedMember(BaseModel):
-    """A structural member identified on the drawing."""
+    """A structural member identified on the drawing.
+
+    ``span_length_mm``/``width_mm``/``depth_mm`` are real-world millimetres
+    populated by the geometry engine after scale conversion: ``span_length_mm``
+    is the dimension bars run along or repeat along (beam length, column
+    height, wall length); ``width_mm``/``depth_mm`` are the cross-section used
+    for cover and closed-link perimeter calculations.
+    """
 
     member_id: str
     member_type: MemberType = MemberType.UNKNOWN
@@ -17,6 +24,9 @@ class DetectedMember(BaseModel):
     bbox: BoundingBox | None = None
     page_index: int = 0
     confidence: float = 0.0
+    span_length_mm: float | None = None
+    width_mm: float | None = None
+    depth_mm: float | None = None
 
 
 class ReinforcementSpec(BaseModel):
@@ -40,6 +50,9 @@ class ReinforcementSpec(BaseModel):
     length_mm: float | None = Field(default=None, description="Bar length if directly dimensioned.")
     page_index: int = 0
     confidence: float = 0.0
+    source_bbox: BoundingBox | None = Field(
+        default=None, description="Origin text-span bbox; used for dedupe/merge, not engineering meaning."
+    )
 
     @property
     def is_spacing_based(self) -> bool:

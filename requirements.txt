@@ -1,23 +1,23 @@
 # ---- Web framework ----
 fastapi==0.139.0
 uvicorn[standard]==0.51.0
-python-multipart==0.0.20        # required for FastAPI file uploads
+python-multipart==0.0.32        # required for FastAPI file uploads
 pydantic==2.13.4
 pydantic-settings==2.14.2
 python-dotenv==1.2.2
 
 # ---- PDF / drawing analysis ----
-pymupdf==1.26.4                 # `fitz` — vector + text + raster PDF extraction
-numpy==2.3.4
-pillow==11.4.0
+pymupdf==1.28.0                 # `fitz` — vector + text + raster PDF extraction
+numpy==2.5.1
+pillow==12.3.0
 
 # ---- Reporting / export ----
 openpyxl==3.1.5                 # Excel export
-reportlab==4.2.5                # PDF export
+reportlab==5.0.0                # PDF export
 
 # ---- Testing ----
-pytest==8.5.0
-pytest-asyncio==1.2.0
+pytest==9.1.1
+pytest-asyncio==1.4.0
 httpx==0.28.1                   # FastAPI TestClient transport
 
 # ---- Optional AI extras (uncomment to enable; not required for core pipeline) ----
