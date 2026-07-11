@@ -1,0 +1,43 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+
+# ---- Node / frontend ----
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ---- Runtime storage (generated at runtime, never committed) ----
+uploads/
+outputs/
+cache/
+models/
+logs/
+data/*.db
+*.sqlite
+*.sqlite3
+
+# ---- Local env & secrets ----
+.env
+.env.local
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Reference archives (not source) ----
+*.zip
