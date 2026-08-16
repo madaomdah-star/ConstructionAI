@@ -1,0 +1,51 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: docker/backend.Dockerfile
+    container_name: construction_ai_backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+      - ./datasets:/app/datasets
+    environment:
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      - REVIT_MCP_URL=http://host.docker.internal:8027 # Routed to Windows Host
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - CLAUDE_API_KEY=${CLAUDE_API_KEY}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: always
+    depends_on:
+      - vector_db
+
+  open-webui:
+    image: ghcr.io/open-webui/open-webui:main
+    container_name: open_webui_interface
+    ports:
+      - "8080:8080"
+    volumes:
+      - open-webui:/app/backend/data
+    environment:
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      - OPENAI_API_BASE_URL=http://backend:8000/v1 # Routes WebUI queries through our Core
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: always
+
+  vector_db:
+    image: qdrant/qdrant:latest
+    container_name: structural_memory_db
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    restart: always
+
+volumes:
+  open-webui:
+  qdrant_data:

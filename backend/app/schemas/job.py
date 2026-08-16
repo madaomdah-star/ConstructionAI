@@ -52,6 +52,7 @@ class JobResultsResponse(BaseModel):
     members: list[DetectedMember] = Field(default_factory=list)
     reinforcement: list[ReinforcementSpec] = Field(default_factory=list)
     report: AnalysisReport | None = None
+    preview_pages: int = Field(default=0, description="Number of rendered preview pages available.")
 
 
 class JobBBSResponse(BaseModel):

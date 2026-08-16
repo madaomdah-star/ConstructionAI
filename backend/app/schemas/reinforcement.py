@@ -47,6 +47,12 @@ class ReinforcementSpec(BaseModel):
     bend_shape: BendShape = BendShape.UNKNOWN
     has_hook: bool = False
     is_lap: bool = False
+    each_way: bool = Field(
+        default=False, description="Callout marked E.W./both ways (bars repeat in both plan directions)."
+    )
+    top_and_bottom: bool = Field(
+        default=False, description="Callout marked T&B / each face (bars occur in two layers/faces)."
+    )
     length_mm: float | None = Field(default=None, description="Bar length if directly dimensioned.")
     page_index: int = 0
     confidence: float = 0.0

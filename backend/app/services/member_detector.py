@@ -33,6 +33,10 @@ _LABEL_PATTERNS: dict[MemberType, re.Pattern[str]] = {
 _MAX_LABEL_TO_RECT_DISTANCE = 200.0  # drawing units (pt)
 _ENDPOINT_EPSILON = 0.75
 
+# A rectangle enclosing more than this many member tags is a border, viewport
+# or detail frame, not a single member's footprint.
+_MAX_LABELS_INSIDE_RECT = 2
+
 
 class MemberDetector:
     """Detects structural members on a parsed drawing."""
@@ -42,9 +46,15 @@ class MemberDetector:
         id_counter = _counter(1)
 
         for page in drawing.pages:
-            rectangles = self._find_rectangles(page.lines)
+            labels = self._match_labels(page)
+            label_centers = [span.center for _, span in labels]
+            rectangles = [
+                rect
+                for rect in self._find_rectangles(page.lines)
+                if sum(rect.contains(center) for center in label_centers) <= _MAX_LABELS_INSIDE_RECT
+            ]
             used_rects: set[int] = set()
-            for member_type, span in self._match_labels(page):
+            for member_type, span in labels:
                 rect = self._nearest_rectangle(span, rectangles, used_rects)
                 confidence = 0.9 if rect is not None else 0.5
                 members.append(

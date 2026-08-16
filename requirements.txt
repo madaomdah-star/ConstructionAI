@@ -1,6 +1,7 @@
 # ---- Web framework ----
 fastapi==0.139.0
 uvicorn[standard]==0.51.0
+gunicorn==23.0.0
 python-multipart==0.0.32        # required for FastAPI file uploads
 pydantic==2.13.4
 pydantic-settings==2.14.2
@@ -10,6 +11,7 @@ python-dotenv==1.2.2
 pymupdf==1.28.0                 # `fitz` — vector + text + raster PDF extraction
 numpy==2.5.1
 pillow==12.3.0
+ezdxf==1.4.4                    # DXF parsing (+ DWG via ODA File Converter add-on)
 
 # ---- Reporting / export ----
 openpyxl==3.1.5                 # Excel export
@@ -18,7 +20,12 @@ reportlab==5.0.0                # PDF export
 # ---- Testing ----
 pytest==9.1.1
 pytest-asyncio==1.4.0
+pytest-cov==5.0.0
+ruff==0.12.0
 httpx==0.28.1                   # FastAPI TestClient transport
+
+# ---- AI connectors ----
+openai>=1.0.0
 
 # ---- Optional AI extras (uncomment to enable; not required for core pipeline) ----
 # pytesseract==0.3.13           # OCR fallback (needs the Tesseract binary on host)

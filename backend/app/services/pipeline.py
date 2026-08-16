@@ -15,13 +15,16 @@ from pathlib import Path
 from app.core.config import Settings, get_settings
 from app.core.exceptions import ConstructionAIError
 from app.core.logging import get_logger
+from app.boq.engine import BOQEngine
+from app.formwork.engine import FormworkEngine
 from app.schemas.enums import JobStatus
 from app.services.bbs_engine import BBSEngine
+from app.services.drawing_parser import DrawingParser
 from app.services.engineering_rules import EngineeringRulesEngine
 from app.services.geometry_engine import GeometryEngine
 from app.services.job_manager import JobManager
 from app.services.member_detector import MemberDetector
-from app.services.pdf_parser import PDFParser
+from app.services.preview_service import PreviewService
 from app.services.reinforcement_extractor import ReinforcementExtractor
 from app.services.report_engine import ReportEngine
 
@@ -33,13 +36,16 @@ class AnalysisPipeline:
 
     def __init__(self, settings: Settings | None = None) -> None:
         self.settings = settings or get_settings()
-        self.pdf_parser = PDFParser(self.settings)
+        self.drawing_parser = DrawingParser(self.settings)
         self.member_detector = MemberDetector()
         self.reinforcement_extractor = ReinforcementExtractor()
         self.geometry_engine = GeometryEngine()
         self.rules_engine = EngineeringRulesEngine(self.settings)
         self.bbs_engine = BBSEngine(self.settings)
         self.report_engine = ReportEngine()
+        self.formwork_engine = FormworkEngine(self.settings)
+        self.boq_engine = BOQEngine(self.settings)
+        self.preview_service = PreviewService(self.settings)
 
     async def run(
         self, job_id: str, file_path: Path, job_manager: JobManager, *, force_ocr: bool = False
@@ -47,7 +53,7 @@ class AnalysisPipeline:
         """Execute the pipeline for *job_id*, persisting progress as it goes."""
         try:
             await job_manager.update(job_id, status=JobStatus.PROCESSING, stage="parsing", progress=0.05)
-            drawing = await _run_blocking(self.pdf_parser.parse, file_path, force_ocr=force_ocr)
+            drawing = await _run_blocking(self.drawing_parser.parse, file_path, force_ocr=force_ocr)
 
             await job_manager.update(job_id, stage="detecting_members", progress=0.25)
             members = await _run_blocking(self.member_detector.detect, drawing)
@@ -66,9 +72,28 @@ class AnalysisPipeline:
             await job_manager.update(job_id, stage="generating_bbs", progress=0.85)
             schedule, unresolved = self.bbs_engine.generate(job_id, specs, members)
 
-            await job_manager.update(job_id, stage="building_reports", progress=0.95)
+            await job_manager.update(job_id, stage="building_reports", progress=0.88)
             report = self.report_engine.build(
                 job_id, schedule, unresolved, members, specs, rule_findings, geometry_findings
+            )
+
+            await job_manager.update(job_id, stage="formwork_takeoff", progress=0.9)
+            wood_takeoff, steel_takeoff = await _run_blocking(
+                self.formwork_engine.run, job_id, members
+            )
+
+            await job_manager.update(job_id, stage="building_boq", progress=0.92)
+            boq = await _run_blocking(
+                self.boq_engine.generate,
+                job_id,
+                bbs=schedule,
+                formwork=wood_takeoff,
+                steel_formwork=steel_takeoff,
+            )
+
+            await job_manager.update(job_id, stage="rendering_preview", progress=0.95)
+            preview_pages = await _run_blocking(
+                self.preview_service.generate, job_id, file_path, drawing, members, specs
             )
 
             await job_manager.update(
@@ -81,6 +106,10 @@ class AnalysisPipeline:
                 reinforcement=specs,
                 bbs=schedule,
                 report=report,
+                formwork=wood_takeoff,
+                steel_formwork=steel_takeoff,
+                boq=boq,
+                preview_pages=preview_pages,
             )
             logger.info("Job %s completed successfully", job_id)
         except ConstructionAIError as exc:

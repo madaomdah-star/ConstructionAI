@@ -1,0 +1,82 @@
+image: python:3.11-slim
+
+stages:
+  - lint
+  - test
+  - build
+  - publish
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+  PYTHONPATH: "$CI_PROJECT_DIR/backend"
+  PYTEST_ADDOPTS: "-ra"
+
+default:
+  before_script:
+    - python -m pip install --upgrade pip
+    - pip install -r requirements.txt
+
+cache:
+  paths:
+    - .cache/pip/
+
+lint:
+  stage: lint
+  script:
+    - ruff check backend app.py tests
+
+unit_tests:
+  stage: test
+  script:
+    - pytest -q
+  artifacts:
+    when: always
+    paths:
+      - .pytest_cache/
+      - logs/
+
+coverage:
+  stage: test
+  script:
+    - mkdir -p reports
+    - pytest --cov=backend --cov-report=term-missing --cov-report=xml:reports/coverage.xml --junitxml=reports/pytest.xml -q
+  artifacts:
+    when: always
+    paths:
+      - reports/coverage.xml
+      - reports/pytest.xml
+      - .pytest_cache/
+
+build_image:
+  stage: build
+  image: docker:24.1
+  services:
+    - docker:dind
+  variables:
+    DOCKER_HOST: tcp://docker:2376
+    DOCKER_TLS_CERTDIR: ""
+  script:
+    - docker build -t "$CI_REGISTRY_IMAGE:$CI_COMMIT_SHA" .
+  needs:
+    - job: lint
+    - job: unit_tests
+    - job: coverage
+
+publish_image:
+  stage: publish
+  image: docker:24.1
+  services:
+    - docker:dind
+  variables:
+    DOCKER_HOST: tcp://docker:2376
+    DOCKER_TLS_CERTDIR: ""
+  script:
+    - echo "$CI_REGISTRY_PASSWORD" | docker login -u "$CI_REGISTRY_USER" --password-stdin "$CI_REGISTRY"
+    - docker tag "$CI_REGISTRY_IMAGE:$CI_COMMIT_SHA" "$CI_REGISTRY_IMAGE:latest"
+    - docker push "$CI_REGISTRY_IMAGE:$CI_COMMIT_SHA"
+    - docker push "$CI_REGISTRY_IMAGE:latest"
+  needs:
+    - job: build_image
+  only:
+    - main
+    - master

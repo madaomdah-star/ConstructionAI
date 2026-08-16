@@ -1,12 +1,14 @@
 {
-  "version": "0.0.1",
+  "version": "0.2.0",
   "configurations": [
     {
       "name": "backend-api",
-      "runtimeExecutable": ".venv/Scripts/python.exe",
-      "runtimeArgs": [
-        "-m",
-        "uvicorn",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "cwd": "${workspaceFolder}",
+      "python": ".venv/Scripts/python.exe",
+      "args": [
         "app.main:app",
         "--app-dir",
         "backend",
@@ -16,7 +18,8 @@
         "--port",
         "8000"
       ],
-      "port": 8000
+      "jinja": true,
+      "justMyCode": true
     }
   ]
 }

@@ -1,6 +1,18 @@
 # ConstructionAI
 
-AI structural drawing analysis and automatic Bar Bending Schedule (BBS) generator. Reads structural PDF drawings, extracts reinforcement information the way a structural engineer would read it (not raw OCR), validates it against detailing rules, and produces a fabrication-ready BBS, quantity takeoff, and reports.
+AI structural drawing analysis and construction quantity platform. Reads structural PDF drawings, extracts reinforcement the way a structural engineer would read it (not raw OCR), validates it against detailing rules, and produces a fabrication-ready BBS **plus** wood & steel formwork design and takeoff, a priced Bill of Quantities, interim payment certificates, and 3D drawings — with exports and reports.
+
+## Engineering engines
+
+| Engine | Module | Output |
+|---|---|---|
+| Reinforcement / BBS | `services/bbs_engine.py` | Bar Bending Schedule (shape code, cutting length, weight) |
+| Wood formwork | `formwork/wood_engine.py` | Plywood sheets, H20 timber, props + ACI 347 design checks |
+| Steel formwork | `formwork/steel_engine.py` | Walers, soldiers, tie rods, wing nuts, scaffolding + rental takeoff |
+| BOQ | `boq/engine.py` | Priced bill of quantities (concrete, steel, formwork) |
+| IPC / Payments | `boq/ipc_engine.py` | Interim payment certificate with retention, variations, net payable |
+| 3D drawings | `drawings/` | Isometric SVG/HTML + glTF 2.0 (rebar / formwork / combined) |
+| Reports | `reports/engine.py` | Multi-sheet Excel + PDF deliverables |
 
 ## Status
 
@@ -64,7 +76,15 @@ Configuration is via environment variables — copy `.env.example` to `.env` and
 | GET | `/api/status/{job_id}` | Poll job progress/stage |
 | GET | `/api/results/{job_id}` | Members, reinforcement specs, full report |
 | GET | `/api/bbs/{job_id}` | The generated Bar Bending Schedule |
+| GET | `/api/formwork/{job_id}` | Wood + steel formwork takeoff & design |
+| GET | `/api/boq/{job_id}` | Priced bill of quantities |
+| GET | `/api/reports/{job_id}` | All engineering outputs in one response |
+| GET | `/api/3d/{job_id}?subject=rebar\|formwork\|combined` | Isometric 3D drawing (HTML) |
+| GET | `/api/3d/{job_id}/gltf?subject=...` | glTF 2.0 model |
 | GET | `/api/download/{job_id}?format=json\|csv\|excel\|pdf` | Export the BBS |
+| GET | `/api/download/{job_id}/formwork` | Formwork takeoff (Excel) |
+| GET | `/api/download/{job_id}/boq?format=excel\|pdf` | BOQ export |
+| POST | `/api/ipc/{job_id}` | Generate interim payment certificate (PDF) |
 
 ## Tests
 

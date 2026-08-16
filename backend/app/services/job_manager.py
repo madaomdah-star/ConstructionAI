@@ -18,9 +18,12 @@ from app.core.config import Settings, get_settings
 from app.core.exceptions import NotFoundError
 from app.core.logging import get_logger
 from app.schemas.bbs import BarBendingSchedule
+from app.schemas.boq import BOQ
 from app.schemas.enums import JobStatus
+from app.schemas.formwork import FormworkTakeoff
 from app.schemas.report import AnalysisReport
 from app.schemas.reinforcement import DetectedMember, ReinforcementSpec
+from app.schemas.steel_formwork import SteelFormworkTakeoff
 
 logger = get_logger(__name__)
 
@@ -40,6 +43,10 @@ class JobRecord(BaseModel):
     reinforcement: list[ReinforcementSpec] = Field(default_factory=list)
     bbs: BarBendingSchedule | None = None
     report: AnalysisReport | None = None
+    formwork: FormworkTakeoff | None = None
+    steel_formwork: SteelFormworkTakeoff | None = None
+    boq: BOQ | None = None
+    preview_pages: int = 0
 
 
 class JobManager:

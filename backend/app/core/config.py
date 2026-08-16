@@ -53,7 +53,11 @@ class Settings(BaseSettings):
 
     # --- Upload limits ---
     max_upload_mb: int = 100
-    allowed_extensions: str = ".pdf"
+    allowed_extensions: str = ".pdf,.dxf,.dwg"
+
+    # --- CAD (DWG conversion) ---
+    # Path to the ODA File Converter executable; empty = auto-detect on PATH.
+    oda_file_converter: str = ""
 
     # --- OCR (optional) ---
     ocr_enabled: bool = False
@@ -63,6 +67,38 @@ class Settings(BaseSettings):
     steel_density: float = 7850.0  # kg/m3
     default_concrete_cover_mm: float = 40.0
     rebar_standard: str = "BS8666"
+
+    # --- Formwork (wood) ---
+    plywood_sheet_length_mm: float = 2440.0
+    plywood_sheet_width_mm: float = 1220.0
+    plywood_thickness_mm: float = 18.0
+    h20_beam_max_span_mm: float = 3500.0  # primary beam spacing / prop span limit
+    prop_max_spacing_mm: float = 1200.0
+    prop_max_load_kn: float = 30.0
+    formwork_live_load_kpa: float = 1.5  # construction live load (ACI 347 minimum)
+    formwork_resin_density: float = 24.0  # kN/m3 fresh concrete unit weight
+    plywood_bending_capacity_knm: float = 0.6  # simplified capacity per metre width
+
+    # --- Steel formwork ---
+    steel_waler_max_spacing_mm: float = 1200.0
+    steel_waler_bending_capacity_knm: float = 5.0
+    steel_tie_rod_capacity_kn: float = 150.0
+    steel_tie_rod_diameter_mm: float = 15.0
+    soldier_max_spacing_mm: float = 1200.0
+    steel_formwork_default_rental_days: int = 30
+
+    # --- BOQ default unit rates (illustrative; AED/EGP-agnostic placeholders) ---
+    boq_rate_concrete_m3: float = 850.0
+    boq_rate_rebar_kg: float = 12.0
+    boq_rate_formwork_wood_m2: float = 65.0
+    boq_rate_formwork_steel_m2: float = 110.0
+    boq_rate_plywood_sheet: float = 145.0
+    boq_rate_h20_lm: float = 22.0
+    boq_rate_prop_unit: float = 38.0
+    boq_rate_waler_lm: float = 28.0
+    boq_rate_tie_rod_lm: float = 19.0
+    boq_rate_wing_nut_unit: float = 9.0
+    boq_rate_scaffold_unit_day: float = 14.0
 
     # ------------------------------------------------------------------ #
     # Validators

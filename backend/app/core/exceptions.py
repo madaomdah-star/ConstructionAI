@@ -56,10 +56,16 @@ class ConflictError(ConstructionAIError):
     code = "conflict"
 
 
-class PDFParsingError(ConstructionAIError):
-    """The drawing could not be parsed."""
+class DrawingParsingError(ConstructionAIError):
+    """The drawing (PDF, DXF, or DWG) could not be parsed."""
 
     status_code = 422
+    code = "drawing_parsing_error"
+
+
+class PDFParsingError(DrawingParsingError):
+    """The PDF drawing could not be parsed."""
+
     code = "pdf_parsing_error"
 
 

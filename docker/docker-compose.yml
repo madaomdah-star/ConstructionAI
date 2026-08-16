@@ -1,0 +1,69 @@
+services:
+  constructionai-backend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: constructionai-backend
+    ports:
+      - "8000:8000"
+    environment:
+      # Application
+      - APP_NAME=ConstructionAI
+      - APP_ENV=production
+      - DEBUG=false
+      - LOG_LEVEL=INFO
+      - API_HOST=0.0.0.0
+      - API_PORT=8000
+      # Storage roots inside the container
+      - STORAGE_ROOT=/app/data
+      - UPLOAD_DIR=uploads
+      - OUTPUT_DIR=outputs
+      - CACHE_DIR=cache
+      - MODEL_DIR=models
+      - LOG_DIR=logs
+      # AI provider configuration
+      # Local Ollama is assumed to be running on the Docker host (Windows).
+      # Use http://host.docker.internal:11434 from inside the container.
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      # Revit MCP Server is running on the Windows host.
+      # The backend container reaches it through the host bridge.
+      - REVIT_MCP_URL=http://host.docker.internal:8027
+      # Optional external API keys (only used when local models are insufficient).
+      - CLAUDE_API_KEY=${CLAUDE_API_KEY:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+    volumes:
+      - constructionai-data:/app/data
+    networks:
+      - constructionai
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+
+  # Open WebUI is assumed to already be installed on the Windows host at
+  # http://localhost:8080. If you prefer to run it inside Compose, uncomment the
+  # block below and remove the host installation.
+  # open-webui:
+  #   image: ghcr.io/open-webui/open-webui:main
+  #   container_name: open-webui
+  #   ports:
+  #     - "8080:8080"
+  #   environment:
+  #     - OLLAMA_BASE_URL=http://host.docker.internal:11434
+  #   volumes:
+  #     - open-webui-data:/app/backend/data
+  #   networks:
+  #     - constructionai
+  #   restart: unless-stopped
+
+volumes:
+  constructionai-data:
+  # open-webui-data:
+
+networks:
+  constructionai:
+    driver: bridge

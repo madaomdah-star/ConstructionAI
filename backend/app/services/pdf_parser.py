@@ -80,7 +80,7 @@ class PDFParser:
             pages=pages,
         )
         drawing.scale = self._detect_scale(drawing)
-        drawing.title_block = self._extract_title_block(drawing)
+        drawing.title_block = self.extract_title_block(drawing)
         logger.info(
             "Parsed '%s': %d page(s), %d text span(s), %d line(s), scale=%s",
             file_path.name,
@@ -206,11 +206,13 @@ class PDFParser:
         # Fallback: treat paper points as millimetres directly (ratio derived from pt->mm only).
         return ScaleInfo(ratio=25.4 / 72.0, label=None, detected=False, confidence=0.0)
 
-    def _extract_title_block(self, drawing: ParsedDrawing) -> dict[str, str]:
+    @staticmethod
+    def extract_title_block(drawing: ParsedDrawing) -> dict[str, str]:
         """Best-effort key/value extraction from a title-block-like region.
 
         Heuristic: look for known field labels in text spans and take the
-        nearest span to the right or immediately below as the value.
+        nearest span to the right or immediately below as the value.  Static
+        so CAD parsers can reuse it on their own :class:`ParsedDrawing`.
         """
         fields: dict[str, str] = {}
         for page in drawing.pages:
@@ -220,7 +222,7 @@ class PDFParser:
                 key = _TITLE_BLOCK_FIELDS.get(label)
                 if key is None or key in fields:
                     continue
-                value = self._nearest_value(span, spans_by_y[i + 1 : i + 6])
+                value = PDFParser._nearest_value(span, spans_by_y[i + 1 : i + 6])
                 if value:
                     fields[key] = value
         return fields

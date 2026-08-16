@@ -41,3 +41,16 @@ Thumbs.db
 
 # ---- Reference archives (not source) ----
 *.zip
+
+# ---- ConstructionAI local test data ----
+data/*.pdf
+data/*.dxf
+data/*.dwg
+
+# ---- Local AI / generated notes ----
+txt/
+@"
+
+# ---- Embedded / external repositories ----
+developer-kit/
+"@ | Add-Content .gitignore

@@ -7,6 +7,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+from app.api.orchestrator import router as orchestrator_router
 from app.api.routes import router as analysis_router
 from app.core.config import get_settings
 from app.core.exceptions import register_exception_handlers
@@ -48,6 +49,7 @@ def create_app() -> FastAPI:
 
     register_exception_handlers(app)
     app.include_router(analysis_router, prefix="/api")
+    app.include_router(orchestrator_router, prefix="/api")
 
     @app.get("/health", tags=["meta"])
     async def health() -> dict[str, str]:

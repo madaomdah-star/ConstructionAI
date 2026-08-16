@@ -190,11 +190,17 @@ class BBSEngine:
     # ------------------------------------------------------------------ #
     @staticmethod
     def _resolve_quantity(spec: ReinforcementSpec, member: DetectedMember | None) -> int | None:
+        # E.W. doubles the bars (both plan directions); T&B / each-face doubles
+        # again (two layers). Only applied to spacing-derived quantities — an
+        # explicit count is taken as the total the detailer wrote.
+        multiplier = (2 if spec.each_way else 1) * (2 if spec.top_and_bottom else 1)
+
         if spec.count is not None:
             return spec.count
 
         if spec.spacing_mm is not None and member is not None and member.span_length_mm:
-            return int(math.floor(member.span_length_mm / spec.spacing_mm)) + 1
+            per_run = int(math.floor(member.span_length_mm / spec.spacing_mm)) + 1
+            return per_run * multiplier
 
         return None
 
@@ -205,6 +211,10 @@ class BBSEngine:
             notes.append("lapped")
         if spec.has_hook:
             notes.append("hooked end(s)")
+        if spec.each_way:
+            notes.append("each way")
+        if spec.top_and_bottom:
+            notes.append("top & bottom / each face")
         if spec.confidence < 0.6:
             notes.append("low extraction confidence")
         return "; ".join(notes) if notes else None
