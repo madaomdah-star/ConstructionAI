@@ -1,0 +1,10 @@
+[mcp_servers.testsprite-mcp]
+command = "cmd"
+args = [
+    "/c",
+    "npx",
+    "@testsprite/testsprite-mcp@latest",
+]
+
+[mcp_servers.testsprite-mcp.env]
+API_KEY = "sk-member-CkASvJpeL7OIiMZIa8tWKCJqdsDwJ8BHFWYYJamQjo4"
