@@ -54,3 +54,4 @@ txt/
 # ---- Embedded / external repositories ----
 developer-kit/
 "@ | Add-Content .gitignore
+.zcode/
