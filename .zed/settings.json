@@ -1,0 +1,24 @@
+
+{
+  "file_scan_depth": 0,
+  "scan_symlinks": "expanded",
+  "file_scan_exclusions": [
+    "**/.git",
+    "**/node_modules",
+    "**/.venv",
+    "**/venv",
+    "**/__pycache__",
+    "**/.pytest_cache",
+    "**/.mypy_cache",
+    "**/dist",
+    "**/build",
+    "**/cache",
+    "**/logs",
+    "..."
+  ],
+  "file_scan_inclusions": [
+    ".env*",
+    "..."
+  ],
+  "disable_ai": false
+}
