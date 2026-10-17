@@ -1,0 +1,78 @@
+{
+ "schema_version": "1.0",
+ "kind": "drawing",
+ "drawing_id": "Fbe596dbc5eac",
+ "source": {
+  "rel_path": "03_BROKEN\\CORRUPT_02.dwg",
+  "full_path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project50\\03_BROKEN\\CORRUPT_02.dwg",
+  "sha256": "c3862c8fcf13285eeb8a1fd923fe052216b96a9fcf7fa191e39363f9d18ff55f",
+  "modified_utc": 1791537281.6133964,
+  "selected_by_user": true,
+  "added_as_xref_dependency": false,
+  "authoritative_reader": "AutoCAD 2027 Core Console (AutoLISP probe, read-only)"
+ },
+ "status": "FAILED",
+ "stage_status": {
+  "dwg_probe": "FAILED",
+  "xref": "FAILED",
+  "dxf_export": "FAILED",
+  "geometry": "FAILED",
+  "text": "FAILED",
+  "pdf": "FAILED",
+  "json": "FAILED"
+ },
+ "cad_fact": {
+  "header": {},
+  "layers": [],
+  "text_styles": [],
+  "layouts": [],
+  "blocks": [],
+  "entity_counts_by_layout": {},
+  "xref_definitions": []
+ },
+ "derived": {
+  "extraction_stats": null,
+  "model_content_core_bbox": null,
+  "dxf": null,
+  "text_quality": null
+ },
+ "ai_inference": {
+  "title_block": null,
+  "classification": null,
+  "rule": "AI_INFERENCE values are never CAD facts; check evidence before use"
+ },
+ "units": {
+  "unit": "unknown",
+  "confidence": 0.0,
+  "evidence": [],
+  "conflicts": []
+ },
+ "chunks": [],
+ "outputs": {
+  "dxf": null,
+  "texts": null,
+  "quantities": null,
+  "spatial_index": null,
+  "pdf": [],
+  "qa_dir": "08_QA/03_BROKEN__CORRUPT_02"
+ },
+ "completeness": {},
+ "findings": [
+  {
+   "stage": "dwg_probe",
+   "severity": "CRITICAL",
+   "code": "DWG_PROBE_FAILED",
+   "message": "AutoCAD could not open or read 03_BROKEN\\CORRUPT_02.dwg (Core Console exit code 53). The file may be corrupt, from an unsupported version, or require an object enabler.",
+   "expected": "AutoCAD opens the drawing and the probe completes",
+   "found": "accoreconsole exited with code 53",
+   "why_it_matters": "no data can be extracted from this drawing",
+   "affected": {
+    "drawing": "03_BROKEN\\CORRUPT_02.dwg"
+   },
+   "auto_resolvable": false,
+   "requires_review": true,
+   "affects_ai_reliability": true,
+   "technical": "Redirect stdout (file: C:\\Users\\Hamdy\\AppData\\Local\\Temp\\accc315722).\r\nAcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto\r\nAutoCAD Core Engine Console - Copyright 2026 Autodesk, Inc.  All rights reserved. (X.60.0.0)\r\n\r\nExecution Path:\r\nC:\\Program Files\\Autodesk\\AutoCAD 2027\\accoreconsole.exe\r\nCurrent Directory: D:\\kharafinational\\cad_ai_preprocessor\\tests\\_out\\project50_run2_AI_PROJECT\\_work\\Fbe596dbc5eac\r\n\r\nVersion Number: X.60.0.0 (UNICODE)\r\nLogFilePath has been set to the working folder.\r\n\r\n************************MessageBox****************************\r\nAutoCAD Message\r\nDrawing file is not valid.\r\n>>>Responding: OK.\r\n**************************************************************\r\nLogFilePath has been restored to ''.\r\n\r\nERROR: Something went wrong. ErrorStatus=53 (AcCoreConsole.cpp:1763).\r\n"
+  }
+ ]
+}

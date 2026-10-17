@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "drawing_id": "Feaa7a99b6932",
+ "units": "mm",
+ "scope": "model space",
+ "primitive_quantities": {
+  "G-GRID": {
+   "counts": {
+    "LINE": 8,
+    "TEXT": 5,
+    "CIRCLE": 5
+   },
+   "total_length": {
+    "value": 204566.37061435918,
+    "unit": "mm",
+    "sources": 13,
+    "method": "sum of entity lengths (curves flattened, sagitta 0.01 units; arcs/circles exact)",
+    "approximated_entities": 0
+   },
+   "closed_area": {
+    "value": 2513274.122871835,
+    "unit": "mm^2",
+    "sources": 5,
+    "method": "sum of areas of closed polylines/circles (shapely)",
+    "note": "overlapping boundaries are not de-duplicated"
+   },
+   "closed_boundaries": 5
+  }
+ },
+ "hatch_area_total": {
+  "value": 0,
+  "unit": "mm^2",
+  "method": "even-odd area of hatch boundaries"
+ },
+ "block_counts": {},
+ "engineering_quantities": {
+  "status": "NOT_COMPUTED",
+  "reason": "concrete volume, reinforcement tonnage, waterproofing and liner quantities need thickness/depth/bar schedules that 2D geometry does not state; computing them would require assumptions"
+ },
+ "confidence_note": "primitive quantities are exact sums of the extracted geometry; their engineering meaning depends on layer usage and drafting practice"
+}

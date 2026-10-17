@@ -1,0 +1,27 @@
+using C:\Program Files\Autodesk\AutoCAD 2027\accoreconsole.exe
+01_ARCH/SIMPLE.dwg                 OK
+01_ARCH/ARABIC.dwg                 OK
+01_ARCH/MULTILAYOUT.dwg            OK
+02_XREF/GRID.dwg                   OK
+02_XREF/DOORS.dwg                  OK
+05_UNITS/INCH.dwg                  OK
+05_UNITS/UNITLESS.dwg              OK
+03_BROKEN/EMPTY.dwg                OK
+07_TEXT/MISSING_SHX.dwg            OK
+08_LARGE/LARGE.dwg                 OK
+09_SHEETS/S-201_RevA.dwg           OK
+09_SHEETS/S-201_RevB.dwg           OK
+09_SHEETS/S-201_RevC.dwg           OK
+06_DUPES/a/PLAN.dwg                OK
+06_DUPES/b/PLAN.dwg                OK
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+02_XREF/MID.dwg                    OK
+02_XREF/XREF_HOST.dwg              OK
+02_XREF/UNLOADED_HOST.dwg          OK
+03_BROKEN/MISSING_HOST.dwg         OK
+03_BROKEN/NM_MID.dwg               OK
+03_BROKEN/NESTED_MISSING_HOST.dwg  OK
+04_CIRCULAR/CIRC_A.dwg             OK
+04_CIRCULAR/CIRC_B.dwg             OK
+
+PROJECT FIXTURES: VERIFIED  (D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project)

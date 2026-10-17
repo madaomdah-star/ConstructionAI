@@ -1,0 +1,22 @@
+{
+ "stage": "dwg_probe",
+ "status": "VERIFIED",
+ "checks": [
+  {
+   "name": "checkpoint_reused",
+   "status": "VERIFIED",
+   "expected": "unchanged source (same SHA-256, same pipeline version)",
+   "found": "reused",
+   "detail": ""
+  },
+  {
+   "name": "source_unchanged",
+   "status": "VERIFIED",
+   "expected": "040dd6d77a8a589df6122a3cdfe30122bba043fcc40244fd1d26324dbe792db2",
+   "found": "040dd6d77a8a589df6122a3cdfe30122bba043fcc40244fd1d26324dbe792db2",
+   "detail": "current SHA-256 equals the SHA-256 recorded with the verified checkpoint (no AutoCAD session needed)"
+  }
+ ],
+ "findings": [],
+ "metrics": {}
+}

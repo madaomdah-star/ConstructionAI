@@ -1,0 +1,2339 @@
+{
+ "DATA_PIPELINE": "REQUIRES_REVIEW",
+ "checks": [
+  {
+   "name": "01_ARCH\\ARABIC_TEXT.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "01_ARCH\\ELEVATION_N.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "01_ARCH\\ELEVATION_S.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "01_ARCH\\FIFTY.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "01_ARCH\\FLOOR_01.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "01_ARCH\\FLOOR_02.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "01_ARCH\\MULTILAYOUT_A.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "01_ARCH\\MULTILAYOUT_B.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "01_ARCH\\SIMPLE_A.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "01_ARCH\\SIMPLE_B.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "01_ARCH\\SIMPLE_C.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "01_ARCH\\مخطط_معماري_01.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "01_ARCH\\مخطط_معماري_02.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "02_XREF\\DOORS.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "02_XREF\\GRID.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "02_XREF\\LEVEL1.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "02_XREF\\LEVEL2.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "02_XREF\\LEVEL3.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "02_XREF\\MID.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "02_XREF\\TOWER_DETAIL.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "02_XREF\\TOWER_PLAN.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "02_XREF\\TOWER_SECTION.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "02_XREF\\UNLOADED_HOST.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "02_XREF\\XREF_HOST_A.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "02_XREF\\XREF_HOST_B.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "03_BROKEN\\CORRUPT_01.dwg",
+   "status": "FAILED",
+   "expected": "DWG+DXF+JSON",
+   "found": "missing inputs",
+   "detail": "drawing could not be read"
+  },
+  {
+   "name": "03_BROKEN\\CORRUPT_02.dwg",
+   "status": "FAILED",
+   "expected": "DWG+DXF+JSON",
+   "found": "missing inputs",
+   "detail": "drawing could not be read"
+  },
+  {
+   "name": "03_BROKEN\\EMPTY.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "03_BROKEN\\EMPTY_COPY.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "03_BROKEN\\MISSING_HOST_A.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "03_BROKEN\\MISSING_HOST_B.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "03_BROKEN\\NM_MID.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "04_CIRCULAR\\CIRC_A.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "04_CIRCULAR\\CIRC_B.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "05_UNITS\\INCH.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "05_UNITS\\SITE_INCH.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "05_UNITS\\SITE_METRIC.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "05_UNITS\\UNITLESS.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "06_DUPES\\a\\PLAN.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "06_DUPES\\b\\PLAN.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "06_DUPES\\SIMPLE_COPY.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "07_TEXT\\MISSING_SHX_A.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "07_TEXT\\MISSING_SHX_B.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "08_LARGE\\LARGE.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "09_SHEETS\\S-301_RevA.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "09_SHEETS\\S-301_RevB.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "09_SHEETS\\S-301_RevC.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "09_SHEETS\\S-401_RevA.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "09_SHEETS\\S-401_RevB.dwg",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  },
+  {
+   "name": "10_CUSTOM\\CUSTOM_OBJ.dxf",
+   "status": "VERIFIED",
+   "expected": "DWG = DXF = JSON (= PDF accounted)",
+   "found": "match",
+   "detail": ""
+  }
+ ],
+ "by_drawing": {
+  "01_ARCH\\ARABIC_TEXT.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "01_ARCH\\ELEVATION_N.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 20,
+     "DXF": 20,
+     "JSON": 20,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "texts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "01_ARCH\\ELEVATION_S.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "01_ARCH\\FIFTY.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 20,
+     "DXF": 20,
+     "JSON": 20,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "texts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "01_ARCH\\FLOOR_01.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 20,
+     "DXF": 20,
+     "JSON": 20,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "texts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "01_ARCH\\FLOOR_02.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 20,
+     "DXF": 20,
+     "JSON": 20,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "texts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "01_ARCH\\MULTILAYOUT_A.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 15,
+     "DXF": 15,
+     "JSON": 15,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "layers": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "texts": {
+     "DWG": 37,
+     "DXF": 37,
+     "JSON": 37,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 5,
+     "DXF": 5,
+     "PDF_accounted": 5,
+     "match": true
+    }
+   }
+  },
+  "01_ARCH\\MULTILAYOUT_B.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 15,
+     "DXF": 15,
+     "JSON": 15,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "layers": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "texts": {
+     "DWG": 37,
+     "DXF": 37,
+     "JSON": 37,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 5,
+     "DXF": 5,
+     "PDF_accounted": 5,
+     "match": true
+    }
+   }
+  },
+  "01_ARCH\\SIMPLE_A.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 20,
+     "DXF": 20,
+     "JSON": 20,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "texts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "01_ARCH\\SIMPLE_B.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 20,
+     "DXF": 20,
+     "JSON": 20,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "texts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "01_ARCH\\SIMPLE_C.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 20,
+     "DXF": 20,
+     "JSON": 20,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "texts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "01_ARCH\\مخطط_معماري_01.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 20,
+     "DXF": 20,
+     "JSON": 20,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "texts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "01_ARCH\\مخطط_معماري_02.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "02_XREF\\DOORS.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "02_XREF\\GRID.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 18,
+     "DXF": 18,
+     "JSON": 18,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "02_XREF\\LEVEL1.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 18,
+     "DXF": 18,
+     "JSON": 18,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "02_XREF\\LEVEL2.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "02_XREF\\LEVEL3.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 20,
+     "DXF": 20,
+     "JSON": 20,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "texts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "02_XREF\\MID.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 3,
+     "DXF": 3,
+     "PDF_accounted": 3,
+     "match": true
+    }
+   }
+  },
+  "02_XREF\\TOWER_DETAIL.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "02_XREF\\TOWER_PLAN.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layers": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 3,
+     "DXF": 3,
+     "PDF_accounted": 3,
+     "match": true
+    }
+   }
+  },
+  "02_XREF\\TOWER_SECTION.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 18,
+     "DXF": 18,
+     "JSON": 18,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "02_XREF\\UNLOADED_HOST.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layers": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 3,
+     "DXF": 3,
+     "PDF_accounted": 3,
+     "match": true
+    }
+   }
+  },
+  "02_XREF\\XREF_HOST_A.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layers": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 3,
+     "DXF": 3,
+     "PDF_accounted": 3,
+     "match": true
+    }
+   }
+  },
+  "02_XREF\\XREF_HOST_B.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layers": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 3,
+     "DXF": 3,
+     "PDF_accounted": 3,
+     "match": true
+    }
+   }
+  },
+  "03_BROKEN\\CORRUPT_01.dwg": {
+   "status": "FAILED",
+   "reason": "no DWG probe or DXF"
+  },
+  "03_BROKEN\\CORRUPT_02.dwg": {
+   "status": "FAILED",
+   "reason": "no DWG probe or DXF"
+  },
+  "03_BROKEN\\EMPTY.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "03_BROKEN\\EMPTY_COPY.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "03_BROKEN\\MISSING_HOST_A.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 3,
+     "DXF": 3,
+     "PDF_accounted": 3,
+     "match": true
+    }
+   }
+  },
+  "03_BROKEN\\MISSING_HOST_B.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 3,
+     "DXF": 3,
+     "PDF_accounted": 3,
+     "match": true
+    }
+   }
+  },
+  "03_BROKEN\\NM_MID.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 3,
+     "DXF": 3,
+     "PDF_accounted": 3,
+     "match": true
+    }
+   }
+  },
+  "04_CIRCULAR\\CIRC_A.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    },
+    "explained": [
+     "33: circular XREF insert dropped by AutoCAD DXFOUT"
+    ]
+   }
+  },
+  "04_CIRCULAR\\CIRC_B.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 4,
+     "DXF": 4,
+     "JSON": 4,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    },
+    "explained": [
+     "33: circular XREF insert dropped by AutoCAD DXFOUT"
+    ]
+   }
+  },
+  "05_UNITS\\INCH.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "05_UNITS\\SITE_INCH.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "05_UNITS\\SITE_METRIC.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "05_UNITS\\UNITLESS.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "06_DUPES\\a\\PLAN.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 18,
+     "DXF": 18,
+     "JSON": 18,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "06_DUPES\\b\\PLAN.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "06_DUPES\\SIMPLE_COPY.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 20,
+     "DXF": 20,
+     "JSON": 20,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "texts": {
+     "DWG": 5,
+     "DXF": 5,
+     "JSON": 5,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "07_TEXT\\MISSING_SHX_A.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "07_TEXT\\MISSING_SHX_B.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "08_LARGE\\LARGE.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 120000,
+     "DXF": 120000,
+     "JSON": 120000,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 6,
+     "DXF": 6,
+     "JSON": 6,
+     "match": true
+    },
+    "texts": {
+     "DWG": 15000,
+     "DXF": 15000,
+     "JSON": 15000,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  },
+  "09_SHEETS\\S-301_RevA.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layers": {
+     "DWG": 6,
+     "DXF": 6,
+     "JSON": 6,
+     "match": true
+    },
+    "texts": {
+     "DWG": 13,
+     "DXF": 13,
+     "JSON": 13,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 3,
+     "DXF": 3,
+     "PDF_accounted": 3,
+     "match": true
+    }
+   }
+  },
+  "09_SHEETS\\S-301_RevB.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layers": {
+     "DWG": 6,
+     "DXF": 6,
+     "JSON": 6,
+     "match": true
+    },
+    "texts": {
+     "DWG": 13,
+     "DXF": 13,
+     "JSON": 13,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 3,
+     "DXF": 3,
+     "PDF_accounted": 3,
+     "match": true
+    }
+   }
+  },
+  "09_SHEETS\\S-301_RevC.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layers": {
+     "DWG": 6,
+     "DXF": 6,
+     "JSON": 6,
+     "match": true
+    },
+    "texts": {
+     "DWG": 13,
+     "DXF": 13,
+     "JSON": 13,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 3,
+     "DXF": 3,
+     "PDF_accounted": 3,
+     "match": true
+    }
+   }
+  },
+  "09_SHEETS\\S-401_RevA.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layers": {
+     "DWG": 6,
+     "DXF": 6,
+     "JSON": 6,
+     "match": true
+    },
+    "texts": {
+     "DWG": 13,
+     "DXF": 13,
+     "JSON": 13,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 3,
+     "DXF": 3,
+     "PDF_accounted": 3,
+     "match": true
+    }
+   }
+  },
+  "09_SHEETS\\S-401_RevB.dwg": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 7,
+     "DXF": 7,
+     "JSON": 7,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "layers": {
+     "DWG": 6,
+     "DXF": 6,
+     "JSON": 6,
+     "match": true
+    },
+    "texts": {
+     "DWG": 13,
+     "DXF": 13,
+     "JSON": 13,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 1,
+     "DXF": 1,
+     "JSON": 1,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 3,
+     "DXF": 3,
+     "PDF_accounted": 3,
+     "match": true
+    }
+   }
+  },
+  "10_CUSTOM\\CUSTOM_OBJ.dxf": {
+   "status": "VERIFIED",
+   "counts": {
+    "entities": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layouts": {
+     "DWG": 2,
+     "DXF": 2,
+     "JSON": 2,
+     "match": true
+    },
+    "layers": {
+     "DWG": 3,
+     "DXF": 3,
+     "JSON": 3,
+     "match": true
+    },
+    "texts": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "blocks": {
+     "DWG": 0,
+     "DXF": 0,
+     "JSON": 0,
+     "match": true
+    },
+    "layouts_vs_pdf": {
+     "DWG": 2,
+     "DXF": 2,
+     "PDF_accounted": 2,
+     "match": true
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1771 @@
+{
+ "schema_version": "1.0",
+ "kind": "project_graph",
+ "nodes": [
+  {
+   "id": "Fd5d556b8d6d2",
+   "kind": "drawing",
+   "rel_path": "01_ARCH\\ARABIC.dwg",
+   "slug": "01_ARCH__ARABIC"
+  },
+  {
+   "id": "DISC:ARCHITECTURE",
+   "kind": "discipline",
+   "name": "ARCHITECTURE"
+  },
+  {
+   "id": "Fd5d556b8d6d2:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "Fd5d556b8d6d2:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "Fd5d556b8d6d2:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\01_ARCH__ARABIC.dxf"
+  },
+  {
+   "id": "Fd5d556b8d6d2:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\01_ARCH__ARABIC\\01_ARCH__ARABIC__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F6a70f5f6f00a",
+   "kind": "drawing",
+   "rel_path": "01_ARCH\\MULTILAYOUT.dwg",
+   "slug": "01_ARCH__MULTILAYOUT"
+  },
+  {
+   "id": "F6a70f5f6f00a:LAYOUT:A1-SHEET",
+   "kind": "layout",
+   "name": "A1-SHEET"
+  },
+  {
+   "id": "F6a70f5f6f00a:LAYOUT:A2-SHEET",
+   "kind": "layout",
+   "name": "A2-SHEET"
+  },
+  {
+   "id": "F6a70f5f6f00a:LAYOUT:A3-SHEET",
+   "kind": "layout",
+   "name": "A3-SHEET"
+  },
+  {
+   "id": "F6a70f5f6f00a:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F6a70f5f6f00a:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F6a70f5f6f00a:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\01_ARCH__MULTILAYOUT.dxf"
+  },
+  {
+   "id": "F6a70f5f6f00a:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\01_ARCH__MULTILAYOUT\\01_ARCH__MULTILAYOUT__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F6a70f5f6f00a:PDF:L02_A1-SHEET",
+   "kind": "pdf",
+   "path": "02_PDF\\01_ARCH__MULTILAYOUT\\01_ARCH__MULTILAYOUT__L02_A1-SHEET.pdf",
+   "layout": "A1-SHEET"
+  },
+  {
+   "id": "F6a70f5f6f00a:PDF:L03_A2-SHEET",
+   "kind": "pdf",
+   "path": "02_PDF\\01_ARCH__MULTILAYOUT\\01_ARCH__MULTILAYOUT__L03_A2-SHEET.pdf",
+   "layout": "A2-SHEET"
+  },
+  {
+   "id": "F6a70f5f6f00a:PDF:L04_A3-SHEET",
+   "kind": "pdf",
+   "path": "02_PDF\\01_ARCH__MULTILAYOUT\\01_ARCH__MULTILAYOUT__L04_A3-SHEET.pdf",
+   "layout": "A3-SHEET"
+  },
+  {
+   "id": "F5e8fcc0d41e9",
+   "kind": "drawing",
+   "rel_path": "01_ARCH\\SIMPLE.dwg",
+   "slug": "01_ARCH__SIMPLE"
+  },
+  {
+   "id": "F5e8fcc0d41e9:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F5e8fcc0d41e9:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F5e8fcc0d41e9:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\01_ARCH__SIMPLE.dxf"
+  },
+  {
+   "id": "F5e8fcc0d41e9:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\01_ARCH__SIMPLE\\01_ARCH__SIMPLE__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F5e8fcc0d41e9:PDF:L00_Model_core",
+   "kind": "pdf",
+   "path": "02_PDF\\01_ARCH__SIMPLE\\01_ARCH__SIMPLE__L00_Model_core.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "REF:A-301",
+   "kind": "drawing_reference",
+   "sheet": "A-301"
+  },
+  {
+   "id": "F2b44108ba837",
+   "kind": "drawing",
+   "rel_path": "01_ARCH\\مخطط_معماري.dwg",
+   "slug": "01_ARCH__مخطط_معماري"
+  },
+  {
+   "id": "F2b44108ba837:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F2b44108ba837:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F2b44108ba837:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\01_ARCH__مخطط_معماري.dxf"
+  },
+  {
+   "id": "F2b44108ba837:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\01_ARCH__مخطط_معماري\\01_ARCH__مخطط_معماري__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F2b44108ba837:PDF:L00_Model_core",
+   "kind": "pdf",
+   "path": "02_PDF\\01_ARCH__مخطط_معماري\\01_ARCH__مخطط_معماري__L00_Model_core.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F5a0ee0afa283",
+   "kind": "drawing",
+   "rel_path": "02_XREF\\DOORS.dwg",
+   "slug": "02_XREF__DOORS"
+  },
+  {
+   "id": "F5a0ee0afa283:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F5a0ee0afa283:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F5a0ee0afa283:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\02_XREF__DOORS.dxf"
+  },
+  {
+   "id": "F5a0ee0afa283:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\02_XREF__DOORS\\02_XREF__DOORS__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "Fcad38b06b425",
+   "kind": "drawing",
+   "rel_path": "02_XREF\\GRID.dwg",
+   "slug": "02_XREF__GRID"
+  },
+  {
+   "id": "DISC:GRID",
+   "kind": "discipline",
+   "name": "GRID"
+  },
+  {
+   "id": "Fcad38b06b425:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "Fcad38b06b425:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "Fcad38b06b425:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\02_XREF__GRID.dxf"
+  },
+  {
+   "id": "Fcad38b06b425:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\02_XREF__GRID\\02_XREF__GRID__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "Fb4ca3e3a642c",
+   "kind": "drawing",
+   "rel_path": "02_XREF\\MID.dwg",
+   "slug": "02_XREF__MID"
+  },
+  {
+   "id": "Fb4ca3e3a642c:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "Fb4ca3e3a642c:LAYOUT:Layout2",
+   "kind": "layout",
+   "name": "Layout2"
+  },
+  {
+   "id": "Fb4ca3e3a642c:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "Fb4ca3e3a642c:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\02_XREF__MID.dxf"
+  },
+  {
+   "id": "Fb4ca3e3a642c:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\02_XREF__MID\\02_XREF__MID__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F4aa5627e85d6",
+   "kind": "drawing",
+   "rel_path": "02_XREF\\UNLOADED_HOST.dwg",
+   "slug": "02_XREF__UNLOADED_HOST"
+  },
+  {
+   "id": "F4aa5627e85d6:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F4aa5627e85d6:LAYOUT:Layout2",
+   "kind": "layout",
+   "name": "Layout2"
+  },
+  {
+   "id": "F4aa5627e85d6:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F4aa5627e85d6:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\02_XREF__UNLOADED_HOST.dxf"
+  },
+  {
+   "id": "F4aa5627e85d6:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\02_XREF__UNLOADED_HOST\\02_XREF__UNLOADED_HOST__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "Fe4bb708512a1",
+   "kind": "drawing",
+   "rel_path": "02_XREF\\XREF_HOST.dwg",
+   "slug": "02_XREF__XREF_HOST"
+  },
+  {
+   "id": "Fe4bb708512a1:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "Fe4bb708512a1:LAYOUT:Layout2",
+   "kind": "layout",
+   "name": "Layout2"
+  },
+  {
+   "id": "Fe4bb708512a1:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "Fe4bb708512a1:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\02_XREF__XREF_HOST.dxf"
+  },
+  {
+   "id": "Fe4bb708512a1:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\02_XREF__XREF_HOST\\02_XREF__XREF_HOST__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "Fd4b2d2531e96",
+   "kind": "drawing",
+   "rel_path": "03_BROKEN\\CORRUPT.dwg",
+   "slug": "03_BROKEN__CORRUPT"
+  },
+  {
+   "id": "Fa0f4ab2cfa69",
+   "kind": "drawing",
+   "rel_path": "03_BROKEN\\EMPTY.dwg",
+   "slug": "03_BROKEN__EMPTY"
+  },
+  {
+   "id": "Fa0f4ab2cfa69:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "Fa0f4ab2cfa69:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "Fa0f4ab2cfa69:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\03_BROKEN__EMPTY.dxf"
+  },
+  {
+   "id": "Ff629366ebf6e",
+   "kind": "drawing",
+   "rel_path": "03_BROKEN\\MISSING_HOST.dwg",
+   "slug": "03_BROKEN__MISSING_HOST"
+  },
+  {
+   "id": "Ff629366ebf6e:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "Ff629366ebf6e:LAYOUT:Layout2",
+   "kind": "layout",
+   "name": "Layout2"
+  },
+  {
+   "id": "Ff629366ebf6e:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "Ff629366ebf6e:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\03_BROKEN__MISSING_HOST.dxf"
+  },
+  {
+   "id": "Ff629366ebf6e:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\03_BROKEN__MISSING_HOST\\03_BROKEN__MISSING_HOST__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F8ea80e29f9bb",
+   "kind": "drawing",
+   "rel_path": "03_BROKEN\\NESTED_MISSING_HOST.dwg",
+   "slug": "03_BROKEN__NESTED_MISSING_HOST"
+  },
+  {
+   "id": "F8ea80e29f9bb:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F8ea80e29f9bb:LAYOUT:Layout2",
+   "kind": "layout",
+   "name": "Layout2"
+  },
+  {
+   "id": "F8ea80e29f9bb:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F8ea80e29f9bb:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\03_BROKEN__NESTED_MISSING_HOST.dxf"
+  },
+  {
+   "id": "F8ea80e29f9bb:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\03_BROKEN__NESTED_MISSING_HOST\\03_BROKEN__NESTED_MISSING_HOST__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F7f7a668fb9f5",
+   "kind": "drawing",
+   "rel_path": "03_BROKEN\\NM_MID.dwg",
+   "slug": "03_BROKEN__NM_MID"
+  },
+  {
+   "id": "F7f7a668fb9f5:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F7f7a668fb9f5:LAYOUT:Layout2",
+   "kind": "layout",
+   "name": "Layout2"
+  },
+  {
+   "id": "F7f7a668fb9f5:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F7f7a668fb9f5:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\03_BROKEN__NM_MID.dxf"
+  },
+  {
+   "id": "F7f7a668fb9f5:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\03_BROKEN__NM_MID\\03_BROKEN__NM_MID__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F2075cc7ff034",
+   "kind": "drawing",
+   "rel_path": "04_CIRCULAR\\CIRC_A.dwg",
+   "slug": "04_CIRCULAR__CIRC_A"
+  },
+  {
+   "id": "F2075cc7ff034:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F2075cc7ff034:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F2075cc7ff034:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\04_CIRCULAR__CIRC_A.dxf"
+  },
+  {
+   "id": "F2075cc7ff034:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\04_CIRCULAR__CIRC_A\\04_CIRCULAR__CIRC_A__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F9f09065a0522",
+   "kind": "drawing",
+   "rel_path": "04_CIRCULAR\\CIRC_B.dwg",
+   "slug": "04_CIRCULAR__CIRC_B"
+  },
+  {
+   "id": "F9f09065a0522:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F9f09065a0522:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F9f09065a0522:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\04_CIRCULAR__CIRC_B.dxf"
+  },
+  {
+   "id": "F9f09065a0522:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\04_CIRCULAR__CIRC_B\\04_CIRCULAR__CIRC_B__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F8cfb52e103a7",
+   "kind": "drawing",
+   "rel_path": "05_UNITS\\INCH.dwg",
+   "slug": "05_UNITS__INCH"
+  },
+  {
+   "id": "DISC:CIVIL",
+   "kind": "discipline",
+   "name": "CIVIL"
+  },
+  {
+   "id": "F8cfb52e103a7:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F8cfb52e103a7:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F8cfb52e103a7:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\05_UNITS__INCH.dxf"
+  },
+  {
+   "id": "F8cfb52e103a7:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\05_UNITS__INCH\\05_UNITS__INCH__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F0ea1ded7c22d",
+   "kind": "drawing",
+   "rel_path": "05_UNITS\\UNITLESS.dwg",
+   "slug": "05_UNITS__UNITLESS"
+  },
+  {
+   "id": "F0ea1ded7c22d:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F0ea1ded7c22d:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F0ea1ded7c22d:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\05_UNITS__UNITLESS.dxf"
+  },
+  {
+   "id": "F0ea1ded7c22d:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\05_UNITS__UNITLESS\\05_UNITS__UNITLESS__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "Ff6c4c194181b",
+   "kind": "drawing",
+   "rel_path": "06_DUPES\\a\\PLAN.dwg",
+   "slug": "06_DUPES__a__PLAN"
+  },
+  {
+   "id": "DISC:ANNOTATION",
+   "kind": "discipline",
+   "name": "ANNOTATION"
+  },
+  {
+   "id": "Ff6c4c194181b:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "Ff6c4c194181b:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "Ff6c4c194181b:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\06_DUPES__a__PLAN.dxf"
+  },
+  {
+   "id": "Ff6c4c194181b:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\06_DUPES__a__PLAN\\06_DUPES__a__PLAN__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F560d0665f018",
+   "kind": "drawing",
+   "rel_path": "06_DUPES\\b\\PLAN.dwg",
+   "slug": "06_DUPES__b__PLAN"
+  },
+  {
+   "id": "F560d0665f018:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F560d0665f018:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F560d0665f018:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\06_DUPES__b__PLAN.dxf"
+  },
+  {
+   "id": "F560d0665f018:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\06_DUPES__b__PLAN\\06_DUPES__b__PLAN__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "Fb9dabf6c6fb6",
+   "kind": "drawing",
+   "rel_path": "06_DUPES\\SIMPLE_COPY.dwg",
+   "slug": "06_DUPES__SIMPLE_COPY"
+  },
+  {
+   "id": "DISC:STRUCTURE",
+   "kind": "discipline",
+   "name": "STRUCTURE"
+  },
+  {
+   "id": "Fb9dabf6c6fb6:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "Fb9dabf6c6fb6:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "Fb9dabf6c6fb6:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\06_DUPES__SIMPLE_COPY.dxf"
+  },
+  {
+   "id": "Fb9dabf6c6fb6:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\06_DUPES__SIMPLE_COPY\\06_DUPES__SIMPLE_COPY__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "Fb9dabf6c6fb6:PDF:L00_Model_core",
+   "kind": "pdf",
+   "path": "02_PDF\\06_DUPES__SIMPLE_COPY\\06_DUPES__SIMPLE_COPY__L00_Model_core.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F48b5018f648c",
+   "kind": "drawing",
+   "rel_path": "07_TEXT\\MISSING_SHX.dwg",
+   "slug": "07_TEXT__MISSING_SHX"
+  },
+  {
+   "id": "F48b5018f648c:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F48b5018f648c:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F48b5018f648c:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\07_TEXT__MISSING_SHX.dxf"
+  },
+  {
+   "id": "F48b5018f648c:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\07_TEXT__MISSING_SHX\\07_TEXT__MISSING_SHX__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "Fe815e3e5601b",
+   "kind": "drawing",
+   "rel_path": "08_LARGE\\LARGE.dwg",
+   "slug": "08_LARGE__LARGE"
+  },
+  {
+   "id": "DISC:LANDSCAPE",
+   "kind": "discipline",
+   "name": "LANDSCAPE"
+  },
+  {
+   "id": "Fe815e3e5601b:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "Fe815e3e5601b:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "Fe815e3e5601b:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\08_LARGE__LARGE.dxf"
+  },
+  {
+   "id": "Fe815e3e5601b:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\08_LARGE__LARGE\\08_LARGE__LARGE__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F13ad6f6e7017",
+   "kind": "drawing",
+   "rel_path": "09_SHEETS\\S-201_RevA.dwg",
+   "slug": "09_SHEETS__S-201_RevA"
+  },
+  {
+   "id": "F13ad6f6e7017:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F13ad6f6e7017:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F13ad6f6e7017:LAYOUT:SHEET",
+   "kind": "layout",
+   "name": "SHEET"
+  },
+  {
+   "id": "F13ad6f6e7017:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\09_SHEETS__S-201_RevA.dxf"
+  },
+  {
+   "id": "F13ad6f6e7017:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\09_SHEETS__S-201_RevA\\09_SHEETS__S-201_RevA__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F13ad6f6e7017:PDF:L02_SHEET",
+   "kind": "pdf",
+   "path": "02_PDF\\09_SHEETS__S-201_RevA\\09_SHEETS__S-201_RevA__L02_SHEET.pdf",
+   "layout": "SHEET"
+  },
+  {
+   "id": "F84f1212b8309",
+   "kind": "drawing",
+   "rel_path": "09_SHEETS\\S-201_RevB.dwg",
+   "slug": "09_SHEETS__S-201_RevB"
+  },
+  {
+   "id": "F84f1212b8309:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F84f1212b8309:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F84f1212b8309:LAYOUT:SHEET",
+   "kind": "layout",
+   "name": "SHEET"
+  },
+  {
+   "id": "F84f1212b8309:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\09_SHEETS__S-201_RevB.dxf"
+  },
+  {
+   "id": "F84f1212b8309:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\09_SHEETS__S-201_RevB\\09_SHEETS__S-201_RevB__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F84f1212b8309:PDF:L02_SHEET",
+   "kind": "pdf",
+   "path": "02_PDF\\09_SHEETS__S-201_RevB\\09_SHEETS__S-201_RevB__L02_SHEET.pdf",
+   "layout": "SHEET"
+  },
+  {
+   "id": "F74ce238adf39",
+   "kind": "drawing",
+   "rel_path": "09_SHEETS\\S-201_RevC.dwg",
+   "slug": "09_SHEETS__S-201_RevC"
+  },
+  {
+   "id": "F74ce238adf39:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F74ce238adf39:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F74ce238adf39:LAYOUT:SHEET",
+   "kind": "layout",
+   "name": "SHEET"
+  },
+  {
+   "id": "F74ce238adf39:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\09_SHEETS__S-201_RevC.dxf"
+  },
+  {
+   "id": "F74ce238adf39:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\09_SHEETS__S-201_RevC\\09_SHEETS__S-201_RevC__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "F74ce238adf39:PDF:L02_SHEET",
+   "kind": "pdf",
+   "path": "02_PDF\\09_SHEETS__S-201_RevC\\09_SHEETS__S-201_RevC__L02_SHEET.pdf",
+   "layout": "SHEET"
+  },
+  {
+   "id": "F22e101377ce4",
+   "kind": "drawing",
+   "rel_path": "10_CUSTOM\\CUSTOM_OBJ.dxf",
+   "slug": "10_CUSTOM__CUSTOM_OBJ"
+  },
+  {
+   "id": "F22e101377ce4:LAYOUT:Layout1",
+   "kind": "layout",
+   "name": "Layout1"
+  },
+  {
+   "id": "F22e101377ce4:LAYOUT:Model",
+   "kind": "layout",
+   "name": "Model"
+  },
+  {
+   "id": "F22e101377ce4:DXF",
+   "kind": "dxf",
+   "path": "01_DXF\\10_CUSTOM__CUSTOM_OBJ.dxf"
+  },
+  {
+   "id": "F22e101377ce4:PDF:L00_Model",
+   "kind": "pdf",
+   "path": "02_PDF\\10_CUSTOM__CUSTOM_OBJ\\10_CUSTOM__CUSTOM_OBJ__L00_Model.pdf",
+   "layout": "Model"
+  },
+  {
+   "id": "MISSING:GHOST",
+   "kind": "missing_drawing",
+   "name": "GHOST"
+  },
+  {
+   "id": "MISSING:GHOST2",
+   "kind": "missing_drawing",
+   "name": "GHOST2"
+  },
+  {
+   "id": "REVGROUP:A-A1",
+   "kind": "revision_group",
+   "name": "A-A1",
+   "contradictions": []
+  },
+  {
+   "id": "REVGROUP:S-201",
+   "kind": "revision_group",
+   "name": "S-201",
+   "contradictions": [
+    "09_SHEETS\\S-201_RevB.dwg: file name says revision B but title block says A",
+    "title-block revision repeated across files: ['A', 'A', 'C']"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "Fd5d556b8d6d2",
+   "target": "DISC:ARCHITECTURE",
+   "relation": "drawing_to_discipline",
+   "confidence": 0.7143,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "Fd5d556b8d6d2",
+   "target": "Fd5d556b8d6d2:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fd5d556b8d6d2",
+   "target": "Fd5d556b8d6d2:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fd5d556b8d6d2",
+   "target": "Fd5d556b8d6d2:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "Fd5d556b8d6d2",
+   "target": "Fd5d556b8d6d2:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F6a70f5f6f00a",
+   "target": "DISC:ARCHITECTURE",
+   "relation": "drawing_to_discipline",
+   "confidence": 1.0,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "F6a70f5f6f00a",
+   "target": "F6a70f5f6f00a:LAYOUT:A1-SHEET",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F6a70f5f6f00a",
+   "target": "F6a70f5f6f00a:LAYOUT:A2-SHEET",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F6a70f5f6f00a",
+   "target": "F6a70f5f6f00a:LAYOUT:A3-SHEET",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F6a70f5f6f00a",
+   "target": "F6a70f5f6f00a:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F6a70f5f6f00a",
+   "target": "F6a70f5f6f00a:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F6a70f5f6f00a",
+   "target": "F6a70f5f6f00a:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F6a70f5f6f00a",
+   "target": "F6a70f5f6f00a:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F6a70f5f6f00a",
+   "target": "F6a70f5f6f00a:PDF:L02_A1-SHEET",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F6a70f5f6f00a",
+   "target": "F6a70f5f6f00a:PDF:L03_A2-SHEET",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F6a70f5f6f00a",
+   "target": "F6a70f5f6f00a:PDF:L04_A3-SHEET",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F5e8fcc0d41e9",
+   "target": "DISC:ARCHITECTURE",
+   "relation": "drawing_to_discipline",
+   "confidence": 0.662,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "F5e8fcc0d41e9",
+   "target": "F5e8fcc0d41e9:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F5e8fcc0d41e9",
+   "target": "F5e8fcc0d41e9:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F5e8fcc0d41e9",
+   "target": "F5e8fcc0d41e9:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F5e8fcc0d41e9",
+   "target": "F5e8fcc0d41e9:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F5e8fcc0d41e9",
+   "target": "F5e8fcc0d41e9:PDF:L00_Model_core",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F5e8fcc0d41e9",
+   "target": "REF:A-301",
+   "relation": "drawing_to_detail",
+   "label": "DETAIL 5/A-301",
+   "kind": "AI_INFERENCE",
+   "evidence": {
+    "handle": "41"
+   }
+  },
+  {
+   "source": "F2b44108ba837",
+   "target": "DISC:ARCHITECTURE",
+   "relation": "drawing_to_discipline",
+   "confidence": 0.4234,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "F2b44108ba837",
+   "target": "F2b44108ba837:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F2b44108ba837",
+   "target": "F2b44108ba837:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F2b44108ba837",
+   "target": "F2b44108ba837:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F2b44108ba837",
+   "target": "F2b44108ba837:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F2b44108ba837",
+   "target": "F2b44108ba837:PDF:L00_Model_core",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F2b44108ba837",
+   "target": "REF:A-301",
+   "relation": "drawing_to_detail",
+   "label": "DETAIL 5/A-301",
+   "kind": "AI_INFERENCE",
+   "evidence": {
+    "handle": "41"
+   }
+  },
+  {
+   "source": "F5a0ee0afa283",
+   "target": "DISC:ARCHITECTURE",
+   "relation": "drawing_to_discipline",
+   "confidence": 1.0,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "F5a0ee0afa283",
+   "target": "F5a0ee0afa283:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F5a0ee0afa283",
+   "target": "F5a0ee0afa283:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F5a0ee0afa283",
+   "target": "F5a0ee0afa283:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F5a0ee0afa283",
+   "target": "F5a0ee0afa283:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "Fcad38b06b425",
+   "target": "DISC:GRID",
+   "relation": "drawing_to_discipline",
+   "confidence": 0.75,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "Fcad38b06b425",
+   "target": "Fcad38b06b425:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fcad38b06b425",
+   "target": "Fcad38b06b425:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fcad38b06b425",
+   "target": "Fcad38b06b425:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "Fcad38b06b425",
+   "target": "Fcad38b06b425:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "Fb4ca3e3a642c",
+   "target": "Fb4ca3e3a642c:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fb4ca3e3a642c",
+   "target": "Fb4ca3e3a642c:LAYOUT:Layout2",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fb4ca3e3a642c",
+   "target": "Fb4ca3e3a642c:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fb4ca3e3a642c",
+   "target": "Fb4ca3e3a642c:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "Fb4ca3e3a642c",
+   "target": "Fb4ca3e3a642c:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F4aa5627e85d6",
+   "target": "F4aa5627e85d6:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F4aa5627e85d6",
+   "target": "F4aa5627e85d6:LAYOUT:Layout2",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F4aa5627e85d6",
+   "target": "F4aa5627e85d6:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F4aa5627e85d6",
+   "target": "F4aa5627e85d6:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F4aa5627e85d6",
+   "target": "F4aa5627e85d6:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "Fe4bb708512a1",
+   "target": "Fe4bb708512a1:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fe4bb708512a1",
+   "target": "Fe4bb708512a1:LAYOUT:Layout2",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fe4bb708512a1",
+   "target": "Fe4bb708512a1:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fe4bb708512a1",
+   "target": "Fe4bb708512a1:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "Fe4bb708512a1",
+   "target": "Fe4bb708512a1:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "Fa0f4ab2cfa69",
+   "target": "Fa0f4ab2cfa69:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fa0f4ab2cfa69",
+   "target": "Fa0f4ab2cfa69:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fa0f4ab2cfa69",
+   "target": "Fa0f4ab2cfa69:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "Ff629366ebf6e",
+   "target": "Ff629366ebf6e:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Ff629366ebf6e",
+   "target": "Ff629366ebf6e:LAYOUT:Layout2",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Ff629366ebf6e",
+   "target": "Ff629366ebf6e:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Ff629366ebf6e",
+   "target": "Ff629366ebf6e:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "Ff629366ebf6e",
+   "target": "Ff629366ebf6e:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F8ea80e29f9bb",
+   "target": "F8ea80e29f9bb:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F8ea80e29f9bb",
+   "target": "F8ea80e29f9bb:LAYOUT:Layout2",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F8ea80e29f9bb",
+   "target": "F8ea80e29f9bb:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F8ea80e29f9bb",
+   "target": "F8ea80e29f9bb:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F8ea80e29f9bb",
+   "target": "F8ea80e29f9bb:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F7f7a668fb9f5",
+   "target": "F7f7a668fb9f5:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F7f7a668fb9f5",
+   "target": "F7f7a668fb9f5:LAYOUT:Layout2",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F7f7a668fb9f5",
+   "target": "F7f7a668fb9f5:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F7f7a668fb9f5",
+   "target": "F7f7a668fb9f5:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F7f7a668fb9f5",
+   "target": "F7f7a668fb9f5:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F2075cc7ff034",
+   "target": "F2075cc7ff034:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F2075cc7ff034",
+   "target": "F2075cc7ff034:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F2075cc7ff034",
+   "target": "F2075cc7ff034:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F2075cc7ff034",
+   "target": "F2075cc7ff034:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F9f09065a0522",
+   "target": "F9f09065a0522:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F9f09065a0522",
+   "target": "F9f09065a0522:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F9f09065a0522",
+   "target": "F9f09065a0522:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F9f09065a0522",
+   "target": "F9f09065a0522:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F8cfb52e103a7",
+   "target": "DISC:CIVIL",
+   "relation": "drawing_to_discipline",
+   "confidence": 1.0,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "F8cfb52e103a7",
+   "target": "F8cfb52e103a7:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F8cfb52e103a7",
+   "target": "F8cfb52e103a7:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F8cfb52e103a7",
+   "target": "F8cfb52e103a7:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F8cfb52e103a7",
+   "target": "F8cfb52e103a7:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F0ea1ded7c22d",
+   "target": "DISC:CIVIL",
+   "relation": "drawing_to_discipline",
+   "confidence": 1.0,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "F0ea1ded7c22d",
+   "target": "F0ea1ded7c22d:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F0ea1ded7c22d",
+   "target": "F0ea1ded7c22d:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F0ea1ded7c22d",
+   "target": "F0ea1ded7c22d:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F0ea1ded7c22d",
+   "target": "F0ea1ded7c22d:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "Ff6c4c194181b",
+   "target": "DISC:ANNOTATION",
+   "relation": "drawing_to_discipline",
+   "confidence": 0.5,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "Ff6c4c194181b",
+   "target": "Ff6c4c194181b:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Ff6c4c194181b",
+   "target": "Ff6c4c194181b:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Ff6c4c194181b",
+   "target": "Ff6c4c194181b:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "Ff6c4c194181b",
+   "target": "Ff6c4c194181b:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F560d0665f018",
+   "target": "DISC:ARCHITECTURE",
+   "relation": "drawing_to_discipline",
+   "confidence": 1.0,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "F560d0665f018",
+   "target": "F560d0665f018:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F560d0665f018",
+   "target": "F560d0665f018:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F560d0665f018",
+   "target": "F560d0665f018:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F560d0665f018",
+   "target": "F560d0665f018:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "Fb9dabf6c6fb6",
+   "target": "DISC:STRUCTURE",
+   "relation": "drawing_to_discipline",
+   "confidence": 0.3548,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "Fb9dabf6c6fb6",
+   "target": "Fb9dabf6c6fb6:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fb9dabf6c6fb6",
+   "target": "Fb9dabf6c6fb6:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fb9dabf6c6fb6",
+   "target": "Fb9dabf6c6fb6:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "Fb9dabf6c6fb6",
+   "target": "Fb9dabf6c6fb6:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "Fb9dabf6c6fb6",
+   "target": "Fb9dabf6c6fb6:PDF:L00_Model_core",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "Fb9dabf6c6fb6",
+   "target": "REF:A-301",
+   "relation": "drawing_to_detail",
+   "label": "DETAIL 5/A-301",
+   "kind": "AI_INFERENCE",
+   "evidence": {
+    "handle": "41"
+   }
+  },
+  {
+   "source": "F48b5018f648c",
+   "target": "DISC:ANNOTATION",
+   "relation": "drawing_to_discipline",
+   "confidence": 0.7439,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "F48b5018f648c",
+   "target": "F48b5018f648c:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F48b5018f648c",
+   "target": "F48b5018f648c:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F48b5018f648c",
+   "target": "F48b5018f648c:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F48b5018f648c",
+   "target": "F48b5018f648c:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "Fe815e3e5601b",
+   "target": "DISC:LANDSCAPE",
+   "relation": "drawing_to_discipline",
+   "confidence": 0.3333,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "Fe815e3e5601b",
+   "target": "Fe815e3e5601b:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fe815e3e5601b",
+   "target": "Fe815e3e5601b:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "Fe815e3e5601b",
+   "target": "Fe815e3e5601b:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "Fe815e3e5601b",
+   "target": "Fe815e3e5601b:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F13ad6f6e7017",
+   "target": "DISC:STRUCTURE",
+   "relation": "drawing_to_discipline",
+   "confidence": 0.9146,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "F13ad6f6e7017",
+   "target": "F13ad6f6e7017:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F13ad6f6e7017",
+   "target": "F13ad6f6e7017:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F13ad6f6e7017",
+   "target": "F13ad6f6e7017:LAYOUT:SHEET",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F13ad6f6e7017",
+   "target": "F13ad6f6e7017:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F13ad6f6e7017",
+   "target": "F13ad6f6e7017:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F13ad6f6e7017",
+   "target": "F13ad6f6e7017:PDF:L02_SHEET",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F84f1212b8309",
+   "target": "DISC:STRUCTURE",
+   "relation": "drawing_to_discipline",
+   "confidence": 0.9146,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "F84f1212b8309",
+   "target": "F84f1212b8309:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F84f1212b8309",
+   "target": "F84f1212b8309:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F84f1212b8309",
+   "target": "F84f1212b8309:LAYOUT:SHEET",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F84f1212b8309",
+   "target": "F84f1212b8309:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F84f1212b8309",
+   "target": "F84f1212b8309:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F84f1212b8309",
+   "target": "F84f1212b8309:PDF:L02_SHEET",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F74ce238adf39",
+   "target": "DISC:STRUCTURE",
+   "relation": "drawing_to_discipline",
+   "confidence": 0.9146,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "F74ce238adf39",
+   "target": "F74ce238adf39:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F74ce238adf39",
+   "target": "F74ce238adf39:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F74ce238adf39",
+   "target": "F74ce238adf39:LAYOUT:SHEET",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F74ce238adf39",
+   "target": "F74ce238adf39:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F74ce238adf39",
+   "target": "F74ce238adf39:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F74ce238adf39",
+   "target": "F74ce238adf39:PDF:L02_SHEET",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "F22e101377ce4",
+   "target": "DISC:STRUCTURE",
+   "relation": "drawing_to_discipline",
+   "confidence": 1.0,
+   "kind": "AI_INFERENCE"
+  },
+  {
+   "source": "F22e101377ce4",
+   "target": "F22e101377ce4:LAYOUT:Layout1",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F22e101377ce4",
+   "target": "F22e101377ce4:LAYOUT:Model",
+   "relation": "drawing_to_layout"
+  },
+  {
+   "source": "F22e101377ce4",
+   "target": "F22e101377ce4:DXF",
+   "relation": "drawing_to_dxf"
+  },
+  {
+   "source": "F22e101377ce4",
+   "target": "F22e101377ce4:PDF:L00_Model",
+   "relation": "drawing_to_pdf"
+  },
+  {
+   "source": "Fb4ca3e3a642c",
+   "target": "Fcad38b06b425",
+   "relation": "drawing_to_xref",
+   "xref_name": "GRID",
+   "reference_type": "attachment",
+   "status": "RESOLVED",
+   "instance_count": 1
+  },
+  {
+   "source": "F4aa5627e85d6",
+   "target": "Fb4ca3e3a642c",
+   "relation": "drawing_to_xref",
+   "xref_name": "MID",
+   "reference_type": "overlay",
+   "status": "RESOLVED",
+   "instance_count": 1
+  },
+  {
+   "source": "F4aa5627e85d6",
+   "target": "F5a0ee0afa283",
+   "relation": "drawing_to_xref",
+   "xref_name": "DOORS",
+   "reference_type": "attachment",
+   "status": "UNLOADED",
+   "instance_count": 2
+  },
+  {
+   "source": "Fe4bb708512a1",
+   "target": "Fb4ca3e3a642c",
+   "relation": "drawing_to_xref",
+   "xref_name": "MID",
+   "reference_type": "overlay",
+   "status": "RESOLVED",
+   "instance_count": 1
+  },
+  {
+   "source": "Fe4bb708512a1",
+   "target": "F5a0ee0afa283",
+   "relation": "drawing_to_xref",
+   "xref_name": "DOORS",
+   "reference_type": "attachment",
+   "status": "RESOLVED",
+   "instance_count": 2
+  },
+  {
+   "source": "Ff629366ebf6e",
+   "target": "MISSING:GHOST",
+   "relation": "drawing_to_xref",
+   "xref_name": "GHOST",
+   "reference_type": "attachment",
+   "status": "MISSING",
+   "instance_count": 1
+  },
+  {
+   "source": "F8ea80e29f9bb",
+   "target": "F7f7a668fb9f5",
+   "relation": "drawing_to_xref",
+   "xref_name": "NM_MID",
+   "reference_type": "attachment",
+   "status": "RESOLVED",
+   "instance_count": 1
+  },
+  {
+   "source": "F7f7a668fb9f5",
+   "target": "MISSING:GHOST2",
+   "relation": "drawing_to_xref",
+   "xref_name": "GHOST2",
+   "reference_type": "attachment",
+   "status": "MISSING",
+   "instance_count": 1
+  },
+  {
+   "source": "F2075cc7ff034",
+   "target": "F9f09065a0522",
+   "relation": "drawing_to_xref",
+   "xref_name": "CIRC_B",
+   "reference_type": "attachment",
+   "status": "RESOLVED",
+   "instance_count": 1
+  },
+  {
+   "source": "F9f09065a0522",
+   "target": "F2075cc7ff034",
+   "relation": "drawing_to_xref",
+   "xref_name": "CIRC_A",
+   "reference_type": "attachment",
+   "status": "RESOLVED",
+   "instance_count": 1
+  },
+  {
+   "source": "F6a70f5f6f00a",
+   "target": "REVGROUP:A-A1",
+   "relation": "drawing_to_revision",
+   "filename_revision": null,
+   "titleblock_revision": "0"
+  },
+  {
+   "source": "F13ad6f6e7017",
+   "target": "REVGROUP:S-201",
+   "relation": "drawing_to_revision",
+   "filename_revision": "A",
+   "titleblock_revision": "A"
+  },
+  {
+   "source": "F84f1212b8309",
+   "target": "REVGROUP:S-201",
+   "relation": "drawing_to_revision",
+   "filename_revision": "B",
+   "titleblock_revision": "A"
+  },
+  {
+   "source": "F74ce238adf39",
+   "target": "REVGROUP:S-201",
+   "relation": "drawing_to_revision",
+   "filename_revision": "C",
+   "titleblock_revision": "C"
+  }
+ ]
+}

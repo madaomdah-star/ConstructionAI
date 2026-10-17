@@ -1,0 +1,84 @@
+{
+  "system_status": "READY",
+  "results": [
+    {
+      "test": "AutoCAD API",
+      "result": "PASS",
+      "detail": "AutoCAD 2027 at C:\\Program Files\\Autodesk\\AutoCAD 2027",
+      "seconds": 6.43,
+      "traceback": null
+    },
+    {
+      "test": "Core Console",
+      "result": "PASS",
+      "detail": "Core Console produced valid DXF (122430 bytes, version AC1032, entities {'LINE': 1, 'CIRCLE': 1, 'TEXT': 1}) in 2.2s",
+      "seconds": 0.0,
+      "traceback": null
+    },
+    {
+      "test": "DXF export",
+      "result": "PASS",
+      "detail": "AutoCAD exported AC1032 ASCII DXF (77243 B); handle-level fidelity VERIFIED; 6/6 entities",
+      "seconds": 2.02,
+      "traceback": null
+    },
+    {
+      "test": "DXF parser",
+      "result": "PASS",
+      "detail": "ezdxf parsed model space {'LINE': 1, 'CIRCLE': 1, 'LWPOLYLINE': 1, 'TEXT': 1, 'MTEXT': 1, 'INSERT': 1}",
+      "seconds": 0.0,
+      "traceback": null
+    },
+    {
+      "test": "PDF plotting",
+      "result": "PASS",
+      "detail": "DWG To PDF.pc3 produced a valid A4 PDF; 112 media sizes available",
+      "seconds": 0.0,
+      "traceback": null
+    },
+    {
+      "test": "Arabic text",
+      "result": "PASS",
+      "detail": "Arabic TEXT/MTEXT/ATTRIB identical in AutoCAD probe, DXF and clean JSON text",
+      "seconds": 0.05,
+      "traceback": null
+    },
+    {
+      "test": "JSON validation",
+      "result": "PASS",
+      "detail": "UTF-8 round-trip ok, NaN/Inf -> null reported (2), schema rejected 3/3 invalid documents",
+      "seconds": 0.11,
+      "traceback": null
+    },
+    {
+      "test": "SQLite",
+      "result": "PASS",
+      "detail": "SQLite 3.50.4, journal=wal, checkpoint invalidation by hash/version ok",
+      "seconds": 0.01,
+      "traceback": null
+    },
+    {
+      "test": "Geometry math",
+      "result": "PASS",
+      "detail": "9/9 closed-form checks (exact bulge arcs and areas)",
+      "seconds": 0.01,
+      "traceback": null
+    },
+    {
+      "test": "XREF matrices",
+      "result": "PASS",
+      "detail": "25 transforms vs ezdxf oracle (max rel err 2.5e-16); nested, multiple insertion, decomposition, mm->inch factor ok",
+      "seconds": 0.01,
+      "traceback": null
+    },
+    {
+      "test": "Spatial index",
+      "result": "PASS",
+      "detail": "bbox query 85 == brute force 85; nearest-text and persisted reload ok",
+      "seconds": 0.06,
+      "traceback": null
+    }
+  ],
+  "work_dir": "C:\\Users\\Hamdy\\AppData\\Local\\Temp\\cadaip_selftest_8xzkfe0e",
+  "generated": "2026-10-09 12:29:57"
+}

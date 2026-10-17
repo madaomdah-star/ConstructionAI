@@ -1,0 +1,36 @@
+{
+ "schema_version": "1.0",
+ "kind": "texts",
+ "drawing_id": "F8cfb52e103a7",
+ "text_count": 1,
+ "text_quality_score": 1.0,
+ "texts": [
+  {
+   "id": "F8cfb52e103a7:T:31",
+   "raw_text": "SITE BOUNDARY (inches)",
+   "clean_text": "SITE BOUNDARY (inches)",
+   "entity_type": "TEXT",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F8cfb52e103a7",
+    "drawing": "05_UNITS\\INCH.dwg",
+    "handle": "31",
+    "layer": "C-SITE",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": null,
+   "height": 2.0,
+   "insert": [
+    5.0,
+    5.0,
+    0.0
+   ],
+   "scope": "layout"
+  }
+ ]
+}

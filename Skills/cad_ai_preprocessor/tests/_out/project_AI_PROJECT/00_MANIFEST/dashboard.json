@@ -1,0 +1,13 @@
+{
+ "total_drawings": 27,
+ "verified": 14,
+ "warnings": 9,
+ "incomplete": 3,
+ "failed": 1,
+ "missing_xrefs": 3,
+ "unsupported_entities": 1,
+ "unreadable_texts": 0,
+ "unit_conflicts": 0,
+ "revision_conflicts": 2,
+ "verdict": "PROJECT REQUIRES REVIEW"
+}

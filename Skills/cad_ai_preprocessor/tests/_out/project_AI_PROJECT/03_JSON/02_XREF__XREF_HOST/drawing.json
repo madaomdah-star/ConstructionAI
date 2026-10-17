@@ -1,0 +1,786 @@
+{
+ "schema_version": "1.0",
+ "kind": "drawing",
+ "drawing_id": "Fe4bb708512a1",
+ "source": {
+  "rel_path": "02_XREF\\XREF_HOST.dwg",
+  "full_path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\02_XREF\\XREF_HOST.dwg",
+  "sha256": "29625c9993c02f7f157b4397e2f2ee4dbe9b4955b374c75be3a54662bd711e1c",
+  "modified_utc": 1791537274.0,
+  "selected_by_user": true,
+  "added_as_xref_dependency": false,
+  "authoritative_reader": "AutoCAD 2027 Core Console (AutoLISP probe, read-only)"
+ },
+ "status": "VERIFIED",
+ "stage_status": {
+  "dwg_probe": "VERIFIED",
+  "xref": "VERIFIED",
+  "dxf_export": "VERIFIED",
+  "geometry": "VERIFIED",
+  "text": "VERIFIED",
+  "pdf": "VERIFIED",
+  "json": "VERIFIED"
+ },
+ "cad_fact": {
+  "header": {
+   "DWGNAME": "XREF_HOST.dwg",
+   "DWGPREFIX": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\02_XREF\\",
+   "ACADVER": "26.0",
+   "INSUNITS": "1",
+   "MEASUREMENT": "0",
+   "LUNITS": "2",
+   "LUPREC": "4",
+   "AUNITS": "0",
+   "INSBASE": "0.000000000000000,0.000000000000000,0.000000000000000",
+   "EXTMIN": "-15.74803149606299,-39.37007874015748,0.000000000000000",
+   "EXTMAX": "5000.000000000000,1000.000000000000,0.000000000000000",
+   "LIMMIN": "0.000000000000000,0.000000000000000,0.000000000000000",
+   "LIMMAX": "12.00000000000000,9.000000000000000,0.000000000000000",
+   "DIMSCALE": "1.000000000000000",
+   "DIMLFAC": "1.000000000000000",
+   "LTSCALE": "1.000000000000000",
+   "DWGCODEPAGE": "ANSI_1252",
+   "TDCREATE": "2461323.510104167",
+   "TDUPDATE": "2461323.510115741",
+   "PROXYGRAPHICS": "1",
+   "PSTYLEMODE": "1",
+   "TILEMODE": "1",
+   "CANNOSCALE": "1:1",
+   "CANNOSCALEVALUE": "1.000000000000000",
+   "XLOADCTL": "2",
+   "MIRRTEXT": "0",
+   "FONTALT": "simplex.shx",
+   "PDMODE": "0"
+  },
+  "layers": [
+   {
+    "name": "0",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "10",
+    "true_color": null
+   },
+   {
+    "name": "Defpoints",
+    "color": 7,
+    "is_off": true,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": false,
+    "handle": "26B",
+    "true_color": null
+   },
+   {
+    "name": "GRID|G-GRID",
+    "color": 8,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 48,
+    "plot": true,
+    "handle": "26F",
+    "true_color": null
+   },
+   {
+    "name": "DOORS|A-DOOR",
+    "color": 3,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 48,
+    "plot": true,
+    "handle": "275",
+    "true_color": null
+   }
+  ],
+  "text_styles": [
+   {
+    "name": "Standard",
+    "font": "arial.ttf",
+    "bigfont": "",
+    "flags": 0,
+    "height": 0.0,
+    "handle": "11"
+   },
+   {
+    "name": "Annotative",
+    "font": "arial.ttf",
+    "bigfont": "",
+    "flags": 0,
+    "height": 0.0,
+    "handle": "DC"
+   },
+   {
+    "name": "MID|Standard",
+    "font": "arial.ttf",
+    "bigfont": "",
+    "flags": 48,
+    "height": 0.0,
+    "handle": "11"
+   },
+   {
+    "name": "MID|Annotative",
+    "font": "arial.ttf",
+    "bigfont": "",
+    "flags": 48,
+    "height": 0.0,
+    "handle": "DC"
+   },
+   {
+    "name": "GRID|Standard",
+    "font": "txt",
+    "bigfont": "",
+    "flags": 48,
+    "height": 0.0,
+    "handle": "29"
+   },
+   {
+    "name": "DOORS|Standard",
+    "font": "txt",
+    "bigfont": "",
+    "flags": 48,
+    "height": 0.0,
+    "handle": "29"
+   }
+  ],
+  "layouts": [
+   {
+    "name": "Layout1",
+    "tab_order": 1,
+    "handle": "59",
+    "device": "None",
+    "paper": "",
+    "style_sheet": "",
+    "paper_w": 0.0,
+    "paper_h": 0.0,
+    "paper_units": 0,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "is_model": false
+   },
+   {
+    "name": "Layout2",
+    "tab_order": 2,
+    "handle": "5E",
+    "device": "None",
+    "paper": "",
+    "style_sheet": "",
+    "paper_w": 0.0,
+    "paper_h": 0.0,
+    "paper_units": 0,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "is_model": false
+   },
+   {
+    "name": "Model",
+    "tab_order": 0,
+    "handle": "22",
+    "device": "none_device",
+    "paper": "ANSI_A_(8.50_x_11.00_Inches)",
+    "style_sheet": "",
+    "paper_w": 215.8999938964844,
+    "paper_h": 279.3999938964844,
+    "paper_units": 0,
+    "rotation": 1,
+    "plot_type": 0,
+    "margins": [
+     6.349999904632568,
+     19.04999923706055,
+     6.350006103515625,
+     19.04998779296875
+    ],
+    "is_model": true
+   }
+  ],
+  "blocks": [
+   {
+    "name": "MID",
+    "flags": 44,
+    "xref_path": ".\\MID.dwg",
+    "base_point": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "entity_count": 0,
+    "type_counts": {},
+    "handle": "266",
+    "is_xref": true,
+    "is_overlay": true
+   },
+   {
+    "name": "GRID",
+    "flags": 36,
+    "xref_path": ".\\GRID.dwg",
+    "base_point": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "entity_count": 0,
+    "type_counts": {},
+    "handle": "269",
+    "is_xref": true,
+    "is_overlay": false
+   },
+   {
+    "name": "DOORS",
+    "flags": 36,
+    "xref_path": ".\\DOORS.dwg",
+    "base_point": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "entity_count": 0,
+    "type_counts": {},
+    "handle": "273",
+    "is_xref": true,
+    "is_overlay": false
+   }
+  ],
+  "entity_counts_by_layout": {
+   "Layout1": {},
+   "Layout2": {},
+   "Model": {
+    "INSERT": 3,
+    "LINE": 1
+   }
+  },
+  "xref_definitions": [
+   {
+    "id": "Fe4bb708512a1:MID",
+    "host_file_id": "Fe4bb708512a1",
+    "host_drawing": "02_XREF\\XREF_HOST.dwg",
+    "xref_name": "MID",
+    "stored_path": ".\\MID.dwg",
+    "reference_type": "overlay",
+    "autocad_state": "loaded",
+    "autocad_loaded_path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\02_XREF\\MID.dwg",
+    "resolution_method": "relative_to_host",
+    "resolved_path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\02_XREF\\MID.dwg",
+    "candidates": [
+     "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\02_XREF\\MID.dwg"
+    ],
+    "child_file_id": "Fb4ca3e3a642c",
+    "found": true,
+    "is_direct": true,
+    "nesting": "direct",
+    "block_base_point": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "loaded_entity_count": 2,
+    "instance_count": 1,
+    "host_units": "inch",
+    "child_units": "inch",
+    "child_model_entity_count": 2,
+    "child_insbase": "0.000000000000000,0.000000000000000,0.000000000000000",
+    "status": "RESOLVED"
+   },
+   {
+    "id": "Fe4bb708512a1:GRID",
+    "host_file_id": "Fe4bb708512a1",
+    "host_drawing": "02_XREF\\XREF_HOST.dwg",
+    "xref_name": "GRID",
+    "stored_path": ".\\GRID.dwg",
+    "reference_type": "attachment",
+    "autocad_state": "loaded",
+    "autocad_loaded_path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\02_XREF\\GRID.dwg",
+    "resolution_method": "relative_to_host",
+    "resolved_path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\02_XREF\\GRID.dwg",
+    "candidates": [
+     "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\02_XREF\\GRID.dwg"
+    ],
+    "child_file_id": "Fcad38b06b425",
+    "found": true,
+    "is_direct": false,
+    "nesting": "nested_or_unreferenced",
+    "block_base_point": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "loaded_entity_count": 18,
+    "instance_count": 0,
+    "host_units": "inch",
+    "child_units": "mm",
+    "child_model_entity_count": 18,
+    "child_insbase": "0,0,0",
+    "status": "RESOLVED"
+   },
+   {
+    "id": "Fe4bb708512a1:DOORS",
+    "host_file_id": "Fe4bb708512a1",
+    "host_drawing": "02_XREF\\XREF_HOST.dwg",
+    "xref_name": "DOORS",
+    "stored_path": ".\\DOORS.dwg",
+    "reference_type": "attachment",
+    "autocad_state": "loaded",
+    "autocad_loaded_path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\02_XREF\\DOORS.dwg",
+    "resolution_method": "relative_to_host",
+    "resolved_path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\02_XREF\\DOORS.dwg",
+    "candidates": [
+     "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\02_XREF\\DOORS.dwg"
+    ],
+    "child_file_id": "F5a0ee0afa283",
+    "found": true,
+    "is_direct": true,
+    "nesting": "direct",
+    "block_base_point": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "loaded_entity_count": 3,
+    "instance_count": 2,
+    "host_units": "inch",
+    "child_units": "mm",
+    "child_model_entity_count": 3,
+    "child_insbase": "0,0,0",
+    "status": "RESOLVED"
+   }
+  ]
+ },
+ "derived": {
+  "extraction_stats": {
+   "layout_entities": 4,
+   "block_definition_entities": 0,
+   "type_counts": {
+    "INSERT": 3,
+    "LINE": 1
+   },
+   "texts": 0,
+   "unsupported": 0,
+   "sanity_counts": {}
+  },
+  "model_content_core_bbox": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1000.0,
+    1000.0
+   ]
+  ],
+  "dxf": {
+   "size_bytes": 125899,
+   "ascii": true,
+   "sections": [
+    "HEADER",
+    "CLASSES",
+    "TABLES",
+    "BLOCKS",
+    "ENTITIES",
+    "OBJECTS",
+    "ACDSDATA"
+   ],
+   "recovered": false,
+   "audit_errors": [],
+   "version": "AC1032"
+  },
+  "text_quality": {
+   "text_quality_score": null,
+   "score_definition": "texts without encoding/garbling problems / all texts (empty texts reported separately)",
+   "text_count": 0,
+   "problem_texts": 0,
+   "empty_texts": 0,
+   "missing_fonts": {},
+   "autocad_font_substitutions": [],
+   "styles": [
+    {
+     "style": "Standard",
+     "font": "arial.ttf",
+     "bigfont": "",
+     "font_found": "C:\\Windows\\Fonts\\arial.ttf",
+     "bigfont_found": null,
+     "missing": []
+    },
+    {
+     "style": "Annotative",
+     "font": "arial.ttf",
+     "bigfont": "",
+     "font_found": "C:\\Windows\\Fonts\\arial.ttf",
+     "bigfont_found": null,
+     "missing": []
+    },
+    {
+     "style": "MID|Standard",
+     "font": "arial.ttf",
+     "bigfont": "",
+     "font_found": "C:\\Windows\\Fonts\\arial.ttf",
+     "bigfont_found": null,
+     "missing": []
+    },
+    {
+     "style": "MID|Annotative",
+     "font": "arial.ttf",
+     "bigfont": "",
+     "font_found": "C:\\Windows\\Fonts\\arial.ttf",
+     "bigfont_found": null,
+     "missing": []
+    },
+    {
+     "style": "GRID|Standard",
+     "font": "txt",
+     "bigfont": "",
+     "font_found": "C:\\Program Files\\Autodesk\\AutoCAD 2027\\Fonts\\txt.shx",
+     "bigfont_found": null,
+     "missing": []
+    },
+    {
+     "style": "DOORS|Standard",
+     "font": "txt",
+     "bigfont": "",
+     "font_found": "C:\\Program Files\\Autodesk\\AutoCAD 2027\\Fonts\\txt.shx",
+     "bigfont_found": null,
+     "missing": []
+    }
+   ],
+   "styles_in_use": {}
+  }
+ },
+ "ai_inference": {
+  "title_block": {
+   "source_kind": null,
+   "fields": {
+    "project": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "drawing_number": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "drawing_title": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "revision": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "date": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "discipline": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "scale": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "status": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "designer": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "checker": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "approver": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "consultant": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "contractor": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "client": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    }
+   },
+   "status_flags": []
+  },
+  "classification": {
+   "kind": "AI_INFERENCE",
+   "disciplines": [],
+   "confidence_definition": "category evidence weight / total evidence weight; weights: title block 5.0, file name 2.0, layer 1.0 x entity share, text 0.5 x min(hits,10)/10",
+   "layer_classification": {
+    "0": [],
+    "Defpoints": [],
+    "GRID|G-GRID": [
+     {
+      "category": "GRID",
+      "evidence": "layer name matches /\\bGRID/"
+     }
+    ],
+    "DOORS|A-DOOR": [
+     {
+      "category": "ARCHITECTURE",
+      "evidence": "layer name matches /\\bDOOR/"
+     }
+    ]
+   },
+   "note": "inference only - not an engineering fact"
+  },
+  "rule": "AI_INFERENCE values are never CAD facts; check evidence before use"
+ },
+ "units": {
+  "unit": "inch",
+  "confidence": 1.0,
+  "method": "INSUNITS",
+  "evidence": [
+   "INSUNITS=1",
+   "MEASUREMENT=0"
+  ],
+  "evidence_detail": [
+   {
+    "source": "insunits",
+    "unit": "inch",
+    "detail": "INSUNITS=1"
+   },
+   {
+    "source": "measurement",
+    "system": "imperial",
+    "detail": "MEASUREMENT=0"
+   }
+  ],
+  "conflicts": [],
+  "confidence_definition": "agreeing evidence sources / evidence sources that state a unit",
+  "metres_per_unit": 0.0254
+ },
+ "chunks": [
+  {
+   "chunk_id": "Model__0__001",
+   "file": "chunks/Model__0__001.json",
+   "layout": "Model",
+   "layer": "0",
+   "entity_count": 4,
+   "type_counts": {
+    "INSERT": 3,
+    "LINE": 1
+   },
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    1000.0,
+    1000.0,
+    0.0
+   ]
+  }
+ ],
+ "outputs": {
+  "dxf": "01_DXF\\02_XREF__XREF_HOST.dxf",
+  "texts": "04_TEXT/02_XREF__XREF_HOST/texts.json",
+  "quantities": "05_GEOMETRY/02_XREF__XREF_HOST/quantities.json",
+  "spatial_index": "07_SPATIAL_INDEX/02_XREF__XREF_HOST",
+  "pdf": [
+   {
+    "layout": "Model",
+    "plan": {
+     "index": 0,
+     "layout": "Model",
+     "is_model": true,
+     "plot": true,
+     "skip_reason": null,
+     "media": "ISO full bleed A1 (841.00 x 594.00 MM)",
+     "orientation": "L",
+     "area": "E",
+     "scale": "F",
+     "offset": "C",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [
+      "Model space has no paper size of its own: plotted to extents, fit to ISO A1 (landscape by extents aspect)",
+      "no plot style table (colours preserved for visual QA)"
+     ],
+     "warnings": [],
+     "expected_page_mm": [
+      841.0,
+      594.0
+     ],
+     "out_name": "L00_Model",
+     "window": null
+    },
+    "plotted": true,
+    "isolated_retry": false,
+    "status": "VERIFIED",
+    "pdf": "02_PDF\\02_XREF__XREF_HOST\\02_XREF__XREF_HOST__L00_Model.pdf",
+    "validation": {
+     "path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\_out\\project_AI_PROJECT\\02_PDF\\02_XREF__XREF_HOST\\02_XREF__XREF_HOST__L00_Model.pdf",
+     "exists": true,
+     "opens": true,
+     "checks": [
+      {
+       "name": "page_count",
+       "ok": true,
+       "expected": 1,
+       "found": 1
+      },
+      {
+       "name": "page_1_size",
+       "ok": true,
+       "expected": [
+        841.0,
+        594.0
+       ],
+       "found": [
+        841.02,
+        594.08
+       ]
+      },
+      {
+       "name": "page_1_non_empty",
+       "ok": true
+      }
+     ],
+     "suspicious": [],
+     "status": "VERIFIED",
+     "size_bytes": 3642,
+     "page_count": 1,
+     "pages": [
+      {
+       "page": 1,
+       "width_mm": 841.02,
+       "height_mm": 594.08,
+       "ink_ratio": 0.003126,
+       "vector_paths": 38,
+       "text_words": 0,
+       "images": 0,
+       "page_size_ok": true
+      }
+     ]
+    },
+    "preview": {
+     "png": "09_PREVIEWS\\02_XREF__XREF_HOST\\model.png",
+     "width_px": 2000,
+     "height_px": 1413
+    }
+   },
+   {
+    "layout": "Layout1",
+    "plan": {
+     "index": 1,
+     "layout": "Layout1",
+     "is_model": false,
+     "plot": false,
+     "skip_reason": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot",
+     "media": null,
+     "orientation": "L",
+     "area": "L",
+     "scale": "1:1",
+     "offset": "0,0",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [],
+     "warnings": [],
+     "expected_page_mm": null,
+     "out_name": "L01_Layout1",
+     "window": null
+    },
+    "plotted": false,
+    "isolated_retry": false,
+    "status": "NOT_PLOTTED",
+    "reason": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot"
+   },
+   {
+    "layout": "Layout2",
+    "plan": {
+     "index": 2,
+     "layout": "Layout2",
+     "is_model": false,
+     "plot": false,
+     "skip_reason": "LAYOUT_EMPTY: layout 'Layout2' contains no entities besides its paper-space viewport; nothing to plot",
+     "media": null,
+     "orientation": "L",
+     "area": "L",
+     "scale": "1:1",
+     "offset": "0,0",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [],
+     "warnings": [],
+     "expected_page_mm": null,
+     "out_name": "L02_Layout2",
+     "window": null
+    },
+    "plotted": false,
+    "isolated_retry": false,
+    "status": "NOT_PLOTTED",
+    "reason": "LAYOUT_EMPTY: layout 'Layout2' contains no entities besides its paper-space viewport; nothing to plot"
+   }
+  ],
+  "qa_dir": "08_QA/02_XREF__XREF_HOST"
+ },
+ "completeness": {
+  "geometry_extraction": 1.0,
+  "text_extraction": 1.0,
+  "layer_extraction": 1.0,
+  "block_extraction": 1.0,
+  "xref_extraction": 1.0,
+  "layout_extraction": 1.0,
+  "unsupported_entities": 0,
+  "overall": 1.0,
+  "note": "percentages describe extraction coverage only; the drawing status (VERIFIED) is decided by the quality gates - e.g. a missing XREF makes a drawing INCOMPLETE regardless of percentage"
+ },
+ "findings": []
+}

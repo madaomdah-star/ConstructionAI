@@ -1,0 +1,43 @@
+{
+ "schema_version": "1.0",
+ "drawing_id": "F5a0ee0afa283",
+ "units": "mm",
+ "scope": "model space",
+ "primitive_quantities": {
+  "A-DOOR": {
+   "counts": {
+    "INSERT": 3
+   },
+   "total_length": {
+    "value": 0.0,
+    "unit": "mm",
+    "sources": 0,
+    "method": "sum of entity lengths (curves flattened, sagitta 0.01 units; arcs/circles exact)",
+    "approximated_entities": 0
+   },
+   "closed_area": {
+    "value": 0.0,
+    "unit": "mm^2",
+    "sources": 0,
+    "method": "sum of areas of closed polylines/circles (shapely)",
+    "note": "overlapping boundaries are not de-duplicated"
+   },
+   "closed_boundaries": 0
+  }
+ },
+ "hatch_area_total": {
+  "value": 0,
+  "unit": "mm^2",
+  "method": "even-odd area of hatch boundaries"
+ },
+ "block_counts": {
+  "DOOR-900": 1,
+  "DOOR-1000": 1,
+  "DOOR-1100": 1
+ },
+ "engineering_quantities": {
+  "status": "NOT_COMPUTED",
+  "reason": "concrete volume, reinforcement tonnage, waterproofing and liner quantities need thickness/depth/bar schedules that 2D geometry does not state; computing them would require assumptions"
+ },
+ "confidence_note": "primitive quantities are exact sums of the extracted geometry; their engineering meaning depends on layer usage and drafting practice"
+}

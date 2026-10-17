@@ -1,0 +1,36 @@
+{
+ "stage": "geometry",
+ "status": "VERIFIED",
+ "checks": [
+  {
+   "name": "all_layout_entities_extracted",
+   "status": "VERIFIED",
+   "expected": 7,
+   "found": 7,
+   "detail": ""
+  },
+  {
+   "name": "geometry_errors",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  }
+ ],
+ "findings": [],
+ "metrics": {
+  "layout_entities": 7,
+  "block_definition_entities": 12,
+  "type_counts": {
+   "LWPOLYLINE": 2,
+   "LINE": 1,
+   "TEXT": 2,
+   "VIEWPORT": 2,
+   "INSERT": 1,
+   "ATTDEF": 11
+  },
+  "texts": 24,
+  "unsupported": 0,
+  "sanity_counts": {}
+ }
+}

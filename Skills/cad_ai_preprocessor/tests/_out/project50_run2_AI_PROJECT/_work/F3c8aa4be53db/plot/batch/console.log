@@ -1,0 +1,87 @@
+Redirect stdout (file: C:\Users\Hamdy\AppData\Local\Temp\accc409322).
+AcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto
+AutoCAD Core Engine Console - Copyright 2026 Autodesk, Inc.  All rights reserved. (X.60.0.0)
+
+Execution Path:
+C:\Program Files\Autodesk\AutoCAD 2027\accoreconsole.exe
+Current Directory: D:\kharafinational\cad_ai_preprocessor\tests\_out\project50_run2_AI_PROJECT\_work\F3c8aa4be53db\plot\batch
+
+Version Number: X.60.0.0 (UNICODE)
+LogFilePath has been set to the working folder.
+CoreHeartBeat
+Regenerating model.
+
+**** System Variable Changed ****
+3 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command:
+Command:
+
+Command:
+Command: FILEDIA
+
+Enter new value for FILEDIA <0>: 0
+
+Command: CMDDIA
+
+Enter new value for CMDDIA <0>: 0
+
+Command: BACKGROUNDPLOT
+
+Enter new value for BACKGROUNDPLOT <2>: 0
+
+Command: -PLOT
+Detailed plot configuration? [Yes/No] <No>: Y
+
+Enter a layout name or [?] <Model>: Model
+Enter an output device name or [?] <HP LaserJet 1020>: DWG To PDF.pc3
+Enter paper size or [?] <ANSI A (11.00 x 8.50 Inches)>: ISO full bleed A1 (594.00 x 841.00 MM)
+Enter paper units [Inches/Millimeters] <Millimeters>: M
+Enter drawing orientation [Portrait/Landscape] <Portrait>: P
+Plot upside down? [Yes/No] <No>: N
+Enter plot area [Display/Extents/Limits/View/Window] <Limits>: E
+Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <1=1>: F
+Enter plot offset (x,y) or [Center] <0.00,0.00>: C
+Plot with plot styles? [Yes/No] <No>: Y
+Enter plot style table name or [?] (enter . for none) <>: .
+Plot with lineweights? [Yes/No] <No>: Y
+Enter shade plot setting [As displayed/legacy Wireframe/legacy Hidden/Visual styles/Rendered] <As displayed>: A
+
+Enter file name <D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project50\01_ARCH\FIFTY-Model.pdf>: D:\kharafinational\cad_ai_preprocessor\tests\_out\project50_run2_AI_PROJECT\_work\F3c8aa4be53db\plot\batch\L00_Model.pdf
+Save changes to page setup [Yes/No]? <N> N
+Proceed with plot [Yes/No] <Y>: Y
+Effective plotting area:  594.00 wide by 594.03 high
+
+Plotting viewport 2.
+
+Command: -PLOT
+Detailed plot configuration? [Yes/No] <No>: Y
+
+Enter a layout name or [?] <Model>: Model
+Enter an output device name or [?] <HP LaserJet 1020>: DWG To PDF.pc3
+Enter paper size or [?] <ISO full bleed A1 (594.00 x 841.00 MM)>: ISO full bleed A1 (841.00 x 594.00 MM)
+Enter paper units [Inches/Millimeters] <Millimeters>: M
+Enter drawing orientation [Portrait/Landscape] <Landscape>: L
+Plot upside down? [Yes/No] <No>: N
+Enter plot area [Display/Extents/Limits/View/Window] <Limits>: W
+Enter lower left corner of window <0.000000,0.000000>: -105.000000,-205.651768
+Enter upper right corner of window <0.000000,0.000000>: 2205.000000,605.000000
+Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <1=1>: F
+Enter plot offset (x,y) or [Center] <0.00,0.00>: C
+Plot with plot styles? [Yes/No] <No>: Y
+Enter plot style table name or [?] (enter . for none) <>: .
+Plot with lineweights? [Yes/No] <No>: Y
+Enter shade plot setting [As displayed/legacy Wireframe/legacy Hidden/Visual styles/Rendered] <As displayed>: A
+
+Enter file name <D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project50\01_ARCH\FIFTY-Model.pdf>: D:\kharafinational\cad_ai_preprocessor\tests\_out\project50_run2_AI_PROJECT\_work\F3c8aa4be53db\plot\batch\L00_Model_core.pdf
+Save changes to page setup [Yes/No]? <N> N
+Proceed with plot [Yes/No] <Y>: Y
+Effective plotting area:  841.00 wide by 295.13 high
+
+Plotting viewport 2.
+
+Command: (princ "@@PLOT_END")
+@@PLOT_END"@@PLOT_END"
+

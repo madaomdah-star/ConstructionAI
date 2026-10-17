@@ -1,0 +1,45 @@
+FILEDIA
+0
+CMDDIA
+0
+BACKGROUNDPLOT
+0
+-PLOT
+Y
+Model
+DWG To PDF.pc3
+ISO full bleed A1 (841.00 x 594.00 MM)
+M
+L
+N
+E
+F
+C
+Y
+.
+Y
+A
+D:\kharafinational\cad_ai_preprocessor\tests\_out\project_AI_PROJECT\_work\F13ad6f6e7017\plot\batch\L00_Model.pdf
+N
+Y
+-PLOT
+Y
+SHEET
+DWG To PDF.pc3
+ISO full bleed A3 (420.00 x 297.00 MM)
+M
+L
+N
+L
+1:1
+0,0
+Y
+.
+Y
+N
+N
+N
+D:\kharafinational\cad_ai_preprocessor\tests\_out\project_AI_PROJECT\_work\F13ad6f6e7017\plot\batch\L02_SHEET.pdf
+N
+Y
+(princ "@@PLOT_END")

@@ -1,0 +1,66 @@
+# Texts - 01_ARCH\MULTILAYOUT_A.dwg
+
+text_quality_score: 1.0
+
+## A1-SHEET
+
+- `47` TEXT (layer A-SHEET): SHEET A1-SHEET
+- `4B` ATTRIB [PROJECT] (layer 0): KHARAFI NATIONAL - TEST
+- `4C` ATTRIB [DWG_NO] (layer 0): A-A1
+- `4D` ATTRIB [TITLE] (layer 0): GENERAL ARRANGEMENT A1-SHEET
+- `4E` ATTRIB [REV] (layer 0): 0
+- `4F` ATTRIB [DATE] (layer 0): 2026-09-30
+- `50` ATTRIB [SCALE] (layer 0): 1:100
+- `51` ATTRIB [DISCIPLINE] (layer 0): ARCHITECTURE
+- `52` ATTRIB [STATUS] (layer 0): IFC
+- `53` ATTRIB [DRAWN] (layer 0): HA
+- `54` ATTRIB [CHECKED] (layer 0): MK
+- `55` ATTRIB [APPROVED] (layer 0):   ⚠ EMPTY_TEXT
+
+## A2-SHEET
+
+- `5B` TEXT (layer A-SHEET): SHEET A2-SHEET
+- `5F` ATTRIB [PROJECT] (layer 0): KHARAFI NATIONAL - TEST
+- `60` ATTRIB [DWG_NO] (layer 0): A-A2
+- `61` ATTRIB [TITLE] (layer 0): GENERAL ARRANGEMENT A2-SHEET
+- `62` ATTRIB [REV] (layer 0): 0
+- `63` ATTRIB [DATE] (layer 0): 2026-09-30
+- `64` ATTRIB [SCALE] (layer 0): 1:100
+- `65` ATTRIB [DISCIPLINE] (layer 0): ARCHITECTURE
+- `66` ATTRIB [STATUS] (layer 0): IFC
+- `67` ATTRIB [DRAWN] (layer 0): HA
+- `68` ATTRIB [CHECKED] (layer 0): MK
+- `69` ATTRIB [APPROVED] (layer 0):   ⚠ EMPTY_TEXT
+
+## A3-SHEET
+
+- `6F` TEXT (layer A-SHEET): SHEET A3-SHEET
+- `73` ATTRIB [PROJECT] (layer 0): KHARAFI NATIONAL - TEST
+- `74` ATTRIB [DWG_NO] (layer 0): A-A3
+- `75` ATTRIB [TITLE] (layer 0): GENERAL ARRANGEMENT A3-SHEET
+- `76` ATTRIB [REV] (layer 0): 0
+- `77` ATTRIB [DATE] (layer 0): 2026-09-30
+- `78` ATTRIB [SCALE] (layer 0): 1:100
+- `79` ATTRIB [DISCIPLINE] (layer 0): ARCHITECTURE
+- `7A` ATTRIB [STATUS] (layer 0): IFC
+- `7B` ATTRIB [DRAWN] (layer 0): HA
+- `7C` ATTRIB [CHECKED] (layer 0): MK
+- `7D` ATTRIB [APPROVED] (layer 0):   ⚠ EMPTY_TEXT
+
+## Model
+
+- `41` TEXT (layer A-SHEET): MODEL SPACE CONTENT
+
+## *BLOCK*
+
+- `34` ATTDEF [PROJECT] (layer 0):   ⚠ EMPTY_TEXT
+- `35` ATTDEF [DWG_NO] (layer 0):   ⚠ EMPTY_TEXT
+- `36` ATTDEF [TITLE] (layer 0):   ⚠ EMPTY_TEXT
+- `37` ATTDEF [REV] (layer 0):   ⚠ EMPTY_TEXT
+- `38` ATTDEF [DATE] (layer 0):   ⚠ EMPTY_TEXT
+- `39` ATTDEF [SCALE] (layer 0):   ⚠ EMPTY_TEXT
+- `3A` ATTDEF [DISCIPLINE] (layer 0):   ⚠ EMPTY_TEXT
+- `3B` ATTDEF [STATUS] (layer 0):   ⚠ EMPTY_TEXT
+- `3C` ATTDEF [DRAWN] (layer 0):   ⚠ EMPTY_TEXT
+- `3D` ATTDEF [CHECKED] (layer 0):   ⚠ EMPTY_TEXT
+- `3E` ATTDEF [APPROVED] (layer 0):   ⚠ EMPTY_TEXT

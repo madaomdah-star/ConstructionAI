@@ -1,0 +1,22 @@
+{
+ "text_quality_score": 1.0,
+ "score_definition": "texts without encoding/garbling problems / all texts (empty texts reported separately)",
+ "text_count": 1,
+ "problem_texts": 0,
+ "empty_texts": 0,
+ "missing_fonts": {},
+ "autocad_font_substitutions": [],
+ "styles": [
+  {
+   "style": "Standard",
+   "font": "txt",
+   "bigfont": "",
+   "font_found": "C:\\Program Files\\Autodesk\\AutoCAD 2027\\Fonts\\txt.shx",
+   "bigfont_found": null,
+   "missing": []
+  }
+ ],
+ "styles_in_use": {
+  "Standard": 1
+ }
+}

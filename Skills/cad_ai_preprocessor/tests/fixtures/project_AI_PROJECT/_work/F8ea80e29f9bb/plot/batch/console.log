@@ -1,0 +1,68 @@
+Redirect stdout (file: C:\Users\Hamdy\AppData\Local\Temp\accc633123).
+AcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto
+AutoCAD Core Engine Console - Copyright 2026 Autodesk, Inc.  All rights reserved. (X.60.0.0)
+
+Execution Path:
+C:\Program Files\Autodesk\AutoCAD 2027\accoreconsole.exe
+Current Directory: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT\_work\F8ea80e29f9bb\plot\batch
+
+Version Number: X.60.0.0 (UNICODE)
+LogFilePath has been set to the working folder.
+CoreHeartBeat
+
+Resolve Xref "NM_MID": .\NM_MID.dwg
+"NM_MID" loaded: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project\03_BROKEN\NM_MID.dwg
+
+Resolve Xref "GHOST2": .\GHOST2.dwg
+"GHOST2.dwg" cannot be found.
+Regenerating model.
+
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command:
+Command: Enter BACKSPACE to interrupt script.
+
+
+Command:
+Command: FILEDIA
+
+Enter new value for FILEDIA <0>: 0
+
+Command: CMDDIA
+
+Enter new value for CMDDIA <0>: 0
+
+Command: BACKGROUNDPLOT
+
+Enter new value for BACKGROUNDPLOT <2>: 0
+
+Command: -PLOT
+Detailed plot configuration? [Yes/No] <No>: Y
+
+Enter a layout name or [?] <Model>: Model
+Enter an output device name or [?] <None>: DWG To PDF.pc3
+Enter paper size or [?] <ANSI A (11.00 x 8.50 Inches)>: ISO full bleed A1 (841.00 x 594.00 MM)
+Enter paper units [Inches/Millimeters] <Inches>: M
+Enter drawing orientation [Portrait/Landscape] <Portrait>: L
+Plot upside down? [Yes/No] <No>: N
+Enter plot area [Display/Extents/Limits/View/Window] <Display>: E
+Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: F
+Enter plot offset (x,y) or [Center] <0.00,0.00>: C
+Plot with plot styles? [Yes/No] <Yes>: Y
+Enter plot style table name or [?] (enter . for none) <>: .
+Plot with lineweights? [Yes/No] <Yes>: Y
+Enter shade plot setting [As displayed/legacy Wireframe/legacy Hidden/Visual styles/Rendered] <As displayed>: A
+
+Enter file name <D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project\03_BROKEN\NESTED_MISSING_HOST-Model.pdf>: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT\_work\F8ea80e29f9bb\plot\batch\L00_Model.pdf
+Save changes to page setup [Yes/No]? <N> N
+Proceed with plot [Yes/No] <Y>: Y
+Effective plotting area:  841.00 wide by 0.10 high
+
+Plotting viewport 2.
+
+Command: (princ "@@PLOT_END")
+@@PLOT_END"@@PLOT_END"
+

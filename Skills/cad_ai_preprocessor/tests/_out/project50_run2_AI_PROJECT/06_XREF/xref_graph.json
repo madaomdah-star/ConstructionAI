@@ -1,0 +1,462 @@
+{
+ "schema_version": "1.0",
+ "kind": "xref_graph",
+ "nodes": [
+  {
+   "id": "Fe0f4fc57c89d",
+   "label": "ARABIC_TEXT.dwg",
+   "rel_path": "01_ARCH\\ARABIC_TEXT.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F1e4eb8506f72",
+   "label": "ELEVATION_N.dwg",
+   "rel_path": "01_ARCH\\ELEVATION_N.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fdc11b1521c39",
+   "label": "ELEVATION_S.dwg",
+   "rel_path": "01_ARCH\\ELEVATION_S.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F3c8aa4be53db",
+   "label": "FIFTY.dwg",
+   "rel_path": "01_ARCH\\FIFTY.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F3892c3f98d41",
+   "label": "FLOOR_01.dwg",
+   "rel_path": "01_ARCH\\FLOOR_01.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fbe527079a9dd",
+   "label": "FLOOR_02.dwg",
+   "rel_path": "01_ARCH\\FLOOR_02.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Ff98971f6e9c7",
+   "label": "MULTILAYOUT_A.dwg",
+   "rel_path": "01_ARCH\\MULTILAYOUT_A.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fd2b03ae75a44",
+   "label": "MULTILAYOUT_B.dwg",
+   "rel_path": "01_ARCH\\MULTILAYOUT_B.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F588a8d98269f",
+   "label": "SIMPLE_A.dwg",
+   "rel_path": "01_ARCH\\SIMPLE_A.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F7a1c888ecd02",
+   "label": "SIMPLE_B.dwg",
+   "rel_path": "01_ARCH\\SIMPLE_B.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Ffba77c0e0b4f",
+   "label": "SIMPLE_C.dwg",
+   "rel_path": "01_ARCH\\SIMPLE_C.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fd932847201a5",
+   "label": "مخطط_معماري_01.dwg",
+   "rel_path": "01_ARCH\\مخطط_معماري_01.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F350b0dfe1af0",
+   "label": "مخطط_معماري_02.dwg",
+   "rel_path": "01_ARCH\\مخطط_معماري_02.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F5a0ee0afa283",
+   "label": "DOORS.dwg",
+   "rel_path": "02_XREF\\DOORS.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fcad38b06b425",
+   "label": "GRID.dwg",
+   "rel_path": "02_XREF\\GRID.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Feaa7a99b6932",
+   "label": "LEVEL1.dwg",
+   "rel_path": "02_XREF\\LEVEL1.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F3477a5ced6d1",
+   "label": "LEVEL2.dwg",
+   "rel_path": "02_XREF\\LEVEL2.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F4457de9e134a",
+   "label": "LEVEL3.dwg",
+   "rel_path": "02_XREF\\LEVEL3.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fb4ca3e3a642c",
+   "label": "MID.dwg",
+   "rel_path": "02_XREF\\MID.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F424460b7587d",
+   "label": "TOWER_DETAIL.dwg",
+   "rel_path": "02_XREF\\TOWER_DETAIL.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fa79e675f6610",
+   "label": "TOWER_PLAN.dwg",
+   "rel_path": "02_XREF\\TOWER_PLAN.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fa208e690c9ba",
+   "label": "TOWER_SECTION.dwg",
+   "rel_path": "02_XREF\\TOWER_SECTION.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F4aa5627e85d6",
+   "label": "UNLOADED_HOST.dwg",
+   "rel_path": "02_XREF\\UNLOADED_HOST.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F42cccb346876",
+   "label": "XREF_HOST_A.dwg",
+   "rel_path": "02_XREF\\XREF_HOST_A.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F719a23ae478b",
+   "label": "XREF_HOST_B.dwg",
+   "rel_path": "02_XREF\\XREF_HOST_B.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F15aa2740245a",
+   "label": "CORRUPT_01.dwg",
+   "rel_path": "03_BROKEN\\CORRUPT_01.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fbe596dbc5eac",
+   "label": "CORRUPT_02.dwg",
+   "rel_path": "03_BROKEN\\CORRUPT_02.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fa0f4ab2cfa69",
+   "label": "EMPTY.dwg",
+   "rel_path": "03_BROKEN\\EMPTY.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F50f034e9e6d4",
+   "label": "EMPTY_COPY.dwg",
+   "rel_path": "03_BROKEN\\EMPTY_COPY.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fce14d9932a6e",
+   "label": "MISSING_HOST_A.dwg",
+   "rel_path": "03_BROKEN\\MISSING_HOST_A.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fa8e8c4786778",
+   "label": "MISSING_HOST_B.dwg",
+   "rel_path": "03_BROKEN\\MISSING_HOST_B.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F7f7a668fb9f5",
+   "label": "NM_MID.dwg",
+   "rel_path": "03_BROKEN\\NM_MID.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F2075cc7ff034",
+   "label": "CIRC_A.dwg",
+   "rel_path": "04_CIRCULAR\\CIRC_A.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F9f09065a0522",
+   "label": "CIRC_B.dwg",
+   "rel_path": "04_CIRCULAR\\CIRC_B.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F8cfb52e103a7",
+   "label": "INCH.dwg",
+   "rel_path": "05_UNITS\\INCH.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F530f72f1b882",
+   "label": "SITE_INCH.dwg",
+   "rel_path": "05_UNITS\\SITE_INCH.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fd0307c4ba198",
+   "label": "SITE_METRIC.dwg",
+   "rel_path": "05_UNITS\\SITE_METRIC.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F0ea1ded7c22d",
+   "label": "UNITLESS.dwg",
+   "rel_path": "05_UNITS\\UNITLESS.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Ff6c4c194181b",
+   "label": "PLAN.dwg",
+   "rel_path": "06_DUPES\\a\\PLAN.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F560d0665f018",
+   "label": "PLAN.dwg",
+   "rel_path": "06_DUPES\\b\\PLAN.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fb9dabf6c6fb6",
+   "label": "SIMPLE_COPY.dwg",
+   "rel_path": "06_DUPES\\SIMPLE_COPY.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F2d2db45aa6ea",
+   "label": "MISSING_SHX_A.dwg",
+   "rel_path": "07_TEXT\\MISSING_SHX_A.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F076020259173",
+   "label": "MISSING_SHX_B.dwg",
+   "rel_path": "07_TEXT\\MISSING_SHX_B.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fe815e3e5601b",
+   "label": "LARGE.dwg",
+   "rel_path": "08_LARGE\\LARGE.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fc12c16bd33c8",
+   "label": "S-301_RevA.dwg",
+   "rel_path": "09_SHEETS\\S-301_RevA.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F34277950d1be",
+   "label": "S-301_RevB.dwg",
+   "rel_path": "09_SHEETS\\S-301_RevB.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F2d9794e421f6",
+   "label": "S-301_RevC.dwg",
+   "rel_path": "09_SHEETS\\S-301_RevC.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "Fbb1fd2fa7066",
+   "label": "S-401_RevA.dwg",
+   "rel_path": "09_SHEETS\\S-401_RevA.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F6fa036356795",
+   "label": "S-401_RevB.dwg",
+   "rel_path": "09_SHEETS\\S-401_RevB.dwg",
+   "kind": "drawing"
+  },
+  {
+   "id": "F22e101377ce4",
+   "label": "CUSTOM_OBJ.dxf",
+   "rel_path": "10_CUSTOM\\CUSTOM_OBJ.dxf",
+   "kind": "drawing"
+  },
+  {
+   "id": "MISSING:GHOST",
+   "label": "GHOST",
+   "kind": "missing"
+  },
+  {
+   "id": "MISSING:GHOST2",
+   "label": "GHOST2",
+   "kind": "missing"
+  }
+ ],
+ "edges": [
+  {
+   "source": "Fb4ca3e3a642c",
+   "target": "Fcad38b06b425",
+   "xref_name": "GRID",
+   "reference_type": "attachment",
+   "status": "RESOLVED",
+   "instance_count": 1
+  },
+  {
+   "source": "Fa79e675f6610",
+   "target": "Fb4ca3e3a642c",
+   "xref_name": "MID",
+   "reference_type": "overlay",
+   "status": "RESOLVED",
+   "instance_count": 1
+  },
+  {
+   "source": "Fa79e675f6610",
+   "target": "F5a0ee0afa283",
+   "xref_name": "DOORS",
+   "reference_type": "attachment",
+   "status": "RESOLVED",
+   "instance_count": 2
+  },
+  {
+   "source": "F4aa5627e85d6",
+   "target": "Fb4ca3e3a642c",
+   "xref_name": "MID",
+   "reference_type": "overlay",
+   "status": "RESOLVED",
+   "instance_count": 1
+  },
+  {
+   "source": "F4aa5627e85d6",
+   "target": "F5a0ee0afa283",
+   "xref_name": "DOORS",
+   "reference_type": "attachment",
+   "status": "UNLOADED",
+   "instance_count": 2
+  },
+  {
+   "source": "F42cccb346876",
+   "target": "Fb4ca3e3a642c",
+   "xref_name": "MID",
+   "reference_type": "overlay",
+   "status": "RESOLVED",
+   "instance_count": 1
+  },
+  {
+   "source": "F42cccb346876",
+   "target": "F5a0ee0afa283",
+   "xref_name": "DOORS",
+   "reference_type": "attachment",
+   "status": "RESOLVED",
+   "instance_count": 2
+  },
+  {
+   "source": "F719a23ae478b",
+   "target": "Fb4ca3e3a642c",
+   "xref_name": "MID",
+   "reference_type": "overlay",
+   "status": "RESOLVED",
+   "instance_count": 1
+  },
+  {
+   "source": "F719a23ae478b",
+   "target": "F5a0ee0afa283",
+   "xref_name": "DOORS",
+   "reference_type": "attachment",
+   "status": "RESOLVED",
+   "instance_count": 2
+  },
+  {
+   "source": "Fce14d9932a6e",
+   "target": "MISSING:GHOST",
+   "xref_name": "GHOST",
+   "reference_type": "attachment",
+   "status": "MISSING",
+   "instance_count": 1
+  },
+  {
+   "source": "Fa8e8c4786778",
+   "target": "F7f7a668fb9f5",
+   "xref_name": "NM_MID",
+   "reference_type": "attachment",
+   "status": "RESOLVED",
+   "instance_count": 1
+  },
+  {
+   "source": "F7f7a668fb9f5",
+   "target": "MISSING:GHOST2",
+   "xref_name": "GHOST2",
+   "reference_type": "attachment",
+   "status": "MISSING",
+   "instance_count": 1
+  },
+  {
+   "source": "F2075cc7ff034",
+   "target": "F9f09065a0522",
+   "xref_name": "CIRC_B",
+   "reference_type": "attachment",
+   "status": "RESOLVED",
+   "instance_count": 1
+  },
+  {
+   "source": "F9f09065a0522",
+   "target": "F2075cc7ff034",
+   "xref_name": "CIRC_A",
+   "reference_type": "attachment",
+   "status": "RESOLVED",
+   "instance_count": 1
+  }
+ ],
+ "cycles": [
+  [
+   "F9f09065a0522",
+   "F2075cc7ff034"
+  ]
+ ],
+ "tree": [
+  "MISSING_HOST_A.dwg",
+  " └─ GHOST  [MISSING] (attachment, x1) [MISSING]",
+  "MISSING_HOST_B.dwg",
+  " └─ NM_MID.dwg (attachment, x1)",
+  "     └─ GHOST2  [MISSING] (attachment, x1) [MISSING]",
+  "TOWER_PLAN.dwg",
+  " ├─ DOORS.dwg (attachment, x2)",
+  " └─ MID.dwg (overlay, x1)",
+  "     └─ GRID.dwg (attachment, x1)",
+  "UNLOADED_HOST.dwg",
+  " ├─ DOORS.dwg (attachment, x2) [UNLOADED]",
+  " └─ MID.dwg (overlay, x1)",
+  "     └─ GRID.dwg (attachment, x1)",
+  "XREF_HOST_A.dwg",
+  " ├─ DOORS.dwg (attachment, x2)",
+  " └─ MID.dwg (overlay, x1)",
+  "     └─ GRID.dwg (attachment, x1)",
+  "XREF_HOST_B.dwg",
+  " ├─ DOORS.dwg (attachment, x2)",
+  " └─ MID.dwg (overlay, x1)",
+  "     └─ GRID.dwg (attachment, x1)",
+  "CIRC_A.dwg",
+  " └─ CIRC_B.dwg (attachment, x1)",
+  "     └─ CIRC_A.dwg (attachment, x1)  [CIRCULAR]"
+ ]
+}

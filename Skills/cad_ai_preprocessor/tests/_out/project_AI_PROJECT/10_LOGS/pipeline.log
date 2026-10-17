@@ -1,0 +1,24 @@
+2026-10-09 12:23:41,228 INFO === run P3478f3955b root=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project out=D:\kharafinational\cad_ai_preprocessor\tests\_out\project_AI_PROJECT version=0.1.0+p1
+2026-10-09 12:23:41,264 INFO gate project_discovery -> REQUIRES_REVIEW
+2026-10-09 12:23:46,006 INFO gate autocad_environment -> VERIFIED
+2026-10-09 12:24:08,793 INFO gate xref_resolution -> INCOMPLETE
+2026-10-09 12:24:34,298 INFO gate dxf_export -> INCOMPLETE
+2026-10-09 12:24:34,299 INFO gate entity_extraction -> INCOMPLETE
+2026-10-09 12:24:34,300 INFO gate text_extraction -> INCOMPLETE
+2026-10-09 12:25:04,552 INFO gate pdf_output -> INCOMPLETE
+2026-10-09 12:25:24,812 INFO gate json_validation -> VERIFIED
+2026-10-09 12:25:35,753 INFO gate cross_format_consistency -> INCOMPLETE
+2026-10-09 12:25:35,756 INFO gate final_ai_package -> REQUIRES_REVIEW
+2026-10-09 12:25:35,813 INFO === done: PROJECT REQUIRES REVIEW
+2026-10-09 12:25:35,821 INFO === run P3478f3955b root=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project out=D:\kharafinational\cad_ai_preprocessor\tests\_out\project_AI_PROJECT version=0.1.0+p1
+2026-10-09 12:25:35,859 INFO gate project_discovery -> REQUIRES_REVIEW
+2026-10-09 12:25:40,654 INFO gate autocad_environment -> VERIFIED
+2026-10-09 12:25:42,727 INFO gate xref_resolution -> INCOMPLETE
+2026-10-09 12:26:11,296 INFO gate dxf_export -> INCOMPLETE
+2026-10-09 12:26:11,298 INFO gate entity_extraction -> INCOMPLETE
+2026-10-09 12:26:11,299 INFO gate text_extraction -> INCOMPLETE
+2026-10-09 12:26:20,566 INFO gate pdf_output -> INCOMPLETE
+2026-10-09 12:26:43,232 INFO gate json_validation -> VERIFIED
+2026-10-09 12:26:54,693 INFO gate cross_format_consistency -> INCOMPLETE
+2026-10-09 12:26:54,696 INFO gate final_ai_package -> REQUIRES_REVIEW
+2026-10-09 12:26:54,756 INFO === done: PROJECT REQUIRES REVIEW

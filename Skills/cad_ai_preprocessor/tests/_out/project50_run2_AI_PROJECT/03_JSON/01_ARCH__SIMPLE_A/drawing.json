@@ -1,0 +1,1001 @@
+{
+ "schema_version": "1.0",
+ "kind": "drawing",
+ "drawing_id": "F588a8d98269f",
+ "source": {
+  "rel_path": "01_ARCH\\SIMPLE_A.dwg",
+  "full_path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project50\\01_ARCH\\SIMPLE_A.dwg",
+  "sha256": "e5783cd788d822f30886029143acba7c62a1df6c1c03df4a91de83cfb7675102",
+  "modified_utc": 1791537204.0,
+  "selected_by_user": true,
+  "added_as_xref_dependency": false,
+  "authoritative_reader": "AutoCAD 2027 Core Console (AutoLISP probe, read-only)"
+ },
+ "status": "VERIFIED_WITH_WARNINGS",
+ "stage_status": {
+  "dwg_probe": "VERIFIED",
+  "xref": "VERIFIED",
+  "dxf_export": "VERIFIED",
+  "geometry": "VERIFIED_WITH_WARNINGS",
+  "text": "VERIFIED",
+  "pdf": "VERIFIED_WITH_WARNINGS",
+  "json": "VERIFIED"
+ },
+ "cad_fact": {
+  "header": {
+   "DWGNAME": "SIMPLE_A.dwg",
+   "DWGPREFIX": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project50\\01_ARCH\\",
+   "ACADVER": "26.0",
+   "INSUNITS": "4",
+   "MEASUREMENT": "1",
+   "LUNITS": "2",
+   "LUPREC": "4",
+   "AUNITS": "0",
+   "INSBASE": "0,0,0",
+   "EXTMIN": "0,-100.5,0",
+   "EXTMAX": "5000000,5000000,0",
+   "LIMMIN": "0,0,0",
+   "LIMMAX": "420,297,0",
+   "DIMSCALE": "1",
+   "DIMLFAC": "1",
+   "LTSCALE": "1",
+   "DWGCODEPAGE": "ANSI_1252",
+   "TDCREATE": "2458532.237326389",
+   "TDUPDATE": "2461323.509305556",
+   "PROXYGRAPHICS": "1",
+   "PSTYLEMODE": "1",
+   "TILEMODE": "1",
+   "CANNOSCALE": "1:1",
+   "CANNOSCALEVALUE": "1",
+   "XLOADCTL": "2",
+   "MIRRTEXT": "1",
+   "FONTALT": "simplex.shx",
+   "PDMODE": "0"
+  },
+  "layers": [
+   {
+    "name": "0",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "27",
+    "true_color": null
+   },
+   {
+    "name": "Defpoints",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": false,
+    "handle": "28",
+    "true_color": null
+   },
+   {
+    "name": "S-WALL",
+    "color": 1,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "2F",
+    "true_color": null
+   },
+   {
+    "name": "A-TEXT",
+    "color": 3,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "30",
+    "true_color": null
+   },
+   {
+    "name": "A-DIMS",
+    "color": 2,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "31",
+    "true_color": null
+   },
+   {
+    "name": "G-GRID",
+    "color": 8,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "32",
+    "true_color": null
+   },
+   {
+    "name": "OFF-LAYER",
+    "color": 5,
+    "is_off": true,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "33",
+    "true_color": null
+   }
+  ],
+  "text_styles": [
+   {
+    "name": "Standard",
+    "font": "txt",
+    "bigfont": "",
+    "flags": 0,
+    "height": 0.0,
+    "handle": "29"
+   }
+  ],
+  "layouts": [
+   {
+    "name": "Layout1",
+    "tab_order": 1,
+    "handle": "1E",
+    "device": "HP LaserJet 1020",
+    "paper": "A3",
+    "style_sheet": "",
+    "paper_w": 420.0,
+    "paper_h": 297.0,
+    "paper_units": 1,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     7.5,
+     20.0,
+     7.5,
+     20.0
+    ],
+    "is_model": false
+   },
+   {
+    "name": "Model",
+    "tab_order": 0,
+    "handle": "1A",
+    "device": "HP LaserJet 1020",
+    "paper": "A3",
+    "style_sheet": "",
+    "paper_w": 420.0,
+    "paper_h": 297.0,
+    "paper_units": 1,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     7.5,
+     20.0,
+     7.5,
+     20.0
+    ],
+    "is_model": true
+   }
+  ],
+  "blocks": [
+   {
+    "name": "*D0",
+    "flags": 1,
+    "xref_path": "",
+    "base_point": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "entity_count": 10,
+    "type_counts": {
+     "LINE": 4,
+     "INSERT": 2,
+     "MTEXT": 1,
+     "POINT": 3
+    },
+    "handle": "44",
+    "is_xref": false,
+    "is_overlay": false
+   },
+   {
+    "name": "_CLOSEDFILLED",
+    "flags": 0,
+    "xref_path": "",
+    "base_point": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "entity_count": 1,
+    "type_counts": {
+     "SOLID": 1
+    },
+    "handle": "49",
+    "is_xref": false,
+    "is_overlay": false
+   },
+   {
+    "name": "DOOR_TAG",
+    "flags": 2,
+    "xref_path": "",
+    "base_point": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "entity_count": 2,
+    "type_counts": {
+     "CIRCLE": 1,
+     "ATTDEF": 1
+    },
+    "handle": "57",
+    "is_xref": false,
+    "is_overlay": false
+   }
+  ],
+  "entity_counts_by_layout": {
+   "Layout1": {},
+   "Model": {
+    "LINE": 4,
+    "LWPOLYLINE": 2,
+    "CIRCLE": 1,
+    "ARC": 1,
+    "ELLIPSE": 1,
+    "SPLINE": 1,
+    "POINT": 1,
+    "3DFACE": 1,
+    "XLINE": 1,
+    "RAY": 1,
+    "HATCH": 1,
+    "TEXT": 1,
+    "MTEXT": 1,
+    "DIMENSION": 1,
+    "INSERT": 2
+   }
+  },
+  "xref_definitions": []
+ },
+ "derived": {
+  "extraction_stats": {
+   "layout_entities": 20,
+   "block_definition_entities": 3,
+   "type_counts": {
+    "LINE": 4,
+    "LWPOLYLINE": 2,
+    "CIRCLE": 2,
+    "ARC": 1,
+    "ELLIPSE": 1,
+    "SPLINE": 1,
+    "POINT": 1,
+    "3DFACE": 1,
+    "XLINE": 1,
+    "RAY": 1,
+    "HATCH": 1,
+    "TEXT": 1,
+    "MTEXT": 1,
+    "DIMENSION": 1,
+    "INSERT": 2,
+    "SOLID": 1,
+    "ATTDEF": 1
+   },
+   "texts": 6,
+   "unsupported": 0,
+   "sanity_counts": {
+    "INFINITE_CONSTRUCTION_LINE": 2,
+    "ZERO_LENGTH": 1,
+    "ZERO_AREA_CLOSED": 1,
+    "SELF_INTERSECTION": 1,
+    "DISTANT_ENTITY": 1
+   }
+  },
+  "model_content_core_bbox": [
+   [
+    0.0,
+    -100.65176784523015
+   ],
+   [
+    2100.0,
+    500.0
+   ]
+  ],
+  "dxf": {
+   "size_bytes": 89527,
+   "ascii": true,
+   "sections": [
+    "HEADER",
+    "CLASSES",
+    "TABLES",
+    "BLOCKS",
+    "ENTITIES",
+    "OBJECTS",
+    "ACDSDATA"
+   ],
+   "recovered": false,
+   "audit_errors": [],
+   "version": "AC1032"
+  },
+  "text_quality": {
+   "text_quality_score": 1.0,
+   "score_definition": "texts without encoding/garbling problems / all texts (empty texts reported separately)",
+   "text_count": 6,
+   "problem_texts": 0,
+   "empty_texts": 1,
+   "missing_fonts": {},
+   "autocad_font_substitutions": [],
+   "styles": [
+    {
+     "style": "Standard",
+     "font": "txt",
+     "bigfont": "",
+     "font_found": "C:\\Program Files\\Autodesk\\AutoCAD 2027\\Fonts\\txt.shx",
+     "bigfont_found": null,
+     "missing": []
+    }
+   ],
+   "styles_in_use": {
+    "Standard": 6
+   }
+  }
+ },
+ "ai_inference": {
+  "title_block": {
+   "source_kind": null,
+   "fields": {
+    "project": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "drawing_number": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "drawing_title": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "revision": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "date": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "discipline": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "scale": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "status": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "designer": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "checker": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "approver": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "consultant": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "contractor": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "client": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    }
+   },
+   "status_flags": []
+  },
+  "classification": {
+   "kind": "AI_INFERENCE",
+   "disciplines": [
+    {
+     "category": "ARCHITECTURE",
+     "confidence": 0.662,
+     "evidence": [
+      "path '01_ARCH\\SIMPLE_A.dwg' contains a architecture keyword",
+      "layer 'A-TEXT' (6 entities): layer prefix 'A-' (NCS/AIA discipline designator)",
+      "layer 'A-DIMS' (1 entities): layer prefix 'A-' (NCS/AIA discipline designator)"
+     ]
+    },
+    {
+     "category": "STRUCTURE",
+     "confidence": 0.1549,
+     "evidence": [
+      "layer 'S-WALL' (11 entities): layer prefix 'S-' (NCS/AIA discipline designator)"
+     ]
+    },
+    {
+     "category": "ANNOTATION",
+     "confidence": 0.1268,
+     "evidence": [
+      "layer 'A-TEXT' (6 entities): layer name matches /\\bTEXT/",
+      "layer 'A-DIMS' (1 entities): layer name matches /\\bDIM/",
+      "layer 'G-GRID' (2 entities): layer prefix 'G-' (NCS/AIA discipline designator)"
+     ]
+    },
+    {
+     "category": "GRID",
+     "confidence": 0.0282,
+     "evidence": [
+      "layer 'G-GRID' (2 entities): layer name matches /\\bGRID/"
+     ]
+    },
+    {
+     "category": "CONCRETE",
+     "confidence": 0.0282,
+     "evidence": [
+      "2 annotation text(s) contain concrete keywords"
+     ]
+    }
+   ],
+   "confidence_definition": "category evidence weight / total evidence weight; weights: title block 5.0, file name 2.0, layer 1.0 x entity share, text 0.5 x min(hits,10)/10",
+   "layer_classification": {
+    "0": [],
+    "Defpoints": [],
+    "S-WALL": [
+     {
+      "category": "STRUCTURE",
+      "evidence": "layer prefix 'S-' (NCS/AIA discipline designator)"
+     }
+    ],
+    "A-TEXT": [
+     {
+      "category": "ARCHITECTURE",
+      "evidence": "layer prefix 'A-' (NCS/AIA discipline designator)"
+     },
+     {
+      "category": "ANNOTATION",
+      "evidence": "layer name matches /\\bTEXT/"
+     }
+    ],
+    "A-DIMS": [
+     {
+      "category": "ARCHITECTURE",
+      "evidence": "layer prefix 'A-' (NCS/AIA discipline designator)"
+     },
+     {
+      "category": "ANNOTATION",
+      "evidence": "layer name matches /\\bDIM/"
+     }
+    ],
+    "G-GRID": [
+     {
+      "category": "ANNOTATION",
+      "evidence": "layer prefix 'G-' (NCS/AIA discipline designator)"
+     },
+     {
+      "category": "GRID",
+      "evidence": "layer name matches /\\bGRID/"
+     }
+    ],
+    "OFF-LAYER": []
+   },
+   "note": "inference only - not an engineering fact"
+  },
+  "rule": "AI_INFERENCE values are never CAD facts; check evidence before use"
+ },
+ "units": {
+  "unit": "mm",
+  "confidence": 1.0,
+  "method": "INSUNITS",
+  "evidence": [
+   "INSUNITS=4",
+   "MEASUREMENT=1",
+   "1 dimension(s) display their measured value 1:1 (no DIMLFAC scaling); does not identify the unit"
+  ],
+  "evidence_detail": [
+   {
+    "source": "insunits",
+    "unit": "mm",
+    "detail": "INSUNITS=4"
+   },
+   {
+    "source": "measurement",
+    "system": "metric",
+    "detail": "MEASUREMENT=1"
+   },
+   {
+    "source": "dimension_consistency",
+    "unit": null,
+    "detail": "1 dimension(s) display their measured value 1:1 (no DIMLFAC scaling); does not identify the unit"
+   }
+  ],
+  "conflicts": [],
+  "confidence_definition": "agreeing evidence sources / evidence sources that state a unit",
+  "metres_per_unit": 0.001
+ },
+ "chunks": [
+  {
+   "chunk_id": "Model__A-DIMS__001",
+   "file": "chunks/Model__A-DIMS__001.json",
+   "layout": "Model",
+   "layer": "A-DIMS",
+   "entity_count": 1,
+   "type_counts": {
+    "DIMENSION": 1
+   },
+   "bbox": [
+    0.0,
+    -100.65176784523015,
+    0.0,
+    1000.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__A-TEXT__001",
+   "file": "chunks/Model__A-TEXT__001.json",
+   "layout": "Model",
+   "layer": "A-TEXT",
+   "entity_count": 6,
+   "type_counts": {
+    "TEXT": 1,
+    "MTEXT": 1,
+    "INSERT": 2,
+    "LINE": 2
+   },
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    5000000.0,
+    5000000.0,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__G-GRID__001",
+   "file": "chunks/Model__G-GRID__001.json",
+   "layout": "Model",
+   "layer": "G-GRID",
+   "entity_count": 2,
+   "type_counts": {
+    "XLINE": 1,
+    "RAY": 1
+   },
+   "bbox": null
+  },
+  {
+   "chunk_id": "Model__S-WALL__001",
+   "file": "chunks/Model__S-WALL__001.json",
+   "layout": "Model",
+   "layer": "S-WALL",
+   "entity_count": 11,
+   "type_counts": {
+    "LINE": 2,
+    "LWPOLYLINE": 2,
+    "CIRCLE": 1,
+    "ARC": 1,
+    "ELLIPSE": 1,
+    "SPLINE": 1,
+    "POINT": 1,
+    "3DFACE": 1,
+    "HATCH": 1
+   },
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    2100.0,
+    500.0,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "BLOCKDEF__BLOCK__0__001",
+   "file": "chunks/BLOCKDEF__BLOCK__0__001.json",
+   "layout": "*BLOCK*",
+   "layer": "0",
+   "entity_count": 3,
+   "type_counts": {
+    "SOLID": 1,
+    "CIRCLE": 1,
+    "ATTDEF": 1
+   },
+   "bbox": [
+    -30.0,
+    -30.0,
+    0.0,
+    59.0393595730487,
+    30.0,
+    0.0
+   ]
+  }
+ ],
+ "outputs": {
+  "dxf": "01_DXF\\01_ARCH__SIMPLE_A.dxf",
+  "texts": "04_TEXT/01_ARCH__SIMPLE_A/texts.json",
+  "quantities": "05_GEOMETRY/01_ARCH__SIMPLE_A/quantities.json",
+  "spatial_index": "07_SPATIAL_INDEX/01_ARCH__SIMPLE_A",
+  "pdf": [
+   {
+    "layout": "Model",
+    "plan": {
+     "index": 0,
+     "layout": "Model",
+     "is_model": true,
+     "plot": true,
+     "skip_reason": null,
+     "media": "ISO full bleed A1 (594.00 x 841.00 MM)",
+     "orientation": "P",
+     "area": "E",
+     "scale": "F",
+     "offset": "C",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [
+      "Model space has no paper size of its own: plotted to extents, fit to ISO A1 (portrait by extents aspect)",
+      "no plot style table (colours preserved for visual QA)"
+     ],
+     "warnings": [
+      "CONTENT_TOO_SMALL_ON_SHEET: the main content occupies 0.0420% of the plotted extents (distant entities stretch the extents); an additional window plot of the content core is produced"
+     ],
+     "expected_page_mm": [
+      594.0,
+      841.0
+     ],
+     "out_name": "L00_Model",
+     "window": null
+    },
+    "plotted": true,
+    "isolated_retry": false,
+    "status": "VERIFIED",
+    "pdf": "02_PDF\\01_ARCH__SIMPLE_A\\01_ARCH__SIMPLE_A__L00_Model.pdf",
+    "validation": {
+     "path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\_out\\project50_run2_AI_PROJECT\\02_PDF\\01_ARCH__SIMPLE_A\\01_ARCH__SIMPLE_A__L00_Model.pdf",
+     "exists": true,
+     "opens": true,
+     "checks": [
+      {
+       "name": "page_count",
+       "ok": true,
+       "expected": 1,
+       "found": 1
+      },
+      {
+       "name": "page_1_size",
+       "ok": true,
+       "expected": [
+        594.0,
+        841.0
+       ],
+       "found": [
+        594.08,
+        841.02
+       ]
+      },
+      {
+       "name": "page_1_non_empty",
+       "ok": true
+      }
+     ],
+     "suspicious": [],
+     "status": "VERIFIED",
+     "size_bytes": 3427,
+     "page_count": 1,
+     "pages": [
+      {
+       "page": 1,
+       "width_mm": 594.08,
+       "height_mm": 841.02,
+       "ink_ratio": 0.000838,
+       "vector_paths": 20,
+       "text_words": 0,
+       "images": 0,
+       "page_size_ok": true
+      }
+     ]
+    },
+    "preview": {
+     "png": "09_PREVIEWS\\01_ARCH__SIMPLE_A\\model.png",
+     "width_px": 1413,
+     "height_px": 2000
+    }
+   },
+   {
+    "layout": "Model",
+    "plan": {
+     "index": 101,
+     "layout": "Model",
+     "is_model": true,
+     "plot": true,
+     "skip_reason": null,
+     "media": "ISO full bleed A1 (841.00 x 594.00 MM)",
+     "orientation": "L",
+     "area": "W",
+     "scale": "F",
+     "offset": "C",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [
+      "window plot of the robust (5-95 percentile) content box, padded 5 %, fit to ISO A1 - a QA view, not a CAD sheet"
+     ],
+     "warnings": [],
+     "expected_page_mm": [
+      841.0,
+      594.0
+     ],
+     "out_name": "L00_Model_core",
+     "window": [
+      [
+       -105.0,
+       -205.65176784523015
+      ],
+      [
+       2205.0,
+       605.0
+      ]
+     ]
+    },
+    "plotted": true,
+    "isolated_retry": false,
+    "status": "VERIFIED",
+    "pdf": "02_PDF\\01_ARCH__SIMPLE_A\\01_ARCH__SIMPLE_A__L00_Model_core.pdf",
+    "validation": {
+     "path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\_out\\project50_run2_AI_PROJECT\\02_PDF\\01_ARCH__SIMPLE_A\\01_ARCH__SIMPLE_A__L00_Model_core.pdf",
+     "exists": true,
+     "opens": true,
+     "checks": [
+      {
+       "name": "page_count",
+       "ok": true,
+       "expected": 1,
+       "found": 1
+      },
+      {
+       "name": "page_1_size",
+       "ok": true,
+       "expected": [
+        841.0,
+        594.0
+       ],
+       "found": [
+        841.02,
+        594.08
+       ]
+      },
+      {
+       "name": "page_1_non_empty",
+       "ok": true
+      }
+     ],
+     "suspicious": [],
+     "status": "VERIFIED",
+     "size_bytes": 6045,
+     "page_count": 1,
+     "pages": [
+      {
+       "page": 1,
+       "width_mm": 841.02,
+       "height_mm": 594.08,
+       "ink_ratio": 0.003869,
+       "vector_paths": 115,
+       "text_words": 0,
+       "images": 0,
+       "page_size_ok": true
+      }
+     ]
+    },
+    "preview": {
+     "png": "09_PREVIEWS\\01_ARCH__SIMPLE_A\\model_core.png",
+     "width_px": 2000,
+     "height_px": 1413
+    }
+   },
+   {
+    "layout": "Layout1",
+    "plan": {
+     "index": 1,
+     "layout": "Layout1",
+     "is_model": false,
+     "plot": false,
+     "skip_reason": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot",
+     "media": null,
+     "orientation": "L",
+     "area": "L",
+     "scale": "1:1",
+     "offset": "0,0",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [],
+     "warnings": [],
+     "expected_page_mm": null,
+     "out_name": "L01_Layout1",
+     "window": null
+    },
+    "plotted": false,
+    "isolated_retry": false,
+    "status": "NOT_PLOTTED",
+    "reason": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot"
+   }
+  ],
+  "qa_dir": "08_QA/01_ARCH__SIMPLE_A"
+ },
+ "completeness": {
+  "geometry_extraction": 1.0,
+  "text_extraction": 1.0,
+  "layer_extraction": 1.0,
+  "block_extraction": 1.0,
+  "xref_extraction": 1.0,
+  "layout_extraction": 1.0,
+  "unsupported_entities": 0,
+  "overall": 1.0,
+  "note": "percentages describe extraction coverage only; the drawing status (VERIFIED_WITH_WARNINGS) is decided by the quality gates - e.g. a missing XREF makes a drawing INCOMPLETE regardless of percentage"
+ },
+ "findings": [
+  {
+   "stage": "geometry",
+   "severity": "WARNING",
+   "code": "GEOMETRY_ZERO_LENGTH",
+   "message": "1 case(s) of zero-length geometry in 01_ARCH\\SIMPLE_A.dwg.",
+   "expected": "valid geometry",
+   "found": "handles ['61']",
+   "why_it_matters": "geometry is reported as-is (never repaired); lengths, areas and extents involving these entities need human judgement",
+   "affected": {
+    "drawing": "01_ARCH\\SIMPLE_A.dwg",
+    "handles": [
+     "61"
+    ]
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": true,
+   "technical": null
+  },
+  {
+   "stage": "geometry",
+   "severity": "WARNING",
+   "code": "GEOMETRY_ZERO_AREA_CLOSED",
+   "message": "1 case(s) of closed outline with zero area in 01_ARCH\\SIMPLE_A.dwg.",
+   "expected": "valid geometry",
+   "found": "handles ['63']",
+   "why_it_matters": "geometry is reported as-is (never repaired); lengths, areas and extents involving these entities need human judgement",
+   "affected": {
+    "drawing": "01_ARCH\\SIMPLE_A.dwg",
+    "handles": [
+     "63"
+    ]
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": true,
+   "technical": null
+  },
+  {
+   "stage": "geometry",
+   "severity": "WARNING",
+   "code": "GEOMETRY_SELF_INTERSECTION",
+   "message": "1 case(s) of self-intersecting outline in 01_ARCH\\SIMPLE_A.dwg.",
+   "expected": "valid geometry",
+   "found": "handles ['63']",
+   "why_it_matters": "geometry is reported as-is (never repaired); lengths, areas and extents involving these entities need human judgement",
+   "affected": {
+    "drawing": "01_ARCH\\SIMPLE_A.dwg",
+    "handles": [
+     "63"
+    ]
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": true,
+   "technical": null
+  },
+  {
+   "stage": "geometry",
+   "severity": "WARNING",
+   "code": "GEOMETRY_DISTANT_ENTITY",
+   "message": "1 case(s) of entity far away from the main drawing area (stretches extents) in 01_ARCH\\SIMPLE_A.dwg.",
+   "expected": "valid geometry",
+   "found": "handles ['62']",
+   "why_it_matters": "geometry is reported as-is (never repaired); lengths, areas and extents involving these entities need human judgement",
+   "affected": {
+    "drawing": "01_ARCH\\SIMPLE_A.dwg",
+    "handles": [
+     "62"
+    ]
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": true,
+   "technical": null
+  },
+  {
+   "stage": "text",
+   "severity": "INFO",
+   "code": "TEXT_EMPTY",
+   "message": "1 empty text object(s) in 01_ARCH\\SIMPLE_A.dwg.",
+   "expected": "text content",
+   "found": "['5A']",
+   "why_it_matters": "empty texts carry no information; listed for completeness",
+   "affected": {
+    "drawing": "01_ARCH\\SIMPLE_A.dwg"
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": false,
+   "technical": null
+  },
+  {
+   "stage": "pdf",
+   "severity": "WARNING",
+   "code": "CONTENT_TOO_SMALL_ON_SHEET",
+   "message": "01_ARCH\\SIMPLE_A.dwg / Model: CONTENT_TOO_SMALL_ON_SHEET: the main content occupies 0.0420% of the plotted extents (distant entities stretch the extents); an additional window plot of the content core is produced",
+   "expected": "faithful plot configuration",
+   "found": "CONTENT_TOO_SMALL_ON_SHEET: the main content occupies 0.0420% of the plotted extents (distant entities stretch the extents); an additional window plot of the content core is produced",
+   "why_it_matters": "the PDF differs from how the layout is normally plotted",
+   "affected": {
+    "drawing": "01_ARCH\\SIMPLE_A.dwg",
+    "layout": "Model"
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": false,
+   "technical": null
+  }
+ ]
+}

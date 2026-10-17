@@ -1,0 +1,204 @@
+{
+ "stage": "dxf_export",
+ "status": "VERIFIED",
+ "checks": [
+  {
+   "name": "dxf_exists",
+   "status": "VERIFIED",
+   "expected": "file exists",
+   "found": true,
+   "detail": ""
+  },
+  {
+   "name": "dxf_size",
+   "status": "VERIFIED",
+   "expected": ">= 2048 bytes",
+   "found": 123823,
+   "detail": ""
+  },
+  {
+   "name": "dxf_ascii",
+   "status": "VERIFIED",
+   "expected": "ASCII DXF",
+   "found": "ASCII",
+   "detail": ""
+  },
+  {
+   "name": "dxf_sections",
+   "status": "VERIFIED",
+   "expected": [
+    "HEADER",
+    "TABLES",
+    "BLOCKS",
+    "ENTITIES",
+    "OBJECTS"
+   ],
+   "found": [
+    "HEADER",
+    "CLASSES",
+    "TABLES",
+    "BLOCKS",
+    "ENTITIES",
+    "OBJECTS",
+    "ACDSDATA"
+   ],
+   "detail": ""
+  },
+  {
+   "name": "dxf_parse",
+   "status": "VERIFIED",
+   "expected": "strict parse",
+   "found": "ok",
+   "detail": ""
+  },
+  {
+   "name": "units_insunits",
+   "status": "VERIFIED",
+   "expected": 1,
+   "found": 1,
+   "detail": ""
+  },
+  {
+   "name": "layer_names",
+   "status": "VERIFIED",
+   "expected": 3,
+   "found": 3,
+   "detail": ""
+  },
+  {
+   "name": "layer_properties",
+   "status": "VERIFIED",
+   "expected": "identical",
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "entity_handles",
+   "status": "VERIFIED",
+   "expected": 2,
+   "found": 2,
+   "detail": ""
+  },
+  {
+   "name": "entity_types",
+   "status": "VERIFIED",
+   "expected": "identical per handle",
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "entity_layout_membership",
+   "status": "VERIFIED",
+   "expected": "identical per handle",
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "entity_layers",
+   "status": "VERIFIED",
+   "expected": "identical per handle",
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "model_space_counts",
+   "status": "VERIFIED",
+   "expected": {
+    "LINE": 1,
+    "INSERT": 1
+   },
+   "found": {
+    "INSERT": 1,
+    "LINE": 1
+   },
+   "detail": ""
+  },
+  {
+   "name": "layouts",
+   "status": "VERIFIED",
+   "expected": 3,
+   "found": 3,
+   "detail": ""
+  },
+  {
+   "name": "block_names",
+   "status": "VERIFIED",
+   "expected": 1,
+   "found": 1,
+   "detail": ""
+  },
+  {
+   "name": "block_contents",
+   "status": "VERIFIED",
+   "expected": "identical entity counts",
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "xref_paths",
+   "status": "VERIFIED",
+   "expected": "identical",
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "text_values",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "attribute_values",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "extents",
+   "status": "VERIFIED",
+   "expected": {
+    "min": [
+     0.0,
+     -0.0023310524110816,
+     0.0
+    ],
+    "max": [
+     100.0,
+     0.0099579980878925,
+     0.0
+    ]
+   },
+   "found": {
+    "min": [
+     0.0,
+     -0.0023310524110816,
+     0.0
+    ],
+    "max": [
+     100.0,
+     0.0099579980878925,
+     0.0
+    ]
+   },
+   "detail": ""
+  }
+ ],
+ "findings": [],
+ "metrics": {
+  "explained_differences": [
+   "GHOST2: loaded xref content (1 entities) lives in the referenced drawing, not in the host DXF"
+  ],
+  "dwg_entities": 2,
+  "dxf_entities": 2,
+  "dwg_layers": 3,
+  "dxf_layers": 3,
+  "dwg_layouts": 3,
+  "dxf_layouts": 3,
+  "dwg_texts": 0,
+  "dxf_texts": 0,
+  "dwg_blocks": 1,
+  "dxf_blocks": 1
+ }
+}

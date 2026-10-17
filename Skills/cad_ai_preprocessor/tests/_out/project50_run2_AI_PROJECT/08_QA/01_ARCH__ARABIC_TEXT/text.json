@@ -1,0 +1,39 @@
+{
+ "stage": "text",
+ "status": "VERIFIED",
+ "checks": [
+  {
+   "name": "text_count_vs_dwg",
+   "status": "VERIFIED",
+   "expected": 4,
+   "found": 4,
+   "detail": "TEXT/MTEXT/ATTDEF/DIMENSION/MULTILEADER + ATTRIB in layouts"
+  },
+  {
+   "name": "text_quality",
+   "status": "VERIFIED",
+   "expected": "no garbled/unreadable text",
+   "found": "0 problem text(s)",
+   "detail": ""
+  }
+ ],
+ "findings": [
+  {
+   "stage": "text",
+   "severity": "INFO",
+   "code": "TEXT_EMPTY",
+   "message": "1 empty text object(s) in 01_ARCH\\ARABIC_TEXT.dwg.",
+   "expected": "text content",
+   "found": "['34']",
+   "why_it_matters": "empty texts carry no information; listed for completeness",
+   "affected": {
+    "drawing": "01_ARCH\\ARABIC_TEXT.dwg"
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": false,
+   "technical": null
+  }
+ ],
+ "metrics": {}
+}

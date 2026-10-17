@@ -1,0 +1,5 @@
+verify 02_XREF/XREF_HOST_A.dwg: OK
+verify 02_XREF/MID.dwg: OK
+produce FIFTY.dwg: OK
+
+PROJECT50: 50 drawings (target 50) at D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project50

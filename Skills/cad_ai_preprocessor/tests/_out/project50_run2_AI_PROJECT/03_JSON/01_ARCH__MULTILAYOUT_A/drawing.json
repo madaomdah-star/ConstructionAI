@@ -1,0 +1,1177 @@
+{
+ "schema_version": "1.0",
+ "kind": "drawing",
+ "drawing_id": "Ff98971f6e9c7",
+ "source": {
+  "rel_path": "01_ARCH\\MULTILAYOUT_A.dwg",
+  "full_path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project50\\01_ARCH\\MULTILAYOUT_A.dwg",
+  "sha256": "a7c3c8f52d916c8b71c071aa75a7d5a5886a2fc1a2d255a8d4e687bd1d26f27c",
+  "modified_utc": 1791537211.0,
+  "selected_by_user": true,
+  "added_as_xref_dependency": false,
+  "authoritative_reader": "AutoCAD 2027 Core Console (AutoLISP probe, read-only)"
+ },
+ "status": "VERIFIED_WITH_WARNINGS",
+ "stage_status": {
+  "dwg_probe": "VERIFIED",
+  "xref": "VERIFIED",
+  "dxf_export": "VERIFIED",
+  "geometry": "VERIFIED_WITH_WARNINGS",
+  "text": "VERIFIED",
+  "pdf": "VERIFIED",
+  "json": "VERIFIED"
+ },
+ "cad_fact": {
+  "header": {
+   "DWGNAME": "MULTILAYOUT_A.dwg",
+   "DWGPREFIX": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project50\\01_ARCH\\",
+   "ACADVER": "26.0",
+   "INSUNITS": "6",
+   "MEASUREMENT": "1",
+   "LUNITS": "2",
+   "LUPREC": "4",
+   "AUNITS": "0",
+   "INSBASE": "0,0,0",
+   "EXTMIN": "0,0,0",
+   "EXTMAX": "51.66666666666666,30,0",
+   "LIMMIN": "0,0,0",
+   "LIMMAX": "420,297,0",
+   "DIMSCALE": "1",
+   "DIMLFAC": "1",
+   "LTSCALE": "1",
+   "DWGCODEPAGE": "ANSI_1252",
+   "TDCREATE": "2458532.237326389",
+   "TDUPDATE": "2461323.509386574",
+   "PROXYGRAPHICS": "1",
+   "PSTYLEMODE": "1",
+   "TILEMODE": "1",
+   "CANNOSCALE": "1:1",
+   "CANNOSCALEVALUE": "1",
+   "XLOADCTL": "2",
+   "MIRRTEXT": "1",
+   "FONTALT": "simplex.shx",
+   "PDMODE": "0"
+  },
+  "layers": [
+   {
+    "name": "0",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "27",
+    "true_color": null
+   },
+   {
+    "name": "Defpoints",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": false,
+    "handle": "28",
+    "true_color": null
+   },
+   {
+    "name": "A-SHEET",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "2F",
+    "true_color": null
+   },
+   {
+    "name": "VIEWPORTS",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "84",
+    "true_color": null
+   }
+  ],
+  "text_styles": [
+   {
+    "name": "Standard",
+    "font": "txt",
+    "bigfont": "",
+    "flags": 0,
+    "height": 0.0,
+    "handle": "29"
+   }
+  ],
+  "layouts": [
+   {
+    "name": "A1-SHEET",
+    "tab_order": 3,
+    "handle": "45",
+    "device": "DWG To PDF.pc3",
+    "paper": "ezdxf_(841.00_x_594.00_MM)",
+    "style_sheet": "",
+    "paper_w": 841.0,
+    "paper_h": 594.0,
+    "paper_units": 1,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "is_model": false
+   },
+   {
+    "name": "A2-SHEET",
+    "tab_order": 4,
+    "handle": "59",
+    "device": "DWG To PDF.pc3",
+    "paper": "ezdxf_(594.00_x_420.00_MM)",
+    "style_sheet": "",
+    "paper_w": 594.0,
+    "paper_h": 420.0,
+    "paper_units": 1,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "is_model": false
+   },
+   {
+    "name": "A3-SHEET",
+    "tab_order": 5,
+    "handle": "6D",
+    "device": "DWG To PDF.pc3",
+    "paper": "ezdxf_(420.00_x_297.00_MM)",
+    "style_sheet": "",
+    "paper_w": 420.0,
+    "paper_h": 297.0,
+    "paper_units": 1,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "is_model": false
+   },
+   {
+    "name": "Layout1",
+    "tab_order": 1,
+    "handle": "1E",
+    "device": "HP LaserJet 1020",
+    "paper": "A3",
+    "style_sheet": "",
+    "paper_w": 420.0,
+    "paper_h": 297.0,
+    "paper_units": 1,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     7.5,
+     20.0,
+     7.5,
+     20.0
+    ],
+    "is_model": false
+   },
+   {
+    "name": "Model",
+    "tab_order": 0,
+    "handle": "1A",
+    "device": "HP LaserJet 1020",
+    "paper": "A3",
+    "style_sheet": "",
+    "paper_w": 420.0,
+    "paper_h": 297.0,
+    "paper_units": 1,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     7.5,
+     20.0,
+     7.5,
+     20.0
+    ],
+    "is_model": true
+   }
+  ],
+  "blocks": [
+   {
+    "name": "TITLEBLOCK",
+    "flags": 2,
+    "xref_path": "",
+    "base_point": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "entity_count": 12,
+    "type_counts": {
+     "LWPOLYLINE": 1,
+     "ATTDEF": 11
+    },
+    "handle": "31",
+    "is_xref": false,
+    "is_overlay": false
+   }
+  ],
+  "entity_counts_by_layout": {
+   "A1-SHEET": {
+    "VIEWPORT": 2,
+    "TEXT": 1,
+    "INSERT": 1
+   },
+   "A2-SHEET": {
+    "VIEWPORT": 2,
+    "TEXT": 1,
+    "INSERT": 1
+   },
+   "A3-SHEET": {
+    "VIEWPORT": 2,
+    "TEXT": 1,
+    "INSERT": 1
+   },
+   "Layout1": {},
+   "Model": {
+    "LINE": 2,
+    "TEXT": 1
+   }
+  },
+  "xref_definitions": []
+ },
+ "derived": {
+  "extraction_stats": {
+   "layout_entities": 15,
+   "block_definition_entities": 12,
+   "type_counts": {
+    "VIEWPORT": 6,
+    "TEXT": 4,
+    "INSERT": 3,
+    "LINE": 2,
+    "LWPOLYLINE": 1,
+    "ATTDEF": 11
+   },
+   "texts": 48,
+   "unsupported": 0,
+   "sanity_counts": {
+    "DUPLICATE_GEOMETRY": 1
+   }
+  },
+  "model_content_core_bbox": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    51.73949299533022,
+    12.403268845897266
+   ]
+  ],
+  "dxf": {
+   "size_bytes": 98434,
+   "ascii": true,
+   "sections": [
+    "HEADER",
+    "CLASSES",
+    "TABLES",
+    "BLOCKS",
+    "ENTITIES",
+    "OBJECTS",
+    "ACDSDATA"
+   ],
+   "recovered": false,
+   "audit_errors": [],
+   "version": "AC1032"
+  },
+  "text_quality": {
+   "text_quality_score": 1.0,
+   "score_definition": "texts without encoding/garbling problems / all texts (empty texts reported separately)",
+   "text_count": 48,
+   "problem_texts": 0,
+   "empty_texts": 14,
+   "missing_fonts": {},
+   "autocad_font_substitutions": [],
+   "styles": [
+    {
+     "style": "Standard",
+     "font": "txt",
+     "bigfont": "",
+     "font_found": "C:\\Program Files\\Autodesk\\AutoCAD 2027\\Fonts\\txt.shx",
+     "bigfont_found": null,
+     "missing": []
+    }
+   ],
+   "styles_in_use": {
+    "Standard": 48
+   }
+  }
+ },
+ "ai_inference": {
+  "title_block": {
+   "source_kind": "block_attributes",
+   "fields": {
+    "project": {
+     "value": "KHARAFI NATIONAL - TEST",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "Ff98971f6e9c7",
+      "drawing": "01_ARCH\\MULTILAYOUT_A.dwg",
+      "handle": "4B",
+      "layer": "0",
+      "layout": "A1-SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "49",
+      "tag": "PROJECT"
+     }
+    },
+    "drawing_number": {
+     "value": "A-A1",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "Ff98971f6e9c7",
+      "drawing": "01_ARCH\\MULTILAYOUT_A.dwg",
+      "handle": "4C",
+      "layer": "0",
+      "layout": "A1-SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "49",
+      "tag": "DWG_NO"
+     }
+    },
+    "drawing_title": {
+     "value": "GENERAL ARRANGEMENT A1-SHEET",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "Ff98971f6e9c7",
+      "drawing": "01_ARCH\\MULTILAYOUT_A.dwg",
+      "handle": "4D",
+      "layer": "0",
+      "layout": "A1-SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "49",
+      "tag": "TITLE"
+     }
+    },
+    "revision": {
+     "value": "0",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "Ff98971f6e9c7",
+      "drawing": "01_ARCH\\MULTILAYOUT_A.dwg",
+      "handle": "4E",
+      "layer": "0",
+      "layout": "A1-SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "49",
+      "tag": "REV"
+     }
+    },
+    "date": {
+     "value": "2026-09-30",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "Ff98971f6e9c7",
+      "drawing": "01_ARCH\\MULTILAYOUT_A.dwg",
+      "handle": "4F",
+      "layer": "0",
+      "layout": "A1-SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "49",
+      "tag": "DATE"
+     }
+    },
+    "scale": {
+     "value": "1:100",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "Ff98971f6e9c7",
+      "drawing": "01_ARCH\\MULTILAYOUT_A.dwg",
+      "handle": "50",
+      "layer": "0",
+      "layout": "A1-SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "49",
+      "tag": "SCALE"
+     }
+    },
+    "discipline": {
+     "value": "ARCHITECTURE",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "Ff98971f6e9c7",
+      "drawing": "01_ARCH\\MULTILAYOUT_A.dwg",
+      "handle": "51",
+      "layer": "0",
+      "layout": "A1-SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "49",
+      "tag": "DISCIPLINE"
+     }
+    },
+    "status": {
+     "value": "IFC",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "Ff98971f6e9c7",
+      "drawing": "01_ARCH\\MULTILAYOUT_A.dwg",
+      "handle": "52",
+      "layer": "0",
+      "layout": "A1-SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "49",
+      "tag": "STATUS"
+     }
+    },
+    "designer": {
+     "value": "HA",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "Ff98971f6e9c7",
+      "drawing": "01_ARCH\\MULTILAYOUT_A.dwg",
+      "handle": "53",
+      "layer": "0",
+      "layout": "A1-SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "49",
+      "tag": "DRAWN"
+     }
+    },
+    "checker": {
+     "value": "MK",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "Ff98971f6e9c7",
+      "drawing": "01_ARCH\\MULTILAYOUT_A.dwg",
+      "handle": "54",
+      "layer": "0",
+      "layout": "A1-SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "49",
+      "tag": "CHECKED"
+     }
+    },
+    "approver": {
+     "value": null,
+     "reason": "attribute APPROVED is empty",
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "Ff98971f6e9c7",
+      "drawing": "01_ARCH\\MULTILAYOUT_A.dwg",
+      "handle": "55",
+      "layer": "0",
+      "layout": "A1-SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "49",
+      "tag": "APPROVED"
+     }
+    },
+    "consultant": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "contractor": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "client": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    }
+   },
+   "status_flags": [
+    {
+     "flag": "IFC",
+     "evidence": "matched /\\bIFC\\b/ in status/paper-space text"
+    }
+   ]
+  },
+  "classification": {
+   "kind": "AI_INFERENCE",
+   "disciplines": [
+    {
+     "category": "ARCHITECTURE",
+     "confidence": 1.0,
+     "evidence": [
+      "title block DISCIPLINE = 'ARCHITECTURE'",
+      "path '01_ARCH\\MULTILAYOUT_A.dwg' contains a architecture keyword",
+      "layer 'A-SHEET' (6 entities): layer prefix 'A-' (NCS/AIA discipline designator)",
+      "3 annotation text(s) contain architecture keywords"
+     ]
+    }
+   ],
+   "confidence_definition": "category evidence weight / total evidence weight; weights: title block 5.0, file name 2.0, layer 1.0 x entity share, text 0.5 x min(hits,10)/10",
+   "layer_classification": {
+    "0": [],
+    "Defpoints": [],
+    "A-SHEET": [
+     {
+      "category": "ARCHITECTURE",
+      "evidence": "layer prefix 'A-' (NCS/AIA discipline designator)"
+     }
+    ],
+    "VIEWPORTS": []
+   },
+   "note": "inference only - not an engineering fact"
+  },
+  "rule": "AI_INFERENCE values are never CAD facts; check evidence before use"
+ },
+ "units": {
+  "unit": "m",
+  "confidence": 1.0,
+  "method": "INSUNITS",
+  "evidence": [
+   "INSUNITS=6",
+   "MEASUREMENT=1"
+  ],
+  "evidence_detail": [
+   {
+    "source": "insunits",
+    "unit": "m",
+    "detail": "INSUNITS=6"
+   },
+   {
+    "source": "measurement",
+    "system": "metric",
+    "detail": "MEASUREMENT=1"
+   }
+  ],
+  "conflicts": [],
+  "confidence_definition": "agreeing evidence sources / evidence sources that state a unit",
+  "metres_per_unit": 1.0
+ },
+ "chunks": [
+  {
+   "chunk_id": "A1-SHEET__0__001",
+   "file": "chunks/A1-SHEET__0__001.json",
+   "layout": "A1-SHEET",
+   "layer": "0",
+   "entity_count": 1,
+   "type_counts": {
+    "INSERT": 1
+   },
+   "bbox": [
+    651.0,
+    10.0,
+    0.0,
+    831.0,
+    70.0,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "A1-SHEET__A-SHEET__001",
+   "file": "chunks/A1-SHEET__A-SHEET__001.json",
+   "layout": "A1-SHEET",
+   "layer": "A-SHEET",
+   "entity_count": 1,
+   "type_counts": {
+    "TEXT": 1
+   },
+   "bbox": [
+    15.0,
+    11.577718478985991,
+    0.0,
+    149.48298865910607,
+    24.61307538358906,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "A1-SHEET__VIEWPORTS__001",
+   "file": "chunks/A1-SHEET__VIEWPORTS__001.json",
+   "layout": "A1-SHEET",
+   "layer": "VIEWPORTS",
+   "entity_count": 2,
+   "type_counts": {
+    "VIEWPORT": 2
+   },
+   "bbox": null
+  },
+  {
+   "chunk_id": "A2-SHEET__0__001",
+   "file": "chunks/A2-SHEET__0__001.json",
+   "layout": "A2-SHEET",
+   "layer": "0",
+   "entity_count": 1,
+   "type_counts": {
+    "INSERT": 1
+   },
+   "bbox": [
+    404.0,
+    10.0,
+    0.0,
+    584.0,
+    70.0,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "A2-SHEET__A-SHEET__001",
+   "file": "chunks/A2-SHEET__A-SHEET__001.json",
+   "layout": "A2-SHEET",
+   "layer": "A-SHEET",
+   "entity_count": 1,
+   "type_counts": {
+    "TEXT": 1
+   },
+   "bbox": [
+    15.0,
+    11.577718478985991,
+    0.0,
+    152.75850567044697,
+    24.61307538358906,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "A2-SHEET__VIEWPORTS__001",
+   "file": "chunks/A2-SHEET__VIEWPORTS__001.json",
+   "layout": "A2-SHEET",
+   "layer": "VIEWPORTS",
+   "entity_count": 2,
+   "type_counts": {
+    "VIEWPORT": 2
+   },
+   "bbox": null
+  },
+  {
+   "chunk_id": "A3-SHEET__0__001",
+   "file": "chunks/A3-SHEET__0__001.json",
+   "layout": "A3-SHEET",
+   "layer": "0",
+   "entity_count": 1,
+   "type_counts": {
+    "INSERT": 1
+   },
+   "bbox": [
+    230.0,
+    10.0,
+    0.0,
+    410.0,
+    70.0,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "A3-SHEET__A-SHEET__001",
+   "file": "chunks/A3-SHEET__A-SHEET__001.json",
+   "layout": "A3-SHEET",
+   "layer": "A-SHEET",
+   "entity_count": 1,
+   "type_counts": {
+    "TEXT": 1
+   },
+   "bbox": [
+    15.0,
+    11.577718478985991,
+    0.0,
+    152.75850567044697,
+    24.61307538358906,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "A3-SHEET__VIEWPORTS__001",
+   "file": "chunks/A3-SHEET__VIEWPORTS__001.json",
+   "layout": "A3-SHEET",
+   "layer": "VIEWPORTS",
+   "entity_count": 2,
+   "type_counts": {
+    "VIEWPORT": 2
+   },
+   "bbox": null
+  },
+  {
+   "chunk_id": "Model__A-SHEET__001",
+   "file": "chunks/Model__A-SHEET__001.json",
+   "layout": "Model",
+   "layer": "A-SHEET",
+   "entity_count": 3,
+   "type_counts": {
+    "LINE": 2,
+    "TEXT": 1
+   },
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    51.73949299533022,
+    30.0,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "BLOCKDEF__BLOCK__0__001",
+   "file": "chunks/BLOCKDEF__BLOCK__0__001.json",
+   "layout": "*BLOCK*",
+   "layer": "0",
+   "entity_count": 12,
+   "type_counts": {
+    "LWPOLYLINE": 1,
+    "ATTDEF": 11
+   },
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    180.0,
+    60.0,
+    0.0
+   ]
+  }
+ ],
+ "outputs": {
+  "dxf": "01_DXF\\01_ARCH__MULTILAYOUT_A.dxf",
+  "texts": "04_TEXT/01_ARCH__MULTILAYOUT_A/texts.json",
+  "quantities": "05_GEOMETRY/01_ARCH__MULTILAYOUT_A/quantities.json",
+  "spatial_index": "07_SPATIAL_INDEX/01_ARCH__MULTILAYOUT_A",
+  "pdf": [
+   {
+    "layout": "Model",
+    "plan": {
+     "index": 0,
+     "layout": "Model",
+     "is_model": true,
+     "plot": true,
+     "skip_reason": null,
+     "media": "ISO full bleed A1 (841.00 x 594.00 MM)",
+     "orientation": "L",
+     "area": "E",
+     "scale": "F",
+     "offset": "C",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [
+      "Model space has no paper size of its own: plotted to extents, fit to ISO A1 (landscape by extents aspect)",
+      "no plot style table (colours preserved for visual QA)"
+     ],
+     "warnings": [],
+     "expected_page_mm": [
+      841.0,
+      594.0
+     ],
+     "out_name": "L00_Model",
+     "window": null
+    },
+    "plotted": true,
+    "isolated_retry": false,
+    "status": "VERIFIED",
+    "pdf": "02_PDF\\01_ARCH__MULTILAYOUT_A\\01_ARCH__MULTILAYOUT_A__L00_Model.pdf",
+    "validation": {
+     "path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\_out\\project50_run2_AI_PROJECT\\02_PDF\\01_ARCH__MULTILAYOUT_A\\01_ARCH__MULTILAYOUT_A__L00_Model.pdf",
+     "exists": true,
+     "opens": true,
+     "checks": [
+      {
+       "name": "page_count",
+       "ok": true,
+       "expected": 1,
+       "found": 1
+      },
+      {
+       "name": "page_1_size",
+       "ok": true,
+       "expected": [
+        841.0,
+        594.0
+       ],
+       "found": [
+        841.02,
+        594.08
+       ]
+      },
+      {
+       "name": "page_1_non_empty",
+       "ok": true
+      }
+     ],
+     "suspicious": [],
+     "status": "VERIFIED",
+     "size_bytes": 2563,
+     "page_count": 1,
+     "pages": [
+      {
+       "page": 1,
+       "width_mm": 841.02,
+       "height_mm": 594.08,
+       "ink_ratio": 0.005447,
+       "vector_paths": 28,
+       "text_words": 0,
+       "images": 0,
+       "page_size_ok": true
+      }
+     ]
+    },
+    "preview": {
+     "png": "09_PREVIEWS\\01_ARCH__MULTILAYOUT_A\\model.png",
+     "width_px": 2000,
+     "height_px": 1413
+    }
+   },
+   {
+    "layout": "Layout1",
+    "plan": {
+     "index": 1,
+     "layout": "Layout1",
+     "is_model": false,
+     "plot": false,
+     "skip_reason": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot",
+     "media": null,
+     "orientation": "L",
+     "area": "L",
+     "scale": "1:1",
+     "offset": "0,0",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [],
+     "warnings": [],
+     "expected_page_mm": null,
+     "out_name": "L01_Layout1",
+     "window": null
+    },
+    "plotted": false,
+    "isolated_retry": false,
+    "status": "NOT_PLOTTED",
+    "reason": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot"
+   },
+   {
+    "layout": "A1-SHEET",
+    "plan": {
+     "index": 2,
+     "layout": "A1-SHEET",
+     "is_model": false,
+     "plot": true,
+     "skip_reason": null,
+     "media": "ISO full bleed A1 (841.00 x 594.00 MM)",
+     "orientation": "L",
+     "area": "L",
+     "scale": "1:1",
+     "offset": "0,0",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [
+      "layout paper 841.0 x 594.0 mm mapped to 'ISO full bleed A1 (841.00 x 594.00 MM)' (landscape), plotted at 1:1, area Layout",
+      "layout assigns no plot style table; none used"
+     ],
+     "warnings": [],
+     "expected_page_mm": [
+      841.0,
+      594.0
+     ],
+     "out_name": "L02_A1-SHEET",
+     "window": null
+    },
+    "plotted": true,
+    "isolated_retry": false,
+    "status": "VERIFIED",
+    "pdf": "02_PDF\\01_ARCH__MULTILAYOUT_A\\01_ARCH__MULTILAYOUT_A__L02_A1-SHEET.pdf",
+    "validation": {
+     "path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\_out\\project50_run2_AI_PROJECT\\02_PDF\\01_ARCH__MULTILAYOUT_A\\01_ARCH__MULTILAYOUT_A__L02_A1-SHEET.pdf",
+     "exists": true,
+     "opens": true,
+     "checks": [
+      {
+       "name": "page_count",
+       "ok": true,
+       "expected": 1,
+       "found": 1
+      },
+      {
+       "name": "page_1_size",
+       "ok": true,
+       "expected": [
+        841.0,
+        594.0
+       ],
+       "found": [
+        841.02,
+        594.08
+       ]
+      },
+      {
+       "name": "page_1_non_empty",
+       "ok": true
+      }
+     ],
+     "suspicious": [],
+     "status": "VERIFIED",
+     "size_bytes": 7292,
+     "page_count": 1,
+     "pages": [
+      {
+       "page": 1,
+       "width_mm": 841.02,
+       "height_mm": 594.08,
+       "ink_ratio": 0.007129,
+       "vector_paths": 215,
+       "text_words": 0,
+       "images": 0,
+       "page_size_ok": true
+      }
+     ]
+    },
+    "preview": {
+     "png": "09_PREVIEWS\\01_ARCH__MULTILAYOUT_A\\layout_01.png",
+     "width_px": 2000,
+     "height_px": 1413
+    }
+   },
+   {
+    "layout": "A2-SHEET",
+    "plan": {
+     "index": 3,
+     "layout": "A2-SHEET",
+     "is_model": false,
+     "plot": true,
+     "skip_reason": null,
+     "media": "ISO full bleed A2 (594.00 x 420.00 MM)",
+     "orientation": "L",
+     "area": "L",
+     "scale": "1:1",
+     "offset": "0,0",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [
+      "layout paper 594.0 x 420.0 mm mapped to 'ISO full bleed A2 (594.00 x 420.00 MM)' (landscape), plotted at 1:1, area Layout",
+      "layout assigns no plot style table; none used"
+     ],
+     "warnings": [],
+     "expected_page_mm": [
+      594.0,
+      420.0
+     ],
+     "out_name": "L03_A2-SHEET",
+     "window": null
+    },
+    "plotted": true,
+    "isolated_retry": false,
+    "status": "VERIFIED",
+    "pdf": "02_PDF\\01_ARCH__MULTILAYOUT_A\\01_ARCH__MULTILAYOUT_A__L03_A2-SHEET.pdf",
+    "validation": {
+     "path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\_out\\project50_run2_AI_PROJECT\\02_PDF\\01_ARCH__MULTILAYOUT_A\\01_ARCH__MULTILAYOUT_A__L03_A2-SHEET.pdf",
+     "exists": true,
+     "opens": true,
+     "checks": [
+      {
+       "name": "page_count",
+       "ok": true,
+       "expected": 1,
+       "found": 1
+      },
+      {
+       "name": "page_1_size",
+       "ok": true,
+       "expected": [
+        594.0,
+        420.0
+       ],
+       "found": [
+        594.08,
+        420.16
+       ]
+      },
+      {
+       "name": "page_1_non_empty",
+       "ok": true
+      }
+     ],
+     "suspicious": [],
+     "status": "VERIFIED",
+     "size_bytes": 7304,
+     "page_count": 1,
+     "pages": [
+      {
+       "page": 1,
+       "width_mm": 594.08,
+       "height_mm": 420.16,
+       "ink_ratio": 0.011279,
+       "vector_paths": 212,
+       "text_words": 0,
+       "images": 0,
+       "page_size_ok": true
+      }
+     ]
+    },
+    "preview": {
+     "png": "09_PREVIEWS\\01_ARCH__MULTILAYOUT_A\\layout_02.png",
+     "width_px": 2000,
+     "height_px": 1415
+    }
+   },
+   {
+    "layout": "A3-SHEET",
+    "plan": {
+     "index": 4,
+     "layout": "A3-SHEET",
+     "is_model": false,
+     "plot": true,
+     "skip_reason": null,
+     "media": "ISO full bleed A3 (420.00 x 297.00 MM)",
+     "orientation": "L",
+     "area": "L",
+     "scale": "1:1",
+     "offset": "0,0",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [
+      "layout paper 420.0 x 297.0 mm mapped to 'ISO full bleed A3 (420.00 x 297.00 MM)' (landscape), plotted at 1:1, area Layout",
+      "layout assigns no plot style table; none used"
+     ],
+     "warnings": [],
+     "expected_page_mm": [
+      420.0,
+      297.0
+     ],
+     "out_name": "L04_A3-SHEET",
+     "window": null
+    },
+    "plotted": true,
+    "isolated_retry": false,
+    "status": "VERIFIED",
+    "pdf": "02_PDF\\01_ARCH__MULTILAYOUT_A\\01_ARCH__MULTILAYOUT_A__L04_A3-SHEET.pdf",
+    "validation": {
+     "path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\_out\\project50_run2_AI_PROJECT\\02_PDF\\01_ARCH__MULTILAYOUT_A\\01_ARCH__MULTILAYOUT_A__L04_A3-SHEET.pdf",
+     "exists": true,
+     "opens": true,
+     "checks": [
+      {
+       "name": "page_count",
+       "ok": true,
+       "expected": 1,
+       "found": 1
+      },
+      {
+       "name": "page_1_size",
+       "ok": true,
+       "expected": [
+        420.0,
+        297.0
+       ],
+       "found": [
+        420.16,
+        297.04
+       ]
+      },
+      {
+       "name": "page_1_non_empty",
+       "ok": true
+      }
+     ],
+     "suspicious": [],
+     "status": "VERIFIED",
+     "size_bytes": 7286,
+     "page_count": 1,
+     "pages": [
+      {
+       "page": 1,
+       "width_mm": 420.16,
+       "height_mm": 297.04,
+       "ink_ratio": 0.019612,
+       "vector_paths": 215,
+       "text_words": 0,
+       "images": 0,
+       "page_size_ok": true
+      }
+     ]
+    },
+    "preview": {
+     "png": "09_PREVIEWS\\01_ARCH__MULTILAYOUT_A\\layout_03.png",
+     "width_px": 2000,
+     "height_px": 1414
+    }
+   }
+  ],
+  "qa_dir": "08_QA/01_ARCH__MULTILAYOUT_A"
+ },
+ "completeness": {
+  "geometry_extraction": 1.0,
+  "text_extraction": 1.0,
+  "layer_extraction": 1.0,
+  "block_extraction": 1.0,
+  "xref_extraction": 1.0,
+  "layout_extraction": 1.0,
+  "unsupported_entities": 0,
+  "overall": 1.0,
+  "note": "percentages describe extraction coverage only; the drawing status (VERIFIED_WITH_WARNINGS) is decided by the quality gates - e.g. a missing XREF makes a drawing INCOMPLETE regardless of percentage"
+ },
+ "findings": [
+  {
+   "stage": "geometry",
+   "severity": "WARNING",
+   "code": "GEOMETRY_DUPLICATE_GEOMETRY",
+   "message": "1 case(s) of identical geometry repeated in 01_ARCH\\MULTILAYOUT_A.dwg.",
+   "expected": "valid geometry",
+   "found": "handles [['47', '5B', '6F']]",
+   "why_it_matters": "geometry is reported as-is (never repaired); lengths, areas and extents involving these entities need human judgement",
+   "affected": {
+    "drawing": "01_ARCH\\MULTILAYOUT_A.dwg",
+    "handles": [
+     [
+      "47",
+      "5B",
+      "6F"
+     ]
+    ]
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": false,
+   "technical": null
+  },
+  {
+   "stage": "text",
+   "severity": "INFO",
+   "code": "TEXT_EMPTY",
+   "message": "14 empty text object(s) in 01_ARCH\\MULTILAYOUT_A.dwg.",
+   "expected": "text content",
+   "found": "['55', '69', '7D', '34', '35', '36', '37', '38', '39', '3A', '3B', '3C', '3D', '3E']",
+   "why_it_matters": "empty texts carry no information; listed for completeness",
+   "affected": {
+    "drawing": "01_ARCH\\MULTILAYOUT_A.dwg"
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": false,
+   "technical": null
+  }
+ ]
+}

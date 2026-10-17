@@ -1,0 +1,527 @@
+{
+ "schema_version": "1.0",
+ "kind": "drawing",
+ "drawing_id": "F22e101377ce4",
+ "source": {
+  "rel_path": "10_CUSTOM\\CUSTOM_OBJ.dxf",
+  "full_path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\10_CUSTOM\\CUSTOM_OBJ.dxf",
+  "sha256": "3cd9ca1e9541f38f94f79b74fcc34aa0345894c4627ffe03a11076a7c90ff879",
+  "modified_utc": 1791009503.8079407,
+  "selected_by_user": true,
+  "added_as_xref_dependency": false,
+  "authoritative_reader": "AutoCAD 2027 Core Console (AutoLISP probe, read-only)"
+ },
+ "status": "REQUIRES_REVIEW",
+ "stage_status": {
+  "dwg_probe": "VERIFIED",
+  "xref": "VERIFIED",
+  "dxf_export": "VERIFIED",
+  "geometry": "REQUIRES_REVIEW",
+  "text": "VERIFIED",
+  "pdf": "VERIFIED",
+  "json": "VERIFIED"
+ },
+ "cad_fact": {
+  "header": {
+   "DWGNAME": "CUSTOM_OBJ.dxf",
+   "DWGPREFIX": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\10_CUSTOM\\",
+   "ACADVER": "26.0",
+   "INSUNITS": "4",
+   "MEASUREMENT": "1",
+   "LUNITS": "2",
+   "LUPREC": "4",
+   "AUNITS": "0",
+   "INSBASE": "0,0,0",
+   "EXTMIN": "0,0,0",
+   "EXTMAX": "100,0,0",
+   "LIMMIN": "0,0,0",
+   "LIMMAX": "420,297,0",
+   "DIMSCALE": "1",
+   "DIMLFAC": "1",
+   "LTSCALE": "1",
+   "DWGCODEPAGE": "ANSI_1252",
+   "TDCREATE": "2458532.237326389",
+   "TDUPDATE": "2458532.23775463",
+   "PROXYGRAPHICS": "1",
+   "PSTYLEMODE": "1",
+   "TILEMODE": "1",
+   "CANNOSCALE": "1:1",
+   "CANNOSCALEVALUE": "1",
+   "XLOADCTL": "2",
+   "MIRRTEXT": "1",
+   "FONTALT": "simplex.shx",
+   "PDMODE": "0"
+  },
+  "layers": [
+   {
+    "name": "0",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "27",
+    "true_color": null
+   },
+   {
+    "name": "Defpoints",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": false,
+    "handle": "28",
+    "true_color": null
+   },
+   {
+    "name": "S-WALL",
+    "color": 1,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "2F",
+    "true_color": null
+   }
+  ],
+  "text_styles": [
+   {
+    "name": "Standard",
+    "font": "txt",
+    "bigfont": "",
+    "flags": 0,
+    "height": 0.0,
+    "handle": "29"
+   }
+  ],
+  "layouts": [
+   {
+    "name": "Layout1",
+    "tab_order": 1,
+    "handle": "1E",
+    "device": "HP LaserJet 1020",
+    "paper": "A3",
+    "style_sheet": "",
+    "paper_w": 420.0,
+    "paper_h": 297.0,
+    "paper_units": 1,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     7.5,
+     20.0,
+     7.5,
+     20.0
+    ],
+    "is_model": false
+   },
+   {
+    "name": "Model",
+    "tab_order": 0,
+    "handle": "1A",
+    "device": "HP LaserJet 1020",
+    "paper": "A3",
+    "style_sheet": "",
+    "paper_w": 420.0,
+    "paper_h": 297.0,
+    "paper_units": 1,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     7.5,
+     20.0,
+     7.5,
+     20.0
+    ],
+    "is_model": true
+   }
+  ],
+  "blocks": [],
+  "entity_counts_by_layout": {
+   "Layout1": {},
+   "Model": {
+    "LINE": 1,
+    "ACME_CUSTOM_WALL": 1
+   }
+  },
+  "xref_definitions": []
+ },
+ "derived": {
+  "extraction_stats": {
+   "layout_entities": 2,
+   "block_definition_entities": 0,
+   "type_counts": {
+    "LINE": 1,
+    "ACME_CUSTOM_WALL": 1
+   },
+   "texts": 0,
+   "unsupported": 1,
+   "sanity_counts": {}
+  },
+  "model_content_core_bbox": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    100.0,
+    0.0
+   ]
+  ],
+  "dxf": {
+   "size_bytes": 76736,
+   "ascii": true,
+   "sections": [
+    "HEADER",
+    "CLASSES",
+    "TABLES",
+    "BLOCKS",
+    "ENTITIES",
+    "OBJECTS"
+   ],
+   "recovered": false,
+   "audit_errors": [],
+   "version": "AC1032"
+  },
+  "text_quality": {
+   "text_quality_score": null,
+   "score_definition": "texts without encoding/garbling problems / all texts (empty texts reported separately)",
+   "text_count": 0,
+   "problem_texts": 0,
+   "empty_texts": 0,
+   "missing_fonts": {},
+   "autocad_font_substitutions": [],
+   "styles": [
+    {
+     "style": "Standard",
+     "font": "txt",
+     "bigfont": "",
+     "font_found": "C:\\Program Files\\Autodesk\\AutoCAD 2027\\Fonts\\txt.shx",
+     "bigfont_found": null,
+     "missing": []
+    }
+   ],
+   "styles_in_use": {}
+  }
+ },
+ "ai_inference": {
+  "title_block": {
+   "source_kind": null,
+   "fields": {
+    "project": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "drawing_number": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "drawing_title": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "revision": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "date": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "discipline": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "scale": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "status": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "designer": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "checker": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "approver": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "consultant": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "contractor": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "client": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    }
+   },
+   "status_flags": []
+  },
+  "classification": {
+   "kind": "AI_INFERENCE",
+   "disciplines": [
+    {
+     "category": "STRUCTURE",
+     "confidence": 1.0,
+     "evidence": [
+      "layer 'S-WALL' (2 entities): layer prefix 'S-' (NCS/AIA discipline designator)"
+     ]
+    }
+   ],
+   "confidence_definition": "category evidence weight / total evidence weight; weights: title block 5.0, file name 2.0, layer 1.0 x entity share, text 0.5 x min(hits,10)/10",
+   "layer_classification": {
+    "0": [],
+    "Defpoints": [],
+    "S-WALL": [
+     {
+      "category": "STRUCTURE",
+      "evidence": "layer prefix 'S-' (NCS/AIA discipline designator)"
+     }
+    ]
+   },
+   "note": "inference only - not an engineering fact"
+  },
+  "rule": "AI_INFERENCE values are never CAD facts; check evidence before use"
+ },
+ "units": {
+  "unit": "mm",
+  "confidence": 1.0,
+  "method": "INSUNITS",
+  "evidence": [
+   "INSUNITS=4",
+   "MEASUREMENT=1"
+  ],
+  "evidence_detail": [
+   {
+    "source": "insunits",
+    "unit": "mm",
+    "detail": "INSUNITS=4"
+   },
+   {
+    "source": "measurement",
+    "system": "metric",
+    "detail": "MEASUREMENT=1"
+   }
+  ],
+  "conflicts": [],
+  "confidence_definition": "agreeing evidence sources / evidence sources that state a unit",
+  "metres_per_unit": 0.001
+ },
+ "chunks": [
+  {
+   "chunk_id": "Model__S-WALL__001",
+   "file": "chunks/Model__S-WALL__001.json",
+   "layout": "Model",
+   "layer": "S-WALL",
+   "entity_count": 2,
+   "type_counts": {
+    "LINE": 1,
+    "ACME_CUSTOM_WALL": 1
+   },
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    100.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "outputs": {
+  "dxf": "01_DXF\\10_CUSTOM__CUSTOM_OBJ.dxf",
+  "texts": "04_TEXT/10_CUSTOM__CUSTOM_OBJ/texts.json",
+  "quantities": "05_GEOMETRY/10_CUSTOM__CUSTOM_OBJ/quantities.json",
+  "spatial_index": "07_SPATIAL_INDEX/10_CUSTOM__CUSTOM_OBJ",
+  "pdf": [
+   {
+    "layout": "Model",
+    "plan": {
+     "index": 0,
+     "layout": "Model",
+     "is_model": true,
+     "plot": true,
+     "skip_reason": null,
+     "media": "ISO full bleed A1 (841.00 x 594.00 MM)",
+     "orientation": "L",
+     "area": "E",
+     "scale": "F",
+     "offset": "C",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [
+      "Model space has no paper size of its own: plotted to extents, fit to ISO A1 (landscape by extents aspect)",
+      "no plot style table (colours preserved for visual QA)"
+     ],
+     "warnings": [],
+     "expected_page_mm": [
+      841.0,
+      594.0
+     ],
+     "out_name": "L00_Model",
+     "window": null
+    },
+    "plotted": true,
+    "isolated_retry": false,
+    "status": "VERIFIED",
+    "pdf": "02_PDF\\10_CUSTOM__CUSTOM_OBJ\\10_CUSTOM__CUSTOM_OBJ__L00_Model.pdf",
+    "validation": {
+     "path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project_AI_PROJECT\\02_PDF\\10_CUSTOM__CUSTOM_OBJ\\10_CUSTOM__CUSTOM_OBJ__L00_Model.pdf",
+     "exists": true,
+     "opens": true,
+     "checks": [
+      {
+       "name": "page_count",
+       "ok": true,
+       "expected": 1,
+       "found": 1
+      },
+      {
+       "name": "page_1_size",
+       "ok": true,
+       "expected": [
+        841.0,
+        594.0
+       ],
+       "found": [
+        841.02,
+        594.08
+       ]
+      },
+      {
+       "name": "page_1_non_empty",
+       "ok": true
+      }
+     ],
+     "suspicious": [],
+     "status": "VERIFIED",
+     "size_bytes": 1904,
+     "page_count": 1,
+     "pages": [
+      {
+       "page": 1,
+       "width_mm": 841.02,
+       "height_mm": 594.08,
+       "ink_ratio": 0.001188,
+       "vector_paths": 1,
+       "text_words": 0,
+       "images": 0,
+       "page_size_ok": true
+      }
+     ]
+    },
+    "preview": {
+     "png": "09_PREVIEWS\\10_CUSTOM__CUSTOM_OBJ\\model.png",
+     "width_px": 2000,
+     "height_px": 1413
+    }
+   },
+   {
+    "layout": "Layout1",
+    "plan": {
+     "index": 1,
+     "layout": "Layout1",
+     "is_model": false,
+     "plot": false,
+     "skip_reason": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot",
+     "media": null,
+     "orientation": "L",
+     "area": "L",
+     "scale": "1:1",
+     "offset": "0,0",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [],
+     "warnings": [],
+     "expected_page_mm": null,
+     "out_name": "L01_Layout1",
+     "window": null
+    },
+    "plotted": false,
+    "isolated_retry": false,
+    "status": "NOT_PLOTTED",
+    "reason": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot"
+   }
+  ],
+  "qa_dir": "08_QA/10_CUSTOM__CUSTOM_OBJ"
+ },
+ "completeness": {
+  "geometry_extraction": 0.5,
+  "text_extraction": 1.0,
+  "layer_extraction": 1.0,
+  "block_extraction": 1.0,
+  "xref_extraction": 1.0,
+  "layout_extraction": 1.0,
+  "unsupported_entities": 1,
+  "overall": 0.916667,
+  "note": "percentages describe extraction coverage only; the drawing status (REQUIRES_REVIEW) is decided by the quality gates - e.g. a missing XREF makes a drawing INCOMPLETE regardless of percentage"
+ },
+ "findings": [
+  {
+   "stage": "geometry",
+   "severity": "WARNING",
+   "code": "UNSUPPORTED_OBJECT",
+   "message": "ACME_CUSTOM_WALL object (handle FFFF0) on layer S-WALL cannot be fully interpreted.",
+   "expected": "an interpretable CAD object",
+   "found": "object class has no interpreter in this software (custom/third-party/proxy object)",
+   "why_it_matters": "its geometry/meaning is not available to the AI; only its existence, layer and location (if known) are recorded",
+   "affected": {
+    "drawing": "10_CUSTOM\\CUSTOM_OBJ.dxf",
+    "handle": "FFFF0",
+    "layer": "S-WALL",
+    "class": "ACME_CUSTOM_WALL"
+   },
+   "auto_resolvable": false,
+   "requires_review": true,
+   "affects_ai_reliability": true,
+   "technical": null
+  }
+ ]
+}

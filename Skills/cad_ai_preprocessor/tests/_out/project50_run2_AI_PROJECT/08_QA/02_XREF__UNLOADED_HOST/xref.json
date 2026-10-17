@@ -1,0 +1,48 @@
+{
+ "stage": "xref",
+ "status": "REQUIRES_REVIEW",
+ "checks": [
+  {
+   "name": "xref_MID",
+   "status": "VERIFIED",
+   "expected": "resolved",
+   "found": "RESOLVED",
+   "detail": ""
+  },
+  {
+   "name": "xref_GRID",
+   "status": "VERIFIED",
+   "expected": "resolved",
+   "found": "RESOLVED",
+   "detail": ""
+  },
+  {
+   "name": "xref_DOORS",
+   "status": "VERIFIED_WITH_WARNINGS",
+   "expected": "resolved",
+   "found": "UNLOADED",
+   "detail": ""
+  }
+ ],
+ "findings": [
+  {
+   "stage": "xref",
+   "severity": "WARNING",
+   "code": "XREF_UNLOADED",
+   "message": "XREF 'DOORS' is unloaded in 02_XREF\\UNLOADED_HOST.dwg; its file exists and is processed separately.",
+   "expected": "loaded XREF",
+   "found": "unloaded (AutoCAD did not attempt to load it)",
+   "why_it_matters": "the drawing as plotted/viewed does not show this XREF; an AI must not assume it is visible on the sheet",
+   "affected": {
+    "drawing": "02_XREF\\UNLOADED_HOST.dwg",
+    "xref": "DOORS",
+    "stored_path": ".\\DOORS.dwg"
+   },
+   "auto_resolvable": false,
+   "requires_review": true,
+   "affects_ai_reliability": true,
+   "technical": null
+  }
+ ],
+ "metrics": {}
+}

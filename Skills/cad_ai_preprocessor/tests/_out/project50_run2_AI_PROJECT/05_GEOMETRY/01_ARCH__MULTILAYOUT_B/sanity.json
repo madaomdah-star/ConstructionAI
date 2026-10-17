@@ -1,0 +1,17 @@
+{
+ "counts": {
+  "DUPLICATE_GEOMETRY": 1
+ },
+ "items": {
+  "DUPLICATE_GEOMETRY": [
+   {
+    "handles": [
+     "47",
+     "5B",
+     "6F"
+    ]
+   }
+  ]
+ },
+ "unsupported": []
+}

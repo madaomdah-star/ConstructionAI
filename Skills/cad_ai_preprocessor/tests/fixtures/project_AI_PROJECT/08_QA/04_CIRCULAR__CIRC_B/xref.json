@@ -1,0 +1,22 @@
+{
+ "stage": "xref",
+ "status": "REQUIRES_REVIEW",
+ "checks": [
+  {
+   "name": "xref_CIRC_A",
+   "status": "VERIFIED",
+   "expected": "resolved",
+   "found": "RESOLVED",
+   "detail": ""
+  },
+  {
+   "name": "xref_circular",
+   "status": "REQUIRES_REVIEW",
+   "expected": "acyclic",
+   "found": "circular",
+   "detail": ""
+  }
+ ],
+ "findings": [],
+ "metrics": {}
+}

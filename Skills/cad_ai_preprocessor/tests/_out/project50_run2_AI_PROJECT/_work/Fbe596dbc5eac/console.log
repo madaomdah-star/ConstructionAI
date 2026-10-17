@@ -1,0 +1,19 @@
+Redirect stdout (file: C:\Users\Hamdy\AppData\Local\Temp\accc315722).
+AcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto
+AutoCAD Core Engine Console - Copyright 2026 Autodesk, Inc.  All rights reserved. (X.60.0.0)
+
+Execution Path:
+C:\Program Files\Autodesk\AutoCAD 2027\accoreconsole.exe
+Current Directory: D:\kharafinational\cad_ai_preprocessor\tests\_out\project50_run2_AI_PROJECT\_work\Fbe596dbc5eac
+
+Version Number: X.60.0.0 (UNICODE)
+LogFilePath has been set to the working folder.
+
+************************MessageBox****************************
+AutoCAD Message
+Drawing file is not valid.
+>>>Responding: OK.
+**************************************************************
+LogFilePath has been restored to ''.
+
+ERROR: Something went wrong. ErrorStatus=53 (AcCoreConsole.cpp:1763).

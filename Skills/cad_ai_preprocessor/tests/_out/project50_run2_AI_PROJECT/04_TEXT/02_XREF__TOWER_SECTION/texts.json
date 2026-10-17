@@ -1,0 +1,144 @@
+{
+ "schema_version": "1.0",
+ "kind": "texts",
+ "drawing_id": "Fa208e690c9ba",
+ "text_count": 5,
+ "text_quality_score": 1.0,
+ "texts": [
+  {
+   "id": "Fa208e690c9ba:T:31",
+   "raw_text": "A",
+   "clean_text": "A",
+   "entity_type": "TEXT",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "Fa208e690c9ba",
+    "drawing": "02_XREF\\TOWER_SECTION.dwg",
+    "handle": "31",
+    "layer": "G-GRID",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": null,
+   "height": 350.0,
+   "insert": [
+    -150.0,
+    -600.0,
+    0.0
+   ],
+   "scope": "layout"
+  },
+  {
+   "id": "Fa208e690c9ba:T:34",
+   "raw_text": "B",
+   "clean_text": "B",
+   "entity_type": "TEXT",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "Fa208e690c9ba",
+    "drawing": "02_XREF\\TOWER_SECTION.dwg",
+    "handle": "34",
+    "layer": "G-GRID",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": null,
+   "height": 350.0,
+   "insert": [
+    5850.0,
+    -600.0,
+    0.0
+   ],
+   "scope": "layout"
+  },
+  {
+   "id": "Fa208e690c9ba:T:37",
+   "raw_text": "C",
+   "clean_text": "C",
+   "entity_type": "TEXT",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "Fa208e690c9ba",
+    "drawing": "02_XREF\\TOWER_SECTION.dwg",
+    "handle": "37",
+    "layer": "G-GRID",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": null,
+   "height": 350.0,
+   "insert": [
+    11850.0,
+    -600.0,
+    0.0
+   ],
+   "scope": "layout"
+  },
+  {
+   "id": "Fa208e690c9ba:T:3A",
+   "raw_text": "D",
+   "clean_text": "D",
+   "entity_type": "TEXT",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "Fa208e690c9ba",
+    "drawing": "02_XREF\\TOWER_SECTION.dwg",
+    "handle": "3A",
+    "layer": "G-GRID",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": null,
+   "height": 350.0,
+   "insert": [
+    17850.0,
+    -600.0,
+    0.0
+   ],
+   "scope": "layout"
+  },
+  {
+   "id": "Fa208e690c9ba:T:3D",
+   "raw_text": "E",
+   "clean_text": "E",
+   "entity_type": "TEXT",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "Fa208e690c9ba",
+    "drawing": "02_XREF\\TOWER_SECTION.dwg",
+    "handle": "3D",
+    "layer": "G-GRID",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": null,
+   "height": 350.0,
+   "insert": [
+    23850.0,
+    -600.0,
+    0.0
+   ],
+   "scope": "layout"
+  }
+ ]
+}

@@ -1,0 +1,1322 @@
+{
+ "schema_version": "1.0",
+ "coordinate_systems": "matrix_local_to_host maps XREF local (child WCS) to host WCS; matrix_local_to_root composes nested instances to the top host",
+ "instances": [
+  {
+   "id": "Fb4ca3e3a642c:26E",
+   "definition_id": "Fb4ca3e3a642c:GRID",
+   "host_file_id": "Fb4ca3e3a642c",
+   "xref_name": "GRID",
+   "handle": "26E",
+   "child_file_id": "Fcad38b06b425",
+   "layer": "0",
+   "layout": "Model",
+   "space": "MODEL",
+   "insertion_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.0393700787401575,
+    0.0393700787401575,
+    0.0393700787401575
+   ],
+   "rotation_deg": 0.0,
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_local_to_host": [
+    [
+     0.0393700787401575,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0393700787401575,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0393700787401575,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "unit_conversion_factor": 0.03937007874015748,
+   "implied_user_scale": [
+    1.0000000000000004,
+    1.0000000000000004,
+    1.0000000000000004
+   ],
+   "coordinate_note": "matrix maps XREF-local (child WCS) coordinates to host WCS; unit conversion is already included in the stored scale"
+  },
+  {
+   "id": "F4aa5627e85d6:271",
+   "definition_id": "F4aa5627e85d6:MID",
+   "host_file_id": "F4aa5627e85d6",
+   "xref_name": "MID",
+   "handle": "271",
+   "child_file_id": "Fb4ca3e3a642c",
+   "layer": "0",
+   "layout": "Model",
+   "space": "MODEL",
+   "insertion_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": 0.0,
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_local_to_host": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "unit_conversion_factor": 1.0,
+   "implied_user_scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "coordinate_note": "matrix maps XREF-local (child WCS) coordinates to host WCS; unit conversion is already included in the stored scale"
+  },
+  {
+   "id": "F4aa5627e85d6:277",
+   "definition_id": "F4aa5627e85d6:DOORS",
+   "host_file_id": "F4aa5627e85d6",
+   "xref_name": "DOORS",
+   "handle": "277",
+   "child_file_id": "F5a0ee0afa283",
+   "layer": "0",
+   "layout": "Model",
+   "space": "MODEL",
+   "insertion_point": [
+    800.0,
+    50.0,
+    0.0
+   ],
+   "scale": [
+    0.0393700787401575,
+    0.0393700787401575,
+    0.0393700787401575
+   ],
+   "rotation_deg": 0.0,
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_local_to_host": [
+    [
+     0.0393700787401575,
+     0.0,
+     0.0,
+     800.0
+    ],
+    [
+     0.0,
+     0.0393700787401575,
+     0.0,
+     50.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0393700787401575,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "unit_conversion_factor": 0.03937007874015748,
+   "implied_user_scale": [
+    1.0000000000000004,
+    1.0000000000000004,
+    1.0000000000000004
+   ],
+   "coordinate_note": "matrix maps XREF-local (child WCS) coordinates to host WCS; unit conversion is already included in the stored scale"
+  },
+  {
+   "id": "F4aa5627e85d6:276",
+   "definition_id": "F4aa5627e85d6:DOORS",
+   "host_file_id": "F4aa5627e85d6",
+   "xref_name": "DOORS",
+   "handle": "276",
+   "child_file_id": "F5a0ee0afa283",
+   "layer": "0",
+   "layout": "Model",
+   "space": "MODEL",
+   "insertion_point": [
+    100.0,
+    50.0,
+    0.0
+   ],
+   "scale": [
+    0.078740157480315,
+    0.078740157480315,
+    0.078740157480315
+   ],
+   "rotation_deg": 14.999999999999998,
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_local_to_host": [
+    [
+     0.07605715167630463,
+     -0.020379452370277235,
+     0.0,
+     100.0
+    ],
+    [
+     0.020379452370277235,
+     0.07605715167630463,
+     0.0,
+     50.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.078740157480315,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "unit_conversion_factor": 0.03937007874015748,
+   "implied_user_scale": [
+    2.000000000000001,
+    2.000000000000001,
+    2.000000000000001
+   ],
+   "coordinate_note": "matrix maps XREF-local (child WCS) coordinates to host WCS; unit conversion is already included in the stored scale"
+  },
+  {
+   "id": "Fe4bb708512a1:271",
+   "definition_id": "Fe4bb708512a1:MID",
+   "host_file_id": "Fe4bb708512a1",
+   "xref_name": "MID",
+   "handle": "271",
+   "child_file_id": "Fb4ca3e3a642c",
+   "layer": "0",
+   "layout": "Model",
+   "space": "MODEL",
+   "insertion_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": 0.0,
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_local_to_host": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "unit_conversion_factor": 1.0,
+   "implied_user_scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "coordinate_note": "matrix maps XREF-local (child WCS) coordinates to host WCS; unit conversion is already included in the stored scale"
+  },
+  {
+   "id": "Fe4bb708512a1:277",
+   "definition_id": "Fe4bb708512a1:DOORS",
+   "host_file_id": "Fe4bb708512a1",
+   "xref_name": "DOORS",
+   "handle": "277",
+   "child_file_id": "F5a0ee0afa283",
+   "layer": "0",
+   "layout": "Model",
+   "space": "MODEL",
+   "insertion_point": [
+    800.0,
+    50.0,
+    0.0
+   ],
+   "scale": [
+    0.0393700787401575,
+    0.0393700787401575,
+    0.0393700787401575
+   ],
+   "rotation_deg": 0.0,
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_local_to_host": [
+    [
+     0.0393700787401575,
+     0.0,
+     0.0,
+     800.0
+    ],
+    [
+     0.0,
+     0.0393700787401575,
+     0.0,
+     50.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0393700787401575,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "unit_conversion_factor": 0.03937007874015748,
+   "implied_user_scale": [
+    1.0000000000000004,
+    1.0000000000000004,
+    1.0000000000000004
+   ],
+   "coordinate_note": "matrix maps XREF-local (child WCS) coordinates to host WCS; unit conversion is already included in the stored scale"
+  },
+  {
+   "id": "Fe4bb708512a1:276",
+   "definition_id": "Fe4bb708512a1:DOORS",
+   "host_file_id": "Fe4bb708512a1",
+   "xref_name": "DOORS",
+   "handle": "276",
+   "child_file_id": "F5a0ee0afa283",
+   "layer": "0",
+   "layout": "Model",
+   "space": "MODEL",
+   "insertion_point": [
+    100.0,
+    50.0,
+    0.0
+   ],
+   "scale": [
+    0.078740157480315,
+    0.078740157480315,
+    0.078740157480315
+   ],
+   "rotation_deg": 14.999999999999998,
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_local_to_host": [
+    [
+     0.07605715167630463,
+     -0.020379452370277235,
+     0.0,
+     100.0
+    ],
+    [
+     0.020379452370277235,
+     0.07605715167630463,
+     0.0,
+     50.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.078740157480315,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "unit_conversion_factor": 0.03937007874015748,
+   "implied_user_scale": [
+    2.000000000000001,
+    2.000000000000001,
+    2.000000000000001
+   ],
+   "coordinate_note": "matrix maps XREF-local (child WCS) coordinates to host WCS; unit conversion is already included in the stored scale"
+  },
+  {
+   "id": "Ff629366ebf6e:26E",
+   "definition_id": "Ff629366ebf6e:GHOST",
+   "host_file_id": "Ff629366ebf6e",
+   "xref_name": "GHOST",
+   "handle": "26E",
+   "child_file_id": null,
+   "layer": "0",
+   "layout": "Model",
+   "space": "MODEL",
+   "insertion_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.0393700787401575,
+    0.0393700787401575,
+    0.0393700787401575
+   ],
+   "rotation_deg": 0.0,
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_local_to_host": [
+    [
+     0.0393700787401575,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0393700787401575,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0393700787401575,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "unit_conversion_factor": null,
+   "implied_user_scale": null,
+   "coordinate_note": "matrix maps XREF-local (child WCS) coordinates to host WCS; unit conversion is already included in the stored scale"
+  },
+  {
+   "id": "F8ea80e29f9bb:271",
+   "definition_id": "F8ea80e29f9bb:NM_MID",
+   "host_file_id": "F8ea80e29f9bb",
+   "xref_name": "NM_MID",
+   "handle": "271",
+   "child_file_id": "F7f7a668fb9f5",
+   "layer": "0",
+   "layout": "Model",
+   "space": "MODEL",
+   "insertion_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": 0.0,
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_local_to_host": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "unit_conversion_factor": 1.0,
+   "implied_user_scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "coordinate_note": "matrix maps XREF-local (child WCS) coordinates to host WCS; unit conversion is already included in the stored scale"
+  },
+  {
+   "id": "F7f7a668fb9f5:26E",
+   "definition_id": "F7f7a668fb9f5:GHOST2",
+   "host_file_id": "F7f7a668fb9f5",
+   "xref_name": "GHOST2",
+   "handle": "26E",
+   "child_file_id": null,
+   "layer": "0",
+   "layout": "Model",
+   "space": "MODEL",
+   "insertion_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    0.0393700787401575,
+    0.0393700787401575,
+    0.0393700787401575
+   ],
+   "rotation_deg": 0.0,
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_local_to_host": [
+    [
+     0.0393700787401575,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0393700787401575,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0393700787401575,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "unit_conversion_factor": null,
+   "implied_user_scale": null,
+   "coordinate_note": "matrix maps XREF-local (child WCS) coordinates to host WCS; unit conversion is already included in the stored scale"
+  },
+  {
+   "id": "F2075cc7ff034:33",
+   "definition_id": "F2075cc7ff034:CIRC_B",
+   "host_file_id": "F2075cc7ff034",
+   "xref_name": "CIRC_B",
+   "handle": "33",
+   "child_file_id": "F9f09065a0522",
+   "layer": "X-REF",
+   "layout": "Model",
+   "space": "MODEL",
+   "insertion_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": 0.0,
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_local_to_host": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "unit_conversion_factor": 1.0,
+   "implied_user_scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "coordinate_note": "matrix maps XREF-local (child WCS) coordinates to host WCS; unit conversion is already included in the stored scale"
+  },
+  {
+   "id": "F9f09065a0522:33",
+   "definition_id": "F9f09065a0522:CIRC_A",
+   "host_file_id": "F9f09065a0522",
+   "xref_name": "CIRC_A",
+   "handle": "33",
+   "child_file_id": "F2075cc7ff034",
+   "layer": "X-REF",
+   "layout": "Model",
+   "space": "MODEL",
+   "insertion_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation_deg": 0.0,
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matrix_local_to_host": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "unit_conversion_factor": 1.0,
+   "implied_user_scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "coordinate_note": "matrix maps XREF-local (child WCS) coordinates to host WCS; unit conversion is already included in the stored scale"
+  }
+ ],
+ "world_instances": [
+  {
+   "root_file_id": "F4aa5627e85d6",
+   "instance_chain": [
+    "F4aa5627e85d6:271"
+   ],
+   "child_file_id": "Fb4ca3e3a642c",
+   "xref_name": "MID",
+   "depth": 1,
+   "matrix_local_to_root": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "decomposed": {
+    "translation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_deg": 0.0,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mirrored": false
+   }
+  },
+  {
+   "root_file_id": "F4aa5627e85d6",
+   "instance_chain": [
+    "F4aa5627e85d6:271",
+    "Fb4ca3e3a642c:26E"
+   ],
+   "child_file_id": "Fcad38b06b425",
+   "xref_name": "GRID",
+   "depth": 2,
+   "matrix_local_to_root": [
+    [
+     0.0393700787401575,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0393700787401575,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0393700787401575,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "decomposed": {
+    "translation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_deg": 0.0,
+    "scale": [
+     0.0393700787401575,
+     0.0393700787401575,
+     0.0393700787401575
+    ],
+    "mirrored": false
+   }
+  },
+  {
+   "root_file_id": "F4aa5627e85d6",
+   "instance_chain": [
+    "F4aa5627e85d6:277"
+   ],
+   "child_file_id": "F5a0ee0afa283",
+   "xref_name": "DOORS",
+   "depth": 1,
+   "matrix_local_to_root": [
+    [
+     0.0393700787401575,
+     0.0,
+     0.0,
+     800.0
+    ],
+    [
+     0.0,
+     0.0393700787401575,
+     0.0,
+     50.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0393700787401575,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "decomposed": {
+    "translation": [
+     800.0,
+     50.0,
+     0.0
+    ],
+    "rotation_deg": 0.0,
+    "scale": [
+     0.0393700787401575,
+     0.0393700787401575,
+     0.0393700787401575
+    ],
+    "mirrored": false
+   }
+  },
+  {
+   "root_file_id": "F4aa5627e85d6",
+   "instance_chain": [
+    "F4aa5627e85d6:276"
+   ],
+   "child_file_id": "F5a0ee0afa283",
+   "xref_name": "DOORS",
+   "depth": 1,
+   "matrix_local_to_root": [
+    [
+     0.07605715167630463,
+     -0.020379452370277235,
+     0.0,
+     100.0
+    ],
+    [
+     0.020379452370277235,
+     0.07605715167630463,
+     0.0,
+     50.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.078740157480315,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "decomposed": {
+    "translation": [
+     100.0,
+     50.0,
+     0.0
+    ],
+    "rotation_deg": 14.999999999999998,
+    "scale": [
+     0.078740157480315,
+     0.078740157480315,
+     0.078740157480315
+    ],
+    "mirrored": false
+   }
+  },
+  {
+   "root_file_id": "Fe4bb708512a1",
+   "instance_chain": [
+    "Fe4bb708512a1:271"
+   ],
+   "child_file_id": "Fb4ca3e3a642c",
+   "xref_name": "MID",
+   "depth": 1,
+   "matrix_local_to_root": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "decomposed": {
+    "translation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_deg": 0.0,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mirrored": false
+   }
+  },
+  {
+   "root_file_id": "Fe4bb708512a1",
+   "instance_chain": [
+    "Fe4bb708512a1:271",
+    "Fb4ca3e3a642c:26E"
+   ],
+   "child_file_id": "Fcad38b06b425",
+   "xref_name": "GRID",
+   "depth": 2,
+   "matrix_local_to_root": [
+    [
+     0.0393700787401575,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0393700787401575,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0393700787401575,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "decomposed": {
+    "translation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_deg": 0.0,
+    "scale": [
+     0.0393700787401575,
+     0.0393700787401575,
+     0.0393700787401575
+    ],
+    "mirrored": false
+   }
+  },
+  {
+   "root_file_id": "Fe4bb708512a1",
+   "instance_chain": [
+    "Fe4bb708512a1:277"
+   ],
+   "child_file_id": "F5a0ee0afa283",
+   "xref_name": "DOORS",
+   "depth": 1,
+   "matrix_local_to_root": [
+    [
+     0.0393700787401575,
+     0.0,
+     0.0,
+     800.0
+    ],
+    [
+     0.0,
+     0.0393700787401575,
+     0.0,
+     50.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0393700787401575,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "decomposed": {
+    "translation": [
+     800.0,
+     50.0,
+     0.0
+    ],
+    "rotation_deg": 0.0,
+    "scale": [
+     0.0393700787401575,
+     0.0393700787401575,
+     0.0393700787401575
+    ],
+    "mirrored": false
+   }
+  },
+  {
+   "root_file_id": "Fe4bb708512a1",
+   "instance_chain": [
+    "Fe4bb708512a1:276"
+   ],
+   "child_file_id": "F5a0ee0afa283",
+   "xref_name": "DOORS",
+   "depth": 1,
+   "matrix_local_to_root": [
+    [
+     0.07605715167630463,
+     -0.020379452370277235,
+     0.0,
+     100.0
+    ],
+    [
+     0.020379452370277235,
+     0.07605715167630463,
+     0.0,
+     50.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.078740157480315,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "decomposed": {
+    "translation": [
+     100.0,
+     50.0,
+     0.0
+    ],
+    "rotation_deg": 14.999999999999998,
+    "scale": [
+     0.078740157480315,
+     0.078740157480315,
+     0.078740157480315
+    ],
+    "mirrored": false
+   }
+  },
+  {
+   "root_file_id": "Ff629366ebf6e",
+   "instance_chain": [
+    "Ff629366ebf6e:26E"
+   ],
+   "child_file_id": null,
+   "xref_name": "GHOST",
+   "depth": 1,
+   "matrix_local_to_root": [
+    [
+     0.0393700787401575,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0393700787401575,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0393700787401575,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "decomposed": {
+    "translation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_deg": 0.0,
+    "scale": [
+     0.0393700787401575,
+     0.0393700787401575,
+     0.0393700787401575
+    ],
+    "mirrored": false
+   }
+  },
+  {
+   "root_file_id": "F8ea80e29f9bb",
+   "instance_chain": [
+    "F8ea80e29f9bb:271"
+   ],
+   "child_file_id": "F7f7a668fb9f5",
+   "xref_name": "NM_MID",
+   "depth": 1,
+   "matrix_local_to_root": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "decomposed": {
+    "translation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_deg": 0.0,
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mirrored": false
+   }
+  },
+  {
+   "root_file_id": "F8ea80e29f9bb",
+   "instance_chain": [
+    "F8ea80e29f9bb:271",
+    "F7f7a668fb9f5:26E"
+   ],
+   "child_file_id": null,
+   "xref_name": "GHOST2",
+   "depth": 2,
+   "matrix_local_to_root": [
+    [
+     0.0393700787401575,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0393700787401575,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0393700787401575,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "decomposed": {
+    "translation": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_deg": 0.0,
+    "scale": [
+     0.0393700787401575,
+     0.0393700787401575,
+     0.0393700787401575
+    ],
+    "mirrored": false
+   }
+  }
+ ]
+}

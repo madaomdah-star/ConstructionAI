@@ -1,0 +1,1571 @@
+{
+ "project_discovery": {
+  "stage": "project_discovery",
+  "status": "REQUIRES_REVIEW",
+  "checks": [
+   {
+    "name": "discovered_equals_indexed",
+    "status": "VERIFIED",
+    "expected": 30,
+    "found": 30,
+    "detail": "second enumeration identical to first"
+   },
+   {
+    "name": "category_csv",
+    "status": "VERIFIED",
+    "expected": 1,
+    "found": 1,
+    "detail": ""
+   },
+   {
+    "name": "category_dwg",
+    "status": "VERIFIED",
+    "expected": 26,
+    "found": 26,
+    "detail": ""
+   },
+   {
+    "name": "category_dxf",
+    "status": "VERIFIED",
+    "expected": 1,
+    "found": 1,
+    "detail": ""
+   },
+   {
+    "name": "category_image",
+    "status": "VERIFIED",
+    "expected": 1,
+    "found": 1,
+    "detail": ""
+   },
+   {
+    "name": "category_pdf",
+    "status": "VERIFIED",
+    "expected": 1,
+    "found": 1,
+    "detail": ""
+   }
+  ],
+  "findings": [
+   {
+    "stage": "project_discovery",
+    "severity": "WARNING",
+    "code": "SAME_NAME_DIFFERENT_CONTENT",
+    "message": "2 files share a name but differ in content: 06_DUPES\\a\\PLAN.dwg, 06_DUPES\\b\\PLAN.dwg",
+    "expected": "unique file names or identical copies",
+    "found": "06_DUPES\\a\\PLAN.dwg; 06_DUPES\\b\\PLAN.dwg",
+    "why_it_matters": "XREFs resolved by file name could pick the wrong file",
+    "affected": {
+     "files": [
+      "06_DUPES\\a\\PLAN.dwg",
+      "06_DUPES\\b\\PLAN.dwg"
+     ]
+    },
+    "auto_resolvable": false,
+    "requires_review": true,
+    "affects_ai_reliability": true,
+    "technical": null
+   },
+   {
+    "stage": "project_discovery",
+    "severity": "INFO",
+    "code": "IDENTICAL_CONTENT_DIFFERENT_NAMES",
+    "message": "identical content under different names: 01_ARCH\\SIMPLE.dwg, 01_ARCH\\مخطط_معماري.dwg, 06_DUPES\\SIMPLE_COPY.dwg",
+    "expected": "one copy per drawing",
+    "found": "01_ARCH\\SIMPLE.dwg; 01_ARCH\\مخطط_معماري.dwg; 06_DUPES\\SIMPLE_COPY.dwg",
+    "why_it_matters": "duplicate drawings can double-count quantities",
+    "affected": {
+     "files": [
+      "01_ARCH\\SIMPLE.dwg",
+      "01_ARCH\\مخطط_معماري.dwg",
+      "06_DUPES\\SIMPLE_COPY.dwg"
+     ]
+    },
+    "auto_resolvable": false,
+    "requires_review": false,
+    "affects_ai_reliability": false,
+    "technical": null
+   }
+  ],
+  "metrics": {
+   "files": 30,
+   "drawings_selected": 27,
+   "by_category": {
+    "dwg": 26,
+    "dxf": 1,
+    "csv": 1,
+    "image": 1,
+    "pdf": 1
+   }
+  }
+ },
+ "autocad_environment": {
+  "stage": "autocad_environment",
+  "status": "VERIFIED",
+  "checks": [
+   {
+    "name": "os",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": "Windows 11 build 10.0.26300 (AMD64)",
+    "detail": "Windows 11 build 10.0.26300 (AMD64)"
+   },
+   {
+    "name": "memory",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": "total 31.6 GB, available 7.97 GB",
+    "detail": "total 31.6 GB, available 7.97 GB"
+   },
+   {
+    "name": "disk_space",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": "drive D:\\ free 107.71 GB",
+    "detail": "drive D:\\ free 107.71 GB"
+   },
+   {
+    "name": "python",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": "Python 3.14.7",
+    "detail": "Python 3.14.7"
+   },
+   {
+    "name": "dotnet_framework",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": ".NET Framework 4.8.1 (v4.8.09221)",
+    "detail": ".NET Framework 4.8.1 (v4.8.09221)"
+   },
+   {
+    "name": "autocad_selection",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": "selected AutoCAD 2027 at C:\\Program Files\\Autodesk\\AutoCAD 2027 (source: registry)",
+    "detail": "selected AutoCAD 2027 at C:\\Program Files\\Autodesk\\AutoCAD 2027 (source: registry)"
+   },
+   {
+    "name": "acad_exe",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": "acad.exe exists, product version R26.0.60.0.0",
+    "detail": "acad.exe exists, product version R26.0.60.0.0"
+   },
+   {
+    "name": "core_console_exe",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": "accoreconsole.exe exists, product version 26.0.60.0.0",
+    "detail": "accoreconsole.exe exists, product version 26.0.60.0.0"
+   },
+   {
+    "name": "acad_net_assemblies",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": "all required AutoCAD .NET assemblies present",
+    "detail": "all required AutoCAD .NET assemblies present"
+   },
+   {
+    "name": "fonts",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": "SHX=75, Windows TTF/TTC=439, OTF=0, user fonts=1",
+    "detail": "SHX=75, Windows TTF/TTC=439, OTF=0, user fonts=1"
+   },
+   {
+    "name": "pc3_plotters",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": "11 PC3 files in 1 plotter dirs (5 PDF-capable)",
+    "detail": "11 PC3 files in 1 plotter dirs (5 PDF-capable)"
+   },
+   {
+    "name": "windows_pdf_printer",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": "0 Windows PDF printers (none); not required - PDFs are produced by AutoCAD's DWG To PDF.pc3",
+    "detail": "0 Windows PDF printers (none); not required - PDFs are produced by AutoCAD's DWG To PDF.pc3"
+   },
+   {
+    "name": "temp_workspace",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": "temp workspace read/write verified",
+    "detail": "temp workspace read/write verified"
+   },
+   {
+    "name": "core_console_smoke",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": "Core Console produced valid DXF (122430 bytes, version AC1032, entities {'LINE': 1, 'CIRCLE': 1, 'TEXT': 1}) in 1.73s",
+    "detail": "Core Console produced valid DXF (122430 bytes, version AC1032, entities {'LINE': 1, 'CIRCLE': 1, 'TEXT': 1}) in 1.73s"
+   },
+   {
+    "name": "pdf_plotter",
+    "status": "VERIFIED",
+    "expected": null,
+    "found": "DWG To PDF.pc3 produced a valid A4 PDF; 112 media sizes available",
+    "detail": "DWG To PDF.pc3 produced a valid A4 PDF; 112 media sizes available"
+   }
+  ],
+  "findings": [],
+  "metrics": {}
+ },
+ "xref_resolution": {
+  "stage": "xref_resolution",
+  "status": "INCOMPLETE",
+  "checks": [
+   {
+    "name": "xref_definitions_indexed",
+    "status": "VERIFIED",
+    "expected": 13,
+    "found": 13,
+    "detail": ""
+   },
+   {
+    "name": "resolved_paths_exist",
+    "status": "VERIFIED",
+    "expected": "all resolved paths exist",
+    "found": 13,
+    "detail": ""
+   },
+   {
+    "name": "all_drawings_probed",
+    "status": "INCOMPLETE",
+    "expected": 27,
+    "found": 26,
+    "detail": "03_BROKEN\\CORRUPT.dwg"
+   },
+   {
+    "name": "instances_indexed",
+    "status": "VERIFIED",
+    "expected": 12,
+    "found": 12,
+    "detail": ""
+   }
+  ],
+  "findings": [
+   {
+    "stage": "xref",
+    "severity": "WARNING",
+    "code": "XREF_UNLOADED",
+    "message": "XREF 'DOORS' is unloaded in 02_XREF\\UNLOADED_HOST.dwg; its file exists and is processed separately.",
+    "expected": "loaded XREF",
+    "found": "unloaded (AutoCAD did not attempt to load it)",
+    "why_it_matters": "the drawing as plotted/viewed does not show this XREF; an AI must not assume it is visible on the sheet",
+    "affected": {
+     "drawing": "02_XREF\\UNLOADED_HOST.dwg",
+     "xref": "DOORS",
+     "stored_path": ".\\DOORS.dwg"
+    },
+    "auto_resolvable": false,
+    "requires_review": true,
+    "affects_ai_reliability": true,
+    "technical": null
+   },
+   {
+    "stage": "xref",
+    "severity": "ERROR",
+    "code": "XREF_MISSING",
+    "message": "XREF 'GHOST' referenced by 03_BROKEN\\MISSING_HOST.dwg cannot be found.",
+    "expected": "a drawing at '.\\GHOST.dwg' (or same file name in the host folder/project)",
+    "found": "no matching file; AutoCAD also reported it missing",
+    "why_it_matters": "geometry and annotation contained in this XREF are absent from the host drawing's AI data",
+    "affected": {
+     "drawing": "03_BROKEN\\MISSING_HOST.dwg",
+     "xref": "GHOST",
+     "stored_path": ".\\GHOST.dwg"
+    },
+    "auto_resolvable": false,
+    "requires_review": false,
+    "affects_ai_reliability": true,
+    "technical": null
+   },
+   {
+    "stage": "xref",
+    "severity": "ERROR",
+    "code": "XREF_MISSING",
+    "message": "XREF 'GHOST2' referenced by 03_BROKEN\\NESTED_MISSING_HOST.dwg cannot be found.",
+    "expected": "a drawing at '.\\GHOST2.dwg' (or same file name in the host folder/project)",
+    "found": "no matching file; AutoCAD also reported it missing",
+    "why_it_matters": "geometry and annotation contained in this XREF are absent from the host drawing's AI data",
+    "affected": {
+     "drawing": "03_BROKEN\\NESTED_MISSING_HOST.dwg",
+     "xref": "GHOST2",
+     "stored_path": ".\\GHOST2.dwg"
+    },
+    "auto_resolvable": false,
+    "requires_review": false,
+    "affects_ai_reliability": true,
+    "technical": null
+   },
+   {
+    "stage": "xref",
+    "severity": "ERROR",
+    "code": "XREF_MISSING",
+    "message": "XREF 'GHOST2' referenced by 03_BROKEN\\NM_MID.dwg cannot be found.",
+    "expected": "a drawing at '.\\GHOST2.dwg' (or same file name in the host folder/project)",
+    "found": "no matching file; AutoCAD also reported it missing",
+    "why_it_matters": "geometry and annotation contained in this XREF are absent from the host drawing's AI data",
+    "affected": {
+     "drawing": "03_BROKEN\\NM_MID.dwg",
+     "xref": "GHOST2",
+     "stored_path": ".\\GHOST2.dwg"
+    },
+    "auto_resolvable": false,
+    "requires_review": false,
+    "affects_ai_reliability": true,
+    "technical": null
+   },
+   {
+    "stage": "xref",
+    "severity": "ERROR",
+    "code": "XREF_CIRCULAR",
+    "message": "Circular XREF chain: CIRC_B.dwg -> CIRC_A.dwg -> CIRC_B.dwg",
+    "expected": "acyclic reference graph",
+    "found": "CIRC_B.dwg -> CIRC_A.dwg -> CIRC_B.dwg",
+    "why_it_matters": "AutoCAD breaks circular references when loading, so one of these drawings is not shown where its host expects it",
+    "affected": {
+     "drawings": [
+      "CIRC_B.dwg",
+      "CIRC_A.dwg"
+     ]
+    },
+    "auto_resolvable": false,
+    "requires_review": true,
+    "affects_ai_reliability": true,
+    "technical": null
+   }
+  ],
+  "metrics": {
+   "definitions": 13,
+   "instances": 12,
+   "world_paths": 11,
+   "missing": 3,
+   "unloaded": 1,
+   "ambiguous": 0,
+   "circular_chains": 1,
+   "standalone_drawings": 17,
+   "root_drawings": 4
+  }
+ },
+ "dxf_export": {
+  "stage": "dxf_export",
+  "status": "INCOMPLETE",
+  "checks": [
+   {
+    "name": "01_ARCH\\ARABIC.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\MULTILAYOUT.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\SIMPLE.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\مخطط_معماري.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\DOORS.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\GRID.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\MID.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\UNLOADED_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\XREF_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\CORRUPT.dwg",
+    "status": "FAILED",
+    "expected": "VERIFIED",
+    "found": "FAILED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\EMPTY.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\MISSING_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\NESTED_MISSING_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\NM_MID.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "04_CIRCULAR\\CIRC_A.dwg",
+    "status": "VERIFIED_WITH_WARNINGS",
+    "expected": "VERIFIED",
+    "found": "VERIFIED_WITH_WARNINGS",
+    "detail": ""
+   },
+   {
+    "name": "04_CIRCULAR\\CIRC_B.dwg",
+    "status": "VERIFIED_WITH_WARNINGS",
+    "expected": "VERIFIED",
+    "found": "VERIFIED_WITH_WARNINGS",
+    "detail": ""
+   },
+   {
+    "name": "05_UNITS\\INCH.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "05_UNITS\\UNITLESS.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\a\\PLAN.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\b\\PLAN.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\SIMPLE_COPY.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "07_TEXT\\MISSING_SHX.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "08_LARGE\\LARGE.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevA.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevB.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevC.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "10_CUSTOM\\CUSTOM_OBJ.dxf",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   }
+  ],
+  "findings": [],
+  "metrics": {}
+ },
+ "entity_extraction": {
+  "stage": "entity_extraction",
+  "status": "INCOMPLETE",
+  "checks": [
+   {
+    "name": "01_ARCH\\ARABIC.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\MULTILAYOUT.dwg",
+    "status": "VERIFIED_WITH_WARNINGS",
+    "expected": "VERIFIED",
+    "found": "VERIFIED_WITH_WARNINGS",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\SIMPLE.dwg",
+    "status": "VERIFIED_WITH_WARNINGS",
+    "expected": "VERIFIED",
+    "found": "VERIFIED_WITH_WARNINGS",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\مخطط_معماري.dwg",
+    "status": "VERIFIED_WITH_WARNINGS",
+    "expected": "VERIFIED",
+    "found": "VERIFIED_WITH_WARNINGS",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\DOORS.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\GRID.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\MID.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\UNLOADED_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\XREF_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\CORRUPT.dwg",
+    "status": "FAILED",
+    "expected": "VERIFIED",
+    "found": "FAILED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\EMPTY.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\MISSING_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\NESTED_MISSING_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\NM_MID.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "04_CIRCULAR\\CIRC_A.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "04_CIRCULAR\\CIRC_B.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "05_UNITS\\INCH.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "05_UNITS\\UNITLESS.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\a\\PLAN.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\b\\PLAN.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\SIMPLE_COPY.dwg",
+    "status": "VERIFIED_WITH_WARNINGS",
+    "expected": "VERIFIED",
+    "found": "VERIFIED_WITH_WARNINGS",
+    "detail": ""
+   },
+   {
+    "name": "07_TEXT\\MISSING_SHX.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "08_LARGE\\LARGE.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevA.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevB.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevC.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "10_CUSTOM\\CUSTOM_OBJ.dxf",
+    "status": "REQUIRES_REVIEW",
+    "expected": "VERIFIED",
+    "found": "REQUIRES_REVIEW",
+    "detail": ""
+   }
+  ],
+  "findings": [],
+  "metrics": {}
+ },
+ "text_extraction": {
+  "stage": "text_extraction",
+  "status": "INCOMPLETE",
+  "checks": [
+   {
+    "name": "01_ARCH\\ARABIC.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\MULTILAYOUT.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\SIMPLE.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\مخطط_معماري.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\DOORS.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\GRID.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\MID.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\UNLOADED_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\XREF_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\CORRUPT.dwg",
+    "status": "FAILED",
+    "expected": "VERIFIED",
+    "found": "FAILED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\EMPTY.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\MISSING_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\NESTED_MISSING_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\NM_MID.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "04_CIRCULAR\\CIRC_A.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "04_CIRCULAR\\CIRC_B.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "05_UNITS\\INCH.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "05_UNITS\\UNITLESS.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\a\\PLAN.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\b\\PLAN.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\SIMPLE_COPY.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "07_TEXT\\MISSING_SHX.dwg",
+    "status": "REQUIRES_REVIEW",
+    "expected": "VERIFIED",
+    "found": "REQUIRES_REVIEW",
+    "detail": ""
+   },
+   {
+    "name": "08_LARGE\\LARGE.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevA.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevB.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevC.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "10_CUSTOM\\CUSTOM_OBJ.dxf",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   }
+  ],
+  "findings": [],
+  "metrics": {}
+ },
+ "pdf_output": {
+  "stage": "pdf_output",
+  "status": "INCOMPLETE",
+  "checks": [
+   {
+    "name": "01_ARCH\\ARABIC.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\MULTILAYOUT.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\SIMPLE.dwg",
+    "status": "VERIFIED_WITH_WARNINGS",
+    "expected": "VERIFIED",
+    "found": "VERIFIED_WITH_WARNINGS",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\مخطط_معماري.dwg",
+    "status": "VERIFIED_WITH_WARNINGS",
+    "expected": "VERIFIED",
+    "found": "VERIFIED_WITH_WARNINGS",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\DOORS.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\GRID.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\MID.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\UNLOADED_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\XREF_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\CORRUPT.dwg",
+    "status": "FAILED",
+    "expected": "VERIFIED",
+    "found": "FAILED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\EMPTY.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\MISSING_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\NESTED_MISSING_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\NM_MID.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "04_CIRCULAR\\CIRC_A.dwg",
+    "status": "REQUIRES_REVIEW",
+    "expected": "VERIFIED",
+    "found": "REQUIRES_REVIEW",
+    "detail": ""
+   },
+   {
+    "name": "04_CIRCULAR\\CIRC_B.dwg",
+    "status": "REQUIRES_REVIEW",
+    "expected": "VERIFIED",
+    "found": "REQUIRES_REVIEW",
+    "detail": ""
+   },
+   {
+    "name": "05_UNITS\\INCH.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "05_UNITS\\UNITLESS.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\a\\PLAN.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\b\\PLAN.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\SIMPLE_COPY.dwg",
+    "status": "VERIFIED_WITH_WARNINGS",
+    "expected": "VERIFIED",
+    "found": "VERIFIED_WITH_WARNINGS",
+    "detail": ""
+   },
+   {
+    "name": "07_TEXT\\MISSING_SHX.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "08_LARGE\\LARGE.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevA.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevB.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevC.dwg",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   },
+   {
+    "name": "10_CUSTOM\\CUSTOM_OBJ.dxf",
+    "status": "VERIFIED",
+    "expected": "VERIFIED",
+    "found": "VERIFIED",
+    "detail": ""
+   }
+  ],
+  "findings": [],
+  "metrics": {}
+ },
+ "json_validation": {
+  "stage": "json_validation",
+  "status": "VERIFIED",
+  "checks": [
+   {
+    "name": "json_files_parse_and_validate",
+    "status": "VERIFIED",
+    "expected": 397,
+    "found": 397,
+    "detail": ""
+   },
+   {
+    "name": "no_duplicate_ids",
+    "status": "VERIFIED",
+    "expected": 0,
+    "found": 0,
+    "detail": ""
+   },
+   {
+    "name": "no_broken_references",
+    "status": "VERIFIED",
+    "expected": 0,
+    "found": 0,
+    "detail": ""
+   },
+   {
+    "name": "no_orphan_files",
+    "status": "VERIFIED",
+    "expected": 0,
+    "found": 0,
+    "detail": ""
+   },
+   {
+    "name": "output_links_valid",
+    "status": "VERIFIED",
+    "expected": 0,
+    "found": 0,
+    "detail": ""
+   }
+  ],
+  "findings": [],
+  "metrics": {}
+ },
+ "cross_format_consistency": {
+  "stage": "cross_format_consistency",
+  "status": "INCOMPLETE",
+  "checks": [
+   {
+    "name": "01_ARCH\\ARABIC.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\MULTILAYOUT.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\SIMPLE.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "01_ARCH\\مخطط_معماري.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\DOORS.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\GRID.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\MID.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\UNLOADED_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "02_XREF\\XREF_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\CORRUPT.dwg",
+    "status": "FAILED",
+    "expected": "DWG+DXF+JSON",
+    "found": "missing inputs",
+    "detail": "drawing could not be read"
+   },
+   {
+    "name": "03_BROKEN\\EMPTY.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\MISSING_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\NESTED_MISSING_HOST.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "03_BROKEN\\NM_MID.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "04_CIRCULAR\\CIRC_A.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "04_CIRCULAR\\CIRC_B.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "05_UNITS\\INCH.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "05_UNITS\\UNITLESS.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\a\\PLAN.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\b\\PLAN.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "06_DUPES\\SIMPLE_COPY.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "07_TEXT\\MISSING_SHX.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "08_LARGE\\LARGE.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevA.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevB.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "09_SHEETS\\S-201_RevC.dwg",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "10_CUSTOM\\CUSTOM_OBJ.dxf",
+    "status": "VERIFIED",
+    "expected": "DWG = DXF = JSON (= PDF accounted)",
+    "found": "match",
+    "detail": ""
+   },
+   {
+    "name": "sample_simple",
+    "status": "VERIFIED",
+    "expected": "deep comparison passes",
+    "found": "VERIFIED",
+    "detail": "03_BROKEN\\NESTED_MISSING_HOST.dwg"
+   },
+   {
+    "name": "sample_complex",
+    "status": "VERIFIED",
+    "expected": "deep comparison passes",
+    "found": "VERIFIED",
+    "detail": "01_ARCH\\SIMPLE.dwg"
+   },
+   {
+    "name": "sample_with_xrefs",
+    "status": "VERIFIED",
+    "expected": "deep comparison passes",
+    "found": "VERIFIED",
+    "detail": "02_XREF\\UNLOADED_HOST.dwg"
+   },
+   {
+    "name": "sample_many_layouts",
+    "status": "VERIFIED",
+    "expected": "deep comparison passes",
+    "found": "VERIFIED",
+    "detail": "01_ARCH\\MULTILAYOUT.dwg"
+   },
+   {
+    "name": "sample_arabic_text",
+    "status": "VERIFIED",
+    "expected": "deep comparison passes",
+    "found": "VERIFIED",
+    "detail": "01_ARCH\\ARABIC.dwg"
+   },
+   {
+    "name": "sample_large",
+    "status": "VERIFIED",
+    "expected": "deep comparison passes",
+    "found": "VERIFIED",
+    "detail": "08_LARGE\\LARGE.dwg"
+   }
+  ],
+  "findings": [],
+  "metrics": {}
+ },
+ "final_ai_package": {
+  "stage": "final_ai_package",
+  "status": "REQUIRES_REVIEW",
+  "checks": [
+   {
+    "name": "all_selected_drawings_processed",
+    "status": "VERIFIED",
+    "expected": 27,
+    "found": 27,
+    "detail": ""
+   },
+   {
+    "name": "no_failed_drawings",
+    "status": "REQUIRES_REVIEW",
+    "expected": 0,
+    "found": 1,
+    "detail": "03_BROKEN\\CORRUPT.dwg"
+   },
+   {
+    "name": "all_files_have_status",
+    "status": "VERIFIED",
+    "expected": 30,
+    "found": 30,
+    "detail": ""
+   },
+   {
+    "name": "no_silent_skipped_files",
+    "status": "VERIFIED",
+    "expected": 27,
+    "found": 27,
+    "detail": "every drawing file in the project was processed"
+   },
+   {
+    "name": "all_xrefs_accounted_for",
+    "status": "VERIFIED",
+    "expected": 13,
+    "found": 13,
+    "detail": ""
+   },
+   {
+    "name": "all_missing_xrefs_reported",
+    "status": "VERIFIED",
+    "expected": 3,
+    "found": 3,
+    "detail": ""
+   },
+   {
+    "name": "all_produced_dxfs_parse",
+    "status": "VERIFIED",
+    "expected": "parseable",
+    "found": "0 unparseable",
+    "detail": ""
+   },
+   {
+    "name": "dxf_produced_for_every_readable_drawing",
+    "status": "VERIFIED",
+    "expected": 0,
+    "found": 0,
+    "detail": ""
+   },
+   {
+    "name": "all_json_passes_schema_validation",
+    "status": "VERIFIED",
+    "expected": 397,
+    "found": 397,
+    "detail": ""
+   },
+   {
+    "name": "all_pdfs_open",
+    "status": "VERIFIED",
+    "expected": 0,
+    "found": 0,
+    "detail": ""
+   },
+   {
+    "name": "all_expected_layouts_accounted_for",
+    "status": "VERIFIED",
+    "expected": 0,
+    "found": 0,
+    "detail": ""
+   },
+   {
+    "name": "units_recorded",
+    "status": "VERIFIED",
+    "expected": 0,
+    "found": 0,
+    "detail": ""
+   },
+   {
+    "name": "unsupported_entities_reported",
+    "status": "VERIFIED",
+    "expected": 1,
+    "found": 1,
+    "detail": ""
+   },
+   {
+    "name": "text_quality_problems_reported",
+    "status": "VERIFIED",
+    "expected": 0,
+    "found": 0,
+    "detail": ""
+   },
+   {
+    "name": "output_links_valid",
+    "status": "VERIFIED",
+    "expected": 0,
+    "found": 0,
+    "detail": ""
+   },
+   {
+    "name": "source_traceability_intact",
+    "status": "VERIFIED",
+    "expected": "schema-enforced sources + sample handle comparison",
+    "found": "ok",
+    "detail": ""
+   },
+   {
+    "name": "project_graph_internally_valid",
+    "status": "VERIFIED",
+    "expected": "valid",
+    "found": "valid",
+    "detail": ""
+   },
+   {
+    "name": "no_unhandled_exceptions",
+    "status": "VERIFIED",
+    "expected": 0,
+    "found": 0,
+    "detail": ""
+   },
+   {
+    "name": "no_unexplained_entity_count_mismatch",
+    "status": "VERIFIED",
+    "expected": 0,
+    "found": 0,
+    "detail": ""
+   },
+   {
+    "name": "source_files_unchanged",
+    "status": "VERIFIED",
+    "expected": "identical SHA-256 before/after every AutoCAD session",
+    "found": "29 session checks, 0 changed",
+    "detail": ""
+   }
+  ],
+  "findings": [],
+  "metrics": {}
+ }
+}

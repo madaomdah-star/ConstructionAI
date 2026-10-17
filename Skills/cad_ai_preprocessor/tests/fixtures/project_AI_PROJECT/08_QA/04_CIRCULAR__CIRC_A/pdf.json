@@ -1,0 +1,40 @@
+{
+ "stage": "pdf",
+ "status": "REQUIRES_REVIEW",
+ "checks": [
+  {
+   "name": "layout_Model_L00_Model_pdf",
+   "status": "REQUIRES_REVIEW",
+   "expected": "valid PDF",
+   "found": "REQUIRES_REVIEW",
+   "detail": "page 1: NEARLY_BLANK_PAGE (ink 0.03330% of page at 36 dpi)"
+  },
+  {
+   "name": "layout_Layout1_accounted",
+   "status": "VERIFIED",
+   "expected": "PDF or explicit reason",
+   "found": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot",
+   "detail": ""
+  }
+ ],
+ "findings": [
+  {
+   "stage": "pdf",
+   "severity": "WARNING",
+   "code": "PDF_SUSPICIOUS_PAGE",
+   "message": "04_CIRCULAR\\CIRC_A.dwg / Model: page 1: NEARLY_BLANK_PAGE (ink 0.03330% of page at 36 dpi)",
+   "expected": "normal page content",
+   "found": "page 1: NEARLY_BLANK_PAGE (ink 0.03330% of page at 36 dpi)",
+   "why_it_matters": "the page may not show what the AI expects",
+   "affected": {
+    "drawing": "04_CIRCULAR\\CIRC_A.dwg",
+    "layout": "Model"
+   },
+   "auto_resolvable": false,
+   "requires_review": true,
+   "affects_ai_reliability": true,
+   "technical": null
+  }
+ ],
+ "metrics": {}
+}

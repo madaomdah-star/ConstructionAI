@@ -1,0 +1,35 @@
+{
+ "stage": "dwg_probe",
+ "status": "FAILED",
+ "checks": [
+  {
+   "name": "source_unchanged",
+   "status": "VERIFIED",
+   "expected": "c3862c8fcf13285eeb8a1fd923fe052216b96a9fcf7fa191e39363f9d18ff55f",
+   "found": "c3862c8fcf13285eeb8a1fd923fe052216b96a9fcf7fa191e39363f9d18ff55f",
+   "detail": "SHA-256 before/after the AutoCAD session"
+  }
+ ],
+ "findings": [
+  {
+   "stage": "dwg_probe",
+   "severity": "CRITICAL",
+   "code": "DWG_PROBE_FAILED",
+   "message": "AutoCAD could not open or read 03_BROKEN\\CORRUPT.dwg (Core Console exit code 53). The file may be corrupt, from an unsupported version, or require an object enabler.",
+   "expected": "AutoCAD opens the drawing and the probe completes",
+   "found": "accoreconsole exited with code 53",
+   "why_it_matters": "no data can be extracted from this drawing",
+   "affected": {
+    "drawing": "03_BROKEN\\CORRUPT.dwg"
+   },
+   "auto_resolvable": false,
+   "requires_review": true,
+   "affects_ai_reliability": true,
+   "technical": "Redirect stdout (file: C:\\Users\\Hamdy\\AppData\\Local\\Temp\\accc415363).\r\nAcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto\r\nAutoCAD Core Engine Console - Copyright 2026 Autodesk, Inc.  All rights reserved. (X.60.0.0)\r\n\r\nExecution Path:\r\nC:\\Program Files\\Autodesk\\AutoCAD 2027\\accoreconsole.exe\r\nCurrent Directory: D:\\kharafinational\\cad_ai_preprocessor\\tests\\_out\\project_AI_PROJECT\\_work\\Fd4b2d2531e96\r\n\r\nVersion Number: X.60.0.0 (UNICODE)\r\nLogFilePath has been set to the working folder.\r\n\r\n************************MessageBox****************************\r\nAutoCAD Message\r\nDrawing file is not valid.\r\n>>>Responding: OK.\r\n**************************************************************\r\nLogFilePath has been restored to ''.\r\n\r\nERROR: Something went wrong. ErrorStatus=53 (AcCoreConsole.cpp:1763).\r\n"
+  }
+ ],
+ "metrics": {
+  "elapsed_s": 2.0,
+  "returncode": 53
+ }
+}

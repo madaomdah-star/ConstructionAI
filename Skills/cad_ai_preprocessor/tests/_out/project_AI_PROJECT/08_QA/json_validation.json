@@ -1,0 +1,39 @@
+{
+ "files_checked": 397,
+ "files_valid": 397,
+ "checks": [
+  {
+   "name": "json_files_parse_and_validate",
+   "status": "VERIFIED",
+   "expected": 397,
+   "found": 397,
+   "detail": ""
+  },
+  {
+   "name": "no_duplicate_ids",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0
+  },
+  {
+   "name": "no_broken_references",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0
+  },
+  {
+   "name": "no_orphan_files",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0
+  },
+  {
+   "name": "output_links_valid",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0
+  }
+ ],
+ "errors": [],
+ "invalid_by_drawing": {}
+}

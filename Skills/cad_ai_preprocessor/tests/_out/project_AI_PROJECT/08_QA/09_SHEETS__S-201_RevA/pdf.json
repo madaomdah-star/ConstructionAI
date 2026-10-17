@@ -1,0 +1,29 @@
+{
+ "stage": "pdf",
+ "status": "VERIFIED",
+ "checks": [
+  {
+   "name": "layout_Model_L00_Model_pdf",
+   "status": "VERIFIED",
+   "expected": "valid PDF",
+   "found": "VERIFIED",
+   "detail": ""
+  },
+  {
+   "name": "layout_Layout1_accounted",
+   "status": "VERIFIED",
+   "expected": "PDF or explicit reason",
+   "found": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot",
+   "detail": ""
+  },
+  {
+   "name": "layout_SHEET_L02_SHEET_pdf",
+   "status": "VERIFIED",
+   "expected": "valid PDF",
+   "found": "VERIFIED",
+   "detail": ""
+  }
+ ],
+ "findings": [],
+ "metrics": {}
+}

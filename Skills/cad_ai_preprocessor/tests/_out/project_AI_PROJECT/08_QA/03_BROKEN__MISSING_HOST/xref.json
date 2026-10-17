@@ -1,0 +1,34 @@
+{
+ "stage": "xref",
+ "status": "INCOMPLETE",
+ "checks": [
+  {
+   "name": "xref_GHOST",
+   "status": "INCOMPLETE",
+   "expected": "resolved",
+   "found": "MISSING",
+   "detail": ""
+  }
+ ],
+ "findings": [
+  {
+   "stage": "xref",
+   "severity": "ERROR",
+   "code": "XREF_MISSING",
+   "message": "XREF 'GHOST' referenced by 03_BROKEN\\MISSING_HOST.dwg cannot be found.",
+   "expected": "a drawing at '.\\GHOST.dwg' (or same file name in the host folder/project)",
+   "found": "no matching file; AutoCAD also reported it missing",
+   "why_it_matters": "geometry and annotation contained in this XREF are absent from the host drawing's AI data",
+   "affected": {
+    "drawing": "03_BROKEN\\MISSING_HOST.dwg",
+    "xref": "GHOST",
+    "stored_path": ".\\GHOST.dwg"
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": true,
+   "technical": null
+  }
+ ],
+ "metrics": {}
+}

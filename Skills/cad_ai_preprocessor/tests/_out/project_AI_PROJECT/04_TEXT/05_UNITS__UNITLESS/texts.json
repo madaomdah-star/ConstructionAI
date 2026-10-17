@@ -1,0 +1,36 @@
+{
+ "schema_version": "1.0",
+ "kind": "texts",
+ "drawing_id": "F0ea1ded7c22d",
+ "text_count": 1,
+ "text_quality_score": 1.0,
+ "texts": [
+  {
+   "id": "F0ea1ded7c22d:T:31",
+   "raw_text": "SITE BOUNDARY (unitless)",
+   "clean_text": "SITE BOUNDARY (unitless)",
+   "entity_type": "TEXT",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F0ea1ded7c22d",
+    "drawing": "05_UNITS\\UNITLESS.dwg",
+    "handle": "31",
+    "layer": "C-SITE",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": null,
+   "height": 2.0,
+   "insert": [
+    5.0,
+    5.0,
+    0.0
+   ],
+   "scope": "layout"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "text_quality_score": 1.0,
+ "score_definition": "texts without encoding/garbling problems / all texts (empty texts reported separately)",
+ "text_count": 2,
+ "problem_texts": 0,
+ "empty_texts": 0,
+ "missing_fonts": {
+  "NOFONT": [
+   "missing_font_xyz.shx"
+  ]
+ },
+ "autocad_font_substitutions": [
+  {
+   "substitute": "simplex.shx",
+   "original": "missing_font_xyz.shx"
+  }
+ ],
+ "styles": [
+  {
+   "style": "Standard",
+   "font": "txt",
+   "bigfont": "",
+   "font_found": "C:\\Program Files\\Autodesk\\AutoCAD 2027\\Fonts\\txt.shx",
+   "bigfont_found": null,
+   "missing": []
+  },
+  {
+   "style": "NOFONT",
+   "font": "missing_font_xyz.shx",
+   "bigfont": "",
+   "font_found": null,
+   "bigfont_found": null,
+   "missing": [
+    "missing_font_xyz.shx"
+   ]
+  }
+ ],
+ "styles_in_use": {
+  "NOFONT": 1,
+  "Standard": 1
+ }
+}

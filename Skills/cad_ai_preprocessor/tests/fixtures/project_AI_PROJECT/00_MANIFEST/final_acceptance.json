@@ -1,0 +1,157 @@
+{
+ "verdict": "PROJECT REQUIRES REVIEW",
+ "checks": [
+  {
+   "name": "all_selected_drawings_processed",
+   "status": "VERIFIED",
+   "expected": 27,
+   "found": 27,
+   "detail": ""
+  },
+  {
+   "name": "no_failed_drawings",
+   "status": "REQUIRES_REVIEW",
+   "expected": 0,
+   "found": 1,
+   "detail": "03_BROKEN\\CORRUPT.dwg"
+  },
+  {
+   "name": "all_files_have_status",
+   "status": "VERIFIED",
+   "expected": 30,
+   "found": 30,
+   "detail": ""
+  },
+  {
+   "name": "no_silent_skipped_files",
+   "status": "VERIFIED",
+   "expected": 27,
+   "found": 27,
+   "detail": "every drawing file in the project was processed"
+  },
+  {
+   "name": "all_xrefs_accounted_for",
+   "status": "VERIFIED",
+   "expected": 13,
+   "found": 13,
+   "detail": ""
+  },
+  {
+   "name": "all_missing_xrefs_reported",
+   "status": "VERIFIED",
+   "expected": 3,
+   "found": 3,
+   "detail": ""
+  },
+  {
+   "name": "all_produced_dxfs_parse",
+   "status": "VERIFIED",
+   "expected": "parseable",
+   "found": "0 unparseable",
+   "detail": ""
+  },
+  {
+   "name": "dxf_produced_for_every_readable_drawing",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "all_json_passes_schema_validation",
+   "status": "VERIFIED",
+   "expected": 397,
+   "found": 397,
+   "detail": ""
+  },
+  {
+   "name": "all_pdfs_open",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "all_expected_layouts_accounted_for",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "units_recorded",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "unsupported_entities_reported",
+   "status": "VERIFIED",
+   "expected": 1,
+   "found": 1,
+   "detail": ""
+  },
+  {
+   "name": "text_quality_problems_reported",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "output_links_valid",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "source_traceability_intact",
+   "status": "VERIFIED",
+   "expected": "schema-enforced sources + sample handle comparison",
+   "found": "ok",
+   "detail": ""
+  },
+  {
+   "name": "project_graph_internally_valid",
+   "status": "VERIFIED",
+   "expected": "valid",
+   "found": "valid",
+   "detail": ""
+  },
+  {
+   "name": "no_unhandled_exceptions",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "no_unexplained_entity_count_mismatch",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "source_files_unchanged",
+   "status": "VERIFIED",
+   "expected": "identical SHA-256 before/after every AutoCAD session",
+   "found": "27 session checks, 0 changed",
+   "detail": ""
+  }
+ ],
+ "reasons": [
+  "no_failed_drawings: REQUIRES_REVIEW (expected 0, found 1) 03_BROKEN\\CORRUPT.dwg",
+  "drawing 02_XREF\\UNLOADED_HOST.dwg is REQUIRES_REVIEW",
+  "drawing 03_BROKEN\\MISSING_HOST.dwg is INCOMPLETE",
+  "drawing 03_BROKEN\\NESTED_MISSING_HOST.dwg is INCOMPLETE",
+  "drawing 03_BROKEN\\NM_MID.dwg is INCOMPLETE",
+  "drawing 04_CIRCULAR\\CIRC_A.dwg is REQUIRES_REVIEW",
+  "drawing 04_CIRCULAR\\CIRC_B.dwg is REQUIRES_REVIEW",
+  "drawing 07_TEXT\\MISSING_SHX.dwg is REQUIRES_REVIEW",
+  "drawing 10_CUSTOM\\CUSTOM_OBJ.dxf is REQUIRES_REVIEW"
+ ],
+ "not_selected_drawings": []
+}

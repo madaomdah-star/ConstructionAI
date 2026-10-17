@@ -1,0 +1,708 @@
+{
+ "schema_version": "1.0",
+ "kind": "texts",
+ "drawing_id": "F13ad6f6e7017",
+ "text_count": 24,
+ "text_quality_score": 1.0,
+ "texts": [
+  {
+   "id": "F13ad6f6e7017:T:43",
+   "raw_text": "RC BEAM B1 300x600 - C40",
+   "clean_text": "RC BEAM B1 300x600 - C40",
+   "entity_type": "TEXT",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "43",
+    "layer": "S-ANNO",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": null,
+   "height": 100.0,
+   "insert": [
+    0.0,
+    500.0,
+    0.0
+   ],
+   "scope": "layout"
+  },
+  {
+   "id": "F13ad6f6e7017:T:44",
+   "raw_text": "T16@150 BOTTOM",
+   "clean_text": "T16@150 BOTTOM",
+   "entity_type": "TEXT",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "44",
+    "layer": "S-ANNO",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": null,
+   "height": 80.0,
+   "insert": [
+    0.0,
+    -200.0,
+    0.0
+   ],
+   "scope": "layout"
+  },
+  {
+   "id": "F13ad6f6e7017:T:4D:PROJECT",
+   "raw_text": "KHARAFI NATIONAL - TEST",
+   "clean_text": "KHARAFI NATIONAL - TEST",
+   "entity_type": "ATTRIB",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "4D",
+    "layer": "0",
+    "layout": "SHEET",
+    "block": null,
+    "parent_handle": "4B"
+   },
+   "tag": "PROJECT",
+   "block": "TITLEBLOCK",
+   "insert": [
+    235.0,
+    62.0,
+    0.0
+   ],
+   "style": null,
+   "height": 3.0,
+   "scope": "layout"
+  },
+  {
+   "id": "F13ad6f6e7017:T:4E:DWG_NO",
+   "raw_text": "S-201",
+   "clean_text": "S-201",
+   "entity_type": "ATTRIB",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "4E",
+    "layer": "0",
+    "layout": "SHEET",
+    "block": null,
+    "parent_handle": "4B"
+   },
+   "tag": "DWG_NO",
+   "block": "TITLEBLOCK",
+   "insert": [
+    235.0,
+    57.5,
+    0.0
+   ],
+   "style": null,
+   "height": 3.0,
+   "scope": "layout"
+  },
+  {
+   "id": "F13ad6f6e7017:T:4F:TITLE",
+   "raw_text": "BEAM B1 REINFORCEMENT DETAILS",
+   "clean_text": "BEAM B1 REINFORCEMENT DETAILS",
+   "entity_type": "ATTRIB",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "4F",
+    "layer": "0",
+    "layout": "SHEET",
+    "block": null,
+    "parent_handle": "4B"
+   },
+   "tag": "TITLE",
+   "block": "TITLEBLOCK",
+   "insert": [
+    235.0,
+    53.0,
+    0.0
+   ],
+   "style": null,
+   "height": 3.0,
+   "scope": "layout"
+  },
+  {
+   "id": "F13ad6f6e7017:T:50:REV",
+   "raw_text": "A",
+   "clean_text": "A",
+   "entity_type": "ATTRIB",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "50",
+    "layer": "0",
+    "layout": "SHEET",
+    "block": null,
+    "parent_handle": "4B"
+   },
+   "tag": "REV",
+   "block": "TITLEBLOCK",
+   "insert": [
+    235.0,
+    48.5,
+    0.0
+   ],
+   "style": null,
+   "height": 3.0,
+   "scope": "layout"
+  },
+  {
+   "id": "F13ad6f6e7017:T:51:DATE",
+   "raw_text": "2026-01-10",
+   "clean_text": "2026-01-10",
+   "entity_type": "ATTRIB",
+   "scripts": [],
+   "issues": [],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "51",
+    "layer": "0",
+    "layout": "SHEET",
+    "block": null,
+    "parent_handle": "4B"
+   },
+   "tag": "DATE",
+   "block": "TITLEBLOCK",
+   "insert": [
+    235.0,
+    44.0,
+    0.0
+   ],
+   "style": null,
+   "height": 3.0,
+   "scope": "layout"
+  },
+  {
+   "id": "F13ad6f6e7017:T:52:SCALE",
+   "raw_text": "1:20",
+   "clean_text": "1:20",
+   "entity_type": "ATTRIB",
+   "scripts": [],
+   "issues": [],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "52",
+    "layer": "0",
+    "layout": "SHEET",
+    "block": null,
+    "parent_handle": "4B"
+   },
+   "tag": "SCALE",
+   "block": "TITLEBLOCK",
+   "insert": [
+    235.0,
+    39.5,
+    0.0
+   ],
+   "style": null,
+   "height": 3.0,
+   "scope": "layout"
+  },
+  {
+   "id": "F13ad6f6e7017:T:53:DISCIPLINE",
+   "raw_text": "STRUCTURE",
+   "clean_text": "STRUCTURE",
+   "entity_type": "ATTRIB",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "53",
+    "layer": "0",
+    "layout": "SHEET",
+    "block": null,
+    "parent_handle": "4B"
+   },
+   "tag": "DISCIPLINE",
+   "block": "TITLEBLOCK",
+   "insert": [
+    235.0,
+    35.0,
+    0.0
+   ],
+   "style": null,
+   "height": 3.0,
+   "scope": "layout"
+  },
+  {
+   "id": "F13ad6f6e7017:T:54:STATUS",
+   "raw_text": "SHOP DRAWING",
+   "clean_text": "SHOP DRAWING",
+   "entity_type": "ATTRIB",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "54",
+    "layer": "0",
+    "layout": "SHEET",
+    "block": null,
+    "parent_handle": "4B"
+   },
+   "tag": "STATUS",
+   "block": "TITLEBLOCK",
+   "insert": [
+    235.0,
+    30.5,
+    0.0
+   ],
+   "style": null,
+   "height": 3.0,
+   "scope": "layout"
+  },
+  {
+   "id": "F13ad6f6e7017:T:55:DRAWN",
+   "raw_text": "HA",
+   "clean_text": "HA",
+   "entity_type": "ATTRIB",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "55",
+    "layer": "0",
+    "layout": "SHEET",
+    "block": null,
+    "parent_handle": "4B"
+   },
+   "tag": "DRAWN",
+   "block": "TITLEBLOCK",
+   "insert": [
+    235.0,
+    26.0,
+    0.0
+   ],
+   "style": null,
+   "height": 3.0,
+   "scope": "layout"
+  },
+  {
+   "id": "F13ad6f6e7017:T:56:CHECKED",
+   "raw_text": "MK",
+   "clean_text": "MK",
+   "entity_type": "ATTRIB",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "56",
+    "layer": "0",
+    "layout": "SHEET",
+    "block": null,
+    "parent_handle": "4B"
+   },
+   "tag": "CHECKED",
+   "block": "TITLEBLOCK",
+   "insert": [
+    235.0,
+    21.5,
+    0.0
+   ],
+   "style": null,
+   "height": 3.0,
+   "scope": "layout"
+  },
+  {
+   "id": "F13ad6f6e7017:T:57:APPROVED",
+   "raw_text": "RS",
+   "clean_text": "RS",
+   "entity_type": "ATTRIB",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "57",
+    "layer": "0",
+    "layout": "SHEET",
+    "block": null,
+    "parent_handle": "4B"
+   },
+   "tag": "APPROVED",
+   "block": "TITLEBLOCK",
+   "insert": [
+    235.0,
+    17.0,
+    0.0
+   ],
+   "style": null,
+   "height": 3.0,
+   "scope": "layout"
+  },
+  {
+   "id": "F13ad6f6e7017:T:36:PROJECT",
+   "raw_text": "",
+   "clean_text": "",
+   "entity_type": "ATTDEF",
+   "scripts": [],
+   "issues": [
+    {
+     "code": "EMPTY_TEXT",
+     "detail": "text object contains no visible characters"
+    }
+   ],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "36",
+    "layer": "0",
+    "layout": "*BLOCK*",
+    "block": "TITLEBLOCK"
+   },
+   "tag": "PROJECT",
+   "style": null,
+   "height": 3.0,
+   "insert": [
+    5.0,
+    52.0,
+    0.0
+   ],
+   "scope": "block_definition"
+  },
+  {
+   "id": "F13ad6f6e7017:T:37:DWG_NO",
+   "raw_text": "",
+   "clean_text": "",
+   "entity_type": "ATTDEF",
+   "scripts": [],
+   "issues": [
+    {
+     "code": "EMPTY_TEXT",
+     "detail": "text object contains no visible characters"
+    }
+   ],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "37",
+    "layer": "0",
+    "layout": "*BLOCK*",
+    "block": "TITLEBLOCK"
+   },
+   "tag": "DWG_NO",
+   "style": null,
+   "height": 3.0,
+   "insert": [
+    5.0,
+    47.5,
+    0.0
+   ],
+   "scope": "block_definition"
+  },
+  {
+   "id": "F13ad6f6e7017:T:38:TITLE",
+   "raw_text": "",
+   "clean_text": "",
+   "entity_type": "ATTDEF",
+   "scripts": [],
+   "issues": [
+    {
+     "code": "EMPTY_TEXT",
+     "detail": "text object contains no visible characters"
+    }
+   ],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "38",
+    "layer": "0",
+    "layout": "*BLOCK*",
+    "block": "TITLEBLOCK"
+   },
+   "tag": "TITLE",
+   "style": null,
+   "height": 3.0,
+   "insert": [
+    5.0,
+    43.0,
+    0.0
+   ],
+   "scope": "block_definition"
+  },
+  {
+   "id": "F13ad6f6e7017:T:39:REV",
+   "raw_text": "",
+   "clean_text": "",
+   "entity_type": "ATTDEF",
+   "scripts": [],
+   "issues": [
+    {
+     "code": "EMPTY_TEXT",
+     "detail": "text object contains no visible characters"
+    }
+   ],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "39",
+    "layer": "0",
+    "layout": "*BLOCK*",
+    "block": "TITLEBLOCK"
+   },
+   "tag": "REV",
+   "style": null,
+   "height": 3.0,
+   "insert": [
+    5.0,
+    38.5,
+    0.0
+   ],
+   "scope": "block_definition"
+  },
+  {
+   "id": "F13ad6f6e7017:T:3A:DATE",
+   "raw_text": "",
+   "clean_text": "",
+   "entity_type": "ATTDEF",
+   "scripts": [],
+   "issues": [
+    {
+     "code": "EMPTY_TEXT",
+     "detail": "text object contains no visible characters"
+    }
+   ],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "3A",
+    "layer": "0",
+    "layout": "*BLOCK*",
+    "block": "TITLEBLOCK"
+   },
+   "tag": "DATE",
+   "style": null,
+   "height": 3.0,
+   "insert": [
+    5.0,
+    34.0,
+    0.0
+   ],
+   "scope": "block_definition"
+  },
+  {
+   "id": "F13ad6f6e7017:T:3B:SCALE",
+   "raw_text": "",
+   "clean_text": "",
+   "entity_type": "ATTDEF",
+   "scripts": [],
+   "issues": [
+    {
+     "code": "EMPTY_TEXT",
+     "detail": "text object contains no visible characters"
+    }
+   ],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "3B",
+    "layer": "0",
+    "layout": "*BLOCK*",
+    "block": "TITLEBLOCK"
+   },
+   "tag": "SCALE",
+   "style": null,
+   "height": 3.0,
+   "insert": [
+    5.0,
+    29.5,
+    0.0
+   ],
+   "scope": "block_definition"
+  },
+  {
+   "id": "F13ad6f6e7017:T:3C:DISCIPLINE",
+   "raw_text": "",
+   "clean_text": "",
+   "entity_type": "ATTDEF",
+   "scripts": [],
+   "issues": [
+    {
+     "code": "EMPTY_TEXT",
+     "detail": "text object contains no visible characters"
+    }
+   ],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "3C",
+    "layer": "0",
+    "layout": "*BLOCK*",
+    "block": "TITLEBLOCK"
+   },
+   "tag": "DISCIPLINE",
+   "style": null,
+   "height": 3.0,
+   "insert": [
+    5.0,
+    25.0,
+    0.0
+   ],
+   "scope": "block_definition"
+  },
+  {
+   "id": "F13ad6f6e7017:T:3D:STATUS",
+   "raw_text": "",
+   "clean_text": "",
+   "entity_type": "ATTDEF",
+   "scripts": [],
+   "issues": [
+    {
+     "code": "EMPTY_TEXT",
+     "detail": "text object contains no visible characters"
+    }
+   ],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "3D",
+    "layer": "0",
+    "layout": "*BLOCK*",
+    "block": "TITLEBLOCK"
+   },
+   "tag": "STATUS",
+   "style": null,
+   "height": 3.0,
+   "insert": [
+    5.0,
+    20.5,
+    0.0
+   ],
+   "scope": "block_definition"
+  },
+  {
+   "id": "F13ad6f6e7017:T:3E:DRAWN",
+   "raw_text": "",
+   "clean_text": "",
+   "entity_type": "ATTDEF",
+   "scripts": [],
+   "issues": [
+    {
+     "code": "EMPTY_TEXT",
+     "detail": "text object contains no visible characters"
+    }
+   ],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "3E",
+    "layer": "0",
+    "layout": "*BLOCK*",
+    "block": "TITLEBLOCK"
+   },
+   "tag": "DRAWN",
+   "style": null,
+   "height": 3.0,
+   "insert": [
+    5.0,
+    16.0,
+    0.0
+   ],
+   "scope": "block_definition"
+  },
+  {
+   "id": "F13ad6f6e7017:T:3F:CHECKED",
+   "raw_text": "",
+   "clean_text": "",
+   "entity_type": "ATTDEF",
+   "scripts": [],
+   "issues": [
+    {
+     "code": "EMPTY_TEXT",
+     "detail": "text object contains no visible characters"
+    }
+   ],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "3F",
+    "layer": "0",
+    "layout": "*BLOCK*",
+    "block": "TITLEBLOCK"
+   },
+   "tag": "CHECKED",
+   "style": null,
+   "height": 3.0,
+   "insert": [
+    5.0,
+    11.5,
+    0.0
+   ],
+   "scope": "block_definition"
+  },
+  {
+   "id": "F13ad6f6e7017:T:40:APPROVED",
+   "raw_text": "",
+   "clean_text": "",
+   "entity_type": "ATTDEF",
+   "scripts": [],
+   "issues": [
+    {
+     "code": "EMPTY_TEXT",
+     "detail": "text object contains no visible characters"
+    }
+   ],
+   "source": {
+    "drawing_id": "F13ad6f6e7017",
+    "drawing": "09_SHEETS\\S-201_RevA.dwg",
+    "handle": "40",
+    "layer": "0",
+    "layout": "*BLOCK*",
+    "block": "TITLEBLOCK"
+   },
+   "tag": "APPROVED",
+   "style": null,
+   "height": 3.0,
+   "insert": [
+    5.0,
+    7.0,
+    0.0
+   ],
+   "scope": "block_definition"
+  }
+ ]
+}

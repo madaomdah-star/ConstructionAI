@@ -1,0 +1,158 @@
+Redirect stdout (file: C:\Users\Hamdy\AppData\Local\Temp\accc323002).
+AcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto
+AutoCAD Core Engine Console - Copyright 2026 Autodesk, Inc.  All rights reserved. (X.60.0.0)
+
+Execution Path:
+C:\Program Files\Autodesk\AutoCAD 2027\accoreconsole.exe
+Current Directory: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT\_work\F6a70f5f6f00a\plot\batch
+
+Version Number: X.60.0.0 (UNICODE)
+LogFilePath has been set to the working folder.
+CoreHeartBeat
+Regenerating model.
+
+**** System Variable Changed ****
+3 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command:
+Command:
+
+Command:
+Command: FILEDIA
+
+Enter new value for FILEDIA <0>: 0
+
+Command: CMDDIA
+
+Enter new value for CMDDIA <0>: 0
+
+Command: BACKGROUNDPLOT
+
+Enter new value for BACKGROUNDPLOT <2>: 0
+
+Command: -PLOT
+Detailed plot configuration? [Yes/No] <No>: Y
+
+Enter a layout name or [?] <Model>: Model
+Enter an output device name or [?] <HP LaserJet 1020>: DWG To PDF.pc3
+Enter paper size or [?] <ANSI A (11.00 x 8.50 Inches)>: ISO full bleed A1 (841.00 x 594.00 MM)
+Enter paper units [Inches/Millimeters] <Millimeters>: M
+Enter drawing orientation [Portrait/Landscape] <Landscape>: L
+Plot upside down? [Yes/No] <No>: N
+Enter plot area [Display/Extents/Limits/View/Window] <Limits>: E
+Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <1=1>: F
+Enter plot offset (x,y) or [Center] <0.00,0.00>: C
+Plot with plot styles? [Yes/No] <No>: Y
+Enter plot style table name or [?] (enter . for none) <>: .
+Plot with lineweights? [Yes/No] <No>: Y
+Enter shade plot setting [As displayed/legacy Wireframe/legacy Hidden/Visual styles/Rendered] <As displayed>: A
+
+Enter file name <D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project\01_ARCH\MULTILAYOUT-Model.pdf>: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT\_work\F6a70f5f6f00a\plot\batch\L00_Model.pdf
+Save changes to page setup [Yes/No]? <N> N
+Proceed with plot [Yes/No] <Y>: Y
+Effective plotting area:  841.00 wide by 488.73 high
+
+Plotting viewport 2.
+
+Command: -PLOT
+Detailed plot configuration? [Yes/No] <No>: Y
+
+Enter a layout name or [?] <Model>: A1-SHEET
+Regenerating layout.
+Regenerating model - caching viewports.
+Enter an output device name or [?] <DWG To PDF.pc3>: DWG To PDF.pc3
+Enter paper size or [?] <ISO full bleed A1 (841.00 x 594.00 MM)>: ISO full bleed A1 (841.00 x 594.00 MM)
+Enter paper units [Inches/Millimeters] <Millimeters>: M
+Enter drawing orientation [Portrait/Landscape] <Landscape>: L
+Plot upside down? [Yes/No] <No>: N
+Enter plot area [Display/Extents/Layout/View/Window] <Layout>: L
+Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <1=1>: 1:1
+Enter plot offset (x,y) <0.00,0.00>: 0,0
+Plot with plot styles? [Yes/No] <Yes>: Y
+Enter plot style table name or [?] (enter . for none) <>: .
+Plot with lineweights? [Yes/No] <Yes>: Y
+Scale lineweights with plot scale? [Yes/No] <No>: N
+Plot paper space first? [Yes/No] <No>: N
+Hide paperspace objects? [Yes/No] <No>: N
+
+Enter file name <D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project\01_ARCH\MULTILAYOUT-A1-SHEET.pdf>: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT\_work\F6a70f5f6f00a\plot\batch\L02_A1-SHEET.pdf
+Save changes to page setup [Yes/No]? <N> N
+Proceed with plot [Yes/No] <Y>: Y
+Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  504.53 wide by 356.32 high
+
+Plotting viewport 2.
+
+Plotting viewport 1.
+Restoring cached viewports.
+
+Command: -PLOT
+Detailed plot configuration? [Yes/No] <No>: Y
+
+Enter a layout name or [?] <Model>: A2-SHEET
+Regenerating layout.
+Regenerating model - caching viewports.
+Enter an output device name or [?] <DWG To PDF.pc3>: DWG To PDF.pc3
+Enter paper size or [?] <ISO full bleed A1 (841.00 x 594.00 MM)>: ISO full bleed A2 (594.00 x 420.00 MM)
+Enter paper units [Inches/Millimeters] <Millimeters>: M
+Enter drawing orientation [Portrait/Landscape] <Landscape>: L
+Plot upside down? [Yes/No] <No>: N
+Enter plot area [Display/Extents/Layout/View/Window] <Layout>: L
+Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <1=1>: 1:1
+Enter plot offset (x,y) <0.00,0.00>: 0,0
+Plot with plot styles? [Yes/No] <Yes>: Y
+Enter plot style table name or [?] (enter . for none) <>: .
+Plot with lineweights? [Yes/No] <Yes>: Y
+Scale lineweights with plot scale? [Yes/No] <No>: N
+Plot paper space first? [Yes/No] <No>: N
+Hide paperspace objects? [Yes/No] <No>: N
+
+Enter file name <D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project\01_ARCH\MULTILAYOUT-A2-SHEET.pdf>: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT\_work\F6a70f5f6f00a\plot\batch\L03_A2-SHEET.pdf
+Save changes to page setup [Yes/No]? <N> N
+Proceed with plot [Yes/No] <Y>: Y
+Effective plotting area:  594.00 wide by 420.00 high
+Effective plotting area:  356.32 wide by 251.93 high
+
+Plotting viewport 2.
+
+Plotting viewport 1.
+Restoring cached viewports.
+
+Command: -PLOT
+Detailed plot configuration? [Yes/No] <No>: Y
+
+Enter a layout name or [?] <Model>: A3-SHEET
+Regenerating layout.
+Regenerating model - caching viewports.
+Enter an output device name or [?] <DWG To PDF.pc3>: DWG To PDF.pc3
+Enter paper size or [?] <ISO full bleed A2 (594.00 x 420.00 MM)>: ISO full bleed A3 (420.00 x 297.00 MM)
+Enter paper units [Inches/Millimeters] <Millimeters>: M
+Enter drawing orientation [Portrait/Landscape] <Landscape>: L
+Plot upside down? [Yes/No] <No>: N
+Enter plot area [Display/Extents/Layout/View/Window] <Layout>: L
+Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <1=1>: 1:1
+Enter plot offset (x,y) <0.00,0.00>: 0,0
+Plot with plot styles? [Yes/No] <Yes>: Y
+Enter plot style table name or [?] (enter . for none) <>: .
+Plot with lineweights? [Yes/No] <Yes>: Y
+Scale lineweights with plot scale? [Yes/No] <No>: N
+Plot paper space first? [Yes/No] <No>: N
+Hide paperspace objects? [Yes/No] <No>: N
+
+Enter file name <D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project\01_ARCH\MULTILAYOUT-A3-SHEET.pdf>: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT\_work\F6a70f5f6f00a\plot\batch\L04_A3-SHEET.pdf
+Save changes to page setup [Yes/No]? <N> N
+Proceed with plot [Yes/No] <Y>: Y
+Effective plotting area:  420.00 wide by 297.00 high
+Effective plotting area:  251.93 wide by 178.10 high
+
+Plotting viewport 2.
+CoreHeartBeat
+
+Plotting viewport 1.
+Restoring cached viewports.
+
+Command: (princ "@@PLOT_END")
+@@PLOT_END"@@PLOT_END"
+

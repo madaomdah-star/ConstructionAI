@@ -1,0 +1,33 @@
+{
+ "stage": "geometry",
+ "status": "VERIFIED",
+ "checks": [
+  {
+   "name": "all_layout_entities_extracted",
+   "status": "VERIFIED",
+   "expected": 3,
+   "found": 3,
+   "detail": ""
+  },
+  {
+   "name": "geometry_errors",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  }
+ ],
+ "findings": [],
+ "metrics": {
+  "layout_entities": 3,
+  "block_definition_entities": 6,
+  "type_counts": {
+   "INSERT": 3,
+   "LINE": 3,
+   "ARC": 3
+  },
+  "texts": 0,
+  "unsupported": 0,
+  "sanity_counts": {}
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "schema_version": "1.0",
+ "kind": "texts",
+ "drawing_id": "F7a1c888ecd02",
+ "text_count": 6,
+ "text_quality_score": 1.0,
+ "texts": [
+  {
+   "id": "F7a1c888ecd02:T:40",
+   "raw_text": "R.C. WALL t=250",
+   "clean_text": "R.C. WALL t=250",
+   "entity_type": "TEXT",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F7a1c888ecd02",
+    "drawing": "01_ARCH\\SIMPLE_B.dwg",
+    "handle": "40",
+    "layer": "A-TEXT",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": null,
+   "height": 25.0,
+   "insert": [
+    120.0,
+    300.0,
+    0.0
+   ],
+   "scope": "layout"
+  },
+  {
+   "id": "F7a1c888ecd02:T:41",
+   "raw_text": "\\A1;R.C. WALL\\P250mm THK\\PSEE DETAIL 5/A-301",
+   "clean_text": "R.C. WALL\n250mm THK\nSEE DETAIL 5/A-301",
+   "entity_type": "MTEXT",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F7a1c888ecd02",
+    "drawing": "01_ARCH\\SIMPLE_B.dwg",
+    "handle": "41",
+    "layer": "A-TEXT",
+    "layout": "Model",
+    "block": null
+   },
+   "style": null,
+   "height": 25.0,
+   "insert": [
+    120.0,
+    350.0,
+    0.0
+   ],
+   "scope": "layout"
+  },
+  {
+   "id": "F7a1c888ecd02:T:42",
+   "raw_text": "1000",
+   "clean_text": "1000",
+   "entity_type": "DIMENSION",
+   "scripts": [],
+   "issues": [],
+   "source": {
+    "drawing_id": "F7a1c888ecd02",
+    "drawing": "01_ARCH\\SIMPLE_B.dwg",
+    "handle": "42",
+    "layer": "A-DIMS",
+    "layout": "Model",
+    "block": null
+   },
+   "measurement": 1000.0,
+   "text_override": "<>",
+   "text_source": "rendered dimension block",
+   "insert": [
+    500.0,
+    -100.0,
+    0.0
+   ],
+   "scope": "layout"
+  },
+  {
+   "id": "F7a1c888ecd02:T:5D:TAG",
+   "raw_text": "D-101",
+   "clean_text": "D-101",
+   "entity_type": "ATTRIB",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F7a1c888ecd02",
+    "drawing": "01_ARCH\\SIMPLE_B.dwg",
+    "handle": "5D",
+    "layer": "A-TEXT",
+    "layout": "Model",
+    "block": null,
+    "parent_handle": "5B"
+   },
+   "tag": "TAG",
+   "block": "DOOR_TAG",
+   "insert": [
+    300.0,
+    100.0,
+    0.0
+   ],
+   "style": null,
+   "height": 20.0,
+   "scope": "layout"
+  },
+  {
+   "id": "F7a1c888ecd02:T:60:TAG",
+   "raw_text": "D-102",
+   "clean_text": "D-102",
+   "entity_type": "ATTRIB",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F7a1c888ecd02",
+    "drawing": "01_ARCH\\SIMPLE_B.dwg",
+    "handle": "60",
+    "layer": "A-TEXT",
+    "layout": "Model",
+    "block": null,
+    "parent_handle": "5E"
+   },
+   "tag": "TAG",
+   "block": "DOOR_TAG",
+   "insert": [
+    700.0,
+    100.0,
+    0.0
+   ],
+   "style": null,
+   "height": 20.0,
+   "scope": "layout"
+  },
+  {
+   "id": "F7a1c888ecd02:T:5A:TAG",
+   "raw_text": "",
+   "clean_text": "",
+   "entity_type": "ATTDEF",
+   "scripts": [],
+   "issues": [
+    {
+     "code": "EMPTY_TEXT",
+     "detail": "text object contains no visible characters"
+    }
+   ],
+   "source": {
+    "drawing_id": "F7a1c888ecd02",
+    "drawing": "01_ARCH\\SIMPLE_B.dwg",
+    "handle": "5A",
+    "layer": "0",
+    "layout": "*BLOCK*",
+    "block": "DOOR_TAG"
+   },
+   "tag": "TAG",
+   "style": null,
+   "height": 20.0,
+   "insert": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scope": "block_definition"
+  }
+ ]
+}

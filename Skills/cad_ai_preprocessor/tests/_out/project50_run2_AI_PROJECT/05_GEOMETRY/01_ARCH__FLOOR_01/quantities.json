@@ -1,0 +1,113 @@
+{
+ "schema_version": "1.0",
+ "drawing_id": "F3892c3f98d41",
+ "units": "mm",
+ "scope": "model space",
+ "primitive_quantities": {
+  "A-DIMS": {
+   "counts": {
+    "DIMENSION": 1
+   },
+   "total_length": {
+    "value": 0.0,
+    "unit": "mm",
+    "sources": 0,
+    "method": "sum of entity lengths (curves flattened, sagitta 0.01 units; arcs/circles exact)",
+    "approximated_entities": 0
+   },
+   "closed_area": {
+    "value": 0.0,
+    "unit": "mm^2",
+    "sources": 0,
+    "method": "sum of areas of closed polylines/circles (shapely)",
+    "note": "overlapping boundaries are not de-duplicated"
+   },
+   "closed_boundaries": 0
+  },
+  "A-TEXT": {
+   "counts": {
+    "TEXT": 1,
+    "MTEXT": 1,
+    "INSERT": 2,
+    "LINE": 2
+   },
+   "total_length": {
+    "value": 7071067.811865475,
+    "unit": "mm",
+    "sources": 2,
+    "method": "sum of entity lengths (curves flattened, sagitta 0.01 units; arcs/circles exact)",
+    "approximated_entities": 0
+   },
+   "closed_area": {
+    "value": 0.0,
+    "unit": "mm^2",
+    "sources": 0,
+    "method": "sum of areas of closed polylines/circles (shapely)",
+    "note": "overlapping boundaries are not de-duplicated"
+   },
+   "closed_boundaries": 0
+  },
+  "G-GRID": {
+   "counts": {
+    "XLINE": 1,
+    "RAY": 1
+   },
+   "total_length": {
+    "value": 0.0,
+    "unit": "mm",
+    "sources": 0,
+    "method": "sum of entity lengths (curves flattened, sagitta 0.01 units; arcs/circles exact)",
+    "approximated_entities": 0
+   },
+   "closed_area": {
+    "value": 0.0,
+    "unit": "mm^2",
+    "sources": 0,
+    "method": "sum of areas of closed polylines/circles (shapely)",
+    "note": "overlapping boundaries are not de-duplicated"
+   },
+   "closed_boundaries": 0
+  },
+  "S-WALL": {
+   "counts": {
+    "LINE": 2,
+    "LWPOLYLINE": 2,
+    "CIRCLE": 1,
+    "ARC": 1,
+    "ELLIPSE": 1,
+    "SPLINE": 1,
+    "POINT": 1,
+    "3DFACE": 1,
+    "HATCH": 1
+   },
+   "total_length": {
+    "value": 7672.3662901164225,
+    "unit": "mm",
+    "sources": 8,
+    "method": "sum of entity lengths (curves flattened, sagitta 0.01 units; arcs/circles exact)",
+    "approximated_entities": 4
+   },
+   "closed_area": {
+    "value": 545238.934211693,
+    "unit": "mm^2",
+    "sources": 3,
+    "method": "sum of areas of closed polylines/circles (shapely)",
+    "note": "overlapping boundaries are not de-duplicated"
+   },
+   "closed_boundaries": 3
+  }
+ },
+ "hatch_area_total": {
+  "value": 40000.0,
+  "unit": "mm^2",
+  "method": "even-odd area of hatch boundaries"
+ },
+ "block_counts": {
+  "DOOR_TAG": 2
+ },
+ "engineering_quantities": {
+  "status": "NOT_COMPUTED",
+  "reason": "concrete volume, reinforcement tonnage, waterproofing and liner quantities need thickness/depth/bar schedules that 2D geometry does not state; computing them would require assumptions"
+ },
+ "confidence_note": "primitive quantities are exact sums of the extracted geometry; their engineering meaning depends on layer usage and drafting practice"
+}

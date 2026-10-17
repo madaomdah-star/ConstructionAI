@@ -1,0 +1,31 @@
+{
+ "stage": "geometry",
+ "status": "VERIFIED",
+ "checks": [
+  {
+   "name": "all_layout_entities_extracted",
+   "status": "VERIFIED",
+   "expected": 1,
+   "found": 1,
+   "detail": ""
+  },
+  {
+   "name": "geometry_errors",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  }
+ ],
+ "findings": [],
+ "metrics": {
+  "layout_entities": 1,
+  "block_definition_entities": 0,
+  "type_counts": {
+   "CIRCLE": 1
+  },
+  "texts": 0,
+  "unsupported": 0,
+  "sanity_counts": {}
+ }
+}

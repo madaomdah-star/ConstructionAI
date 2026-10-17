@@ -1,0 +1,41 @@
+{
+ "stage": "text",
+ "status": "REQUIRES_REVIEW",
+ "checks": [
+  {
+   "name": "text_count_vs_dwg",
+   "status": "VERIFIED",
+   "expected": 2,
+   "found": 2,
+   "detail": "TEXT/MTEXT/ATTDEF/DIMENSION/MULTILEADER + ATTRIB in layouts"
+  },
+  {
+   "name": "text_quality",
+   "status": "VERIFIED",
+   "expected": "no garbled/unreadable text",
+   "found": "0 problem text(s)",
+   "detail": ""
+  }
+ ],
+ "findings": [
+  {
+   "stage": "text",
+   "severity": "WARNING",
+   "code": "FONT_MISSING",
+   "message": "Text style 'NOFONT' uses font(s) ['missing_font_xyz.shx'] not found on this machine or in the project; 1 text(s) use this style.",
+   "expected": "font file available",
+   "found": "not found in AutoCAD Fonts/Support, Windows Fonts or the project",
+   "why_it_matters": "text CONTENT is extracted exactly, but the PDF/preview renders it with a substitute font, so its appearance (and Arabic shaping) may differ",
+   "affected": {
+    "drawing": "07_TEXT\\MISSING_SHX_A.dwg",
+    "style": "NOFONT",
+    "texts_using_style": 1
+   },
+   "auto_resolvable": false,
+   "requires_review": true,
+   "affects_ai_reliability": false,
+   "technical": null
+  }
+ ],
+ "metrics": {}
+}

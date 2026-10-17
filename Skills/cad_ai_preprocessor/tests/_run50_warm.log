@@ -1,0 +1,195 @@
+[stage] Discovery            Running
+[stage] Discovery            Warning  (REQUIRES_REVIEW)
+[stage] AutoCAD              Running
+[stage] AutoCAD              Verified  (VERIFIED)
+[stage] DXF                  Running  (AutoCAD probe + DXF export)
+  [dwg_probe 1/50] 01_ARCH\ARABIC_TEXT.dwg: Verified
+  [dwg_probe 2/50] 01_ARCH\ELEVATION_S.dwg: Verified
+  [dwg_probe 3/50] 01_ARCH\ELEVATION_N.dwg: Verified
+  [dwg_probe 4/50] 01_ARCH\FLOOR_01.dwg: Verified
+  [dwg_probe 5/50] 01_ARCH\FIFTY.dwg: Verified
+  [dwg_probe 6/50] 01_ARCH\FLOOR_02.dwg: Verified
+  [dwg_probe 7/50] 01_ARCH\MULTILAYOUT_B.dwg: Verified
+  [dwg_probe 8/50] 01_ARCH\SIMPLE_A.dwg: Verified
+  [dwg_probe 9/50] 01_ARCH\MULTILAYOUT_A.dwg: Verified
+  [dwg_probe 10/50] 01_ARCH\SIMPLE_C.dwg: Verified
+  [dwg_probe 11/50] 01_ARCH\SIMPLE_B.dwg: Verified
+  [dwg_probe 12/50] 01_ARCH\مخطط_معماري_01.dwg: Verified
+  [dwg_probe 13/50] 01_ARCH\مخطط_معماري_02.dwg: Verified
+  [dwg_probe 14/50] 02_XREF\GRID.dwg: Verified
+  [dwg_probe 15/50] 02_XREF\DOORS.dwg: Verified
+  [dwg_probe 16/50] 02_XREF\LEVEL1.dwg: Verified
+  [dwg_probe 17/50] 02_XREF\LEVEL3.dwg: Verified
+  [dwg_probe 18/50] 02_XREF\LEVEL2.dwg: Verified
+  [dwg_probe 19/50] 02_XREF\MID.dwg: Verified
+  [dwg_probe 20/50] 02_XREF\TOWER_PLAN.dwg: Verified
+  [dwg_probe 21/50] 02_XREF\TOWER_DETAIL.dwg: Verified
+  [dwg_probe 22/50] 02_XREF\TOWER_SECTION.dwg: Verified
+  [dwg_probe 23/50] 02_XREF\XREF_HOST_A.dwg: Verified
+  [dwg_probe 24/50] 02_XREF\UNLOADED_HOST.dwg: Verified
+  [dwg_probe 25/50] 02_XREF\XREF_HOST_B.dwg: Verified
+  [dwg_probe 26/50] 03_BROKEN\EMPTY.dwg: Verified
+  [dwg_probe 27/50] 03_BROKEN\EMPTY_COPY.dwg: Verified
+  [dwg_probe 28/50] 03_BROKEN\MISSING_HOST_A.dwg: Verified
+  [dwg_probe 29/50] 03_BROKEN\MISSING_HOST_B.dwg: Verified
+  [dwg_probe 30/50] 03_BROKEN\NM_MID.dwg: Verified
+  [dwg_probe 31/50] 04_CIRCULAR\CIRC_A.dwg: Verified
+  [dwg_probe 32/50] 04_CIRCULAR\CIRC_B.dwg: Verified
+  [dwg_probe 33/50] 05_UNITS\INCH.dwg: Verified
+  [dwg_probe 34/50] 05_UNITS\SITE_INCH.dwg: Verified
+  [dwg_probe 35/50] 05_UNITS\SITE_METRIC.dwg: Verified
+  [dwg_probe 36/50] 05_UNITS\UNITLESS.dwg: Verified
+  [dwg_probe 37/50] 06_DUPES\a\PLAN.dwg: Verified
+  [dwg_probe 38/50] 06_DUPES\b\PLAN.dwg: Verified
+  [dwg_probe 39/50] 06_DUPES\SIMPLE_COPY.dwg: Verified
+  [dwg_probe 40/50] 07_TEXT\MISSING_SHX_A.dwg: Verified
+  [dwg_probe 41/50] 07_TEXT\MISSING_SHX_B.dwg: Verified
+  [dwg_probe 42/50] 08_LARGE\LARGE.dwg: Verified
+  [dwg_probe 43/50] 09_SHEETS\S-301_RevA.dwg: Verified
+  [dwg_probe 44/50] 09_SHEETS\S-301_RevB.dwg: Verified
+  [dwg_probe 45/50] 09_SHEETS\S-301_RevC.dwg: Verified
+  [dwg_probe 46/50] 09_SHEETS\S-401_RevA.dwg: Verified
+  [dwg_probe 47/50] 09_SHEETS\S-401_RevB.dwg: Verified
+  [dwg_probe 48/50] 10_CUSTOM\CUSTOM_OBJ.dxf: Verified
+  [dwg_probe 49/50] 03_BROKEN\CORRUPT_01.dwg: Failed
+  [dwg_probe 50/50] 03_BROKEN\CORRUPT_02.dwg: Failed
+[stage] XREF                 Running
+[stage] XREF                 Incomplete  (INCOMPLETE)
+[stage] Geometry             Running
+[stage] Text                 Running
+  [analysis 1/50] 01_ARCH\ARABIC_TEXT.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 2/50] 01_ARCH\ELEVATION_N.dwg: {'DXF': 'Verified', 'Geometry': 'Warning', 'Text': 'Verified'}
+  [analysis 3/50] 01_ARCH\ELEVATION_S.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 4/50] 01_ARCH\FIFTY.dwg: {'DXF': 'Verified', 'Geometry': 'Warning', 'Text': 'Verified'}
+  [analysis 5/50] 01_ARCH\FLOOR_01.dwg: {'DXF': 'Verified', 'Geometry': 'Warning', 'Text': 'Verified'}
+  [analysis 6/50] 01_ARCH\FLOOR_02.dwg: {'DXF': 'Verified', 'Geometry': 'Warning', 'Text': 'Verified'}
+  [analysis 7/50] 01_ARCH\MULTILAYOUT_A.dwg: {'DXF': 'Verified', 'Geometry': 'Warning', 'Text': 'Verified'}
+  [analysis 8/50] 01_ARCH\MULTILAYOUT_B.dwg: {'DXF': 'Verified', 'Geometry': 'Warning', 'Text': 'Verified'}
+  [analysis 9/50] 01_ARCH\SIMPLE_A.dwg: {'DXF': 'Verified', 'Geometry': 'Warning', 'Text': 'Verified'}
+  [analysis 10/50] 01_ARCH\SIMPLE_B.dwg: {'DXF': 'Verified', 'Geometry': 'Warning', 'Text': 'Verified'}
+  [analysis 11/50] 01_ARCH\SIMPLE_C.dwg: {'DXF': 'Verified', 'Geometry': 'Warning', 'Text': 'Verified'}
+  [analysis 12/50] 01_ARCH\مخطط_معماري_01.dwg: {'DXF': 'Verified', 'Geometry': 'Warning', 'Text': 'Verified'}
+  [analysis 13/50] 01_ARCH\مخطط_معماري_02.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 14/50] 02_XREF\DOORS.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 15/50] 02_XREF\GRID.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 16/50] 02_XREF\LEVEL1.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 17/50] 02_XREF\LEVEL2.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 18/50] 02_XREF\LEVEL3.dwg: {'DXF': 'Verified', 'Geometry': 'Warning', 'Text': 'Verified'}
+  [analysis 19/50] 02_XREF\MID.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 20/50] 02_XREF\TOWER_DETAIL.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 21/50] 02_XREF\TOWER_PLAN.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 22/50] 02_XREF\TOWER_SECTION.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 23/50] 02_XREF\UNLOADED_HOST.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 24/50] 02_XREF\XREF_HOST_A.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 25/50] 02_XREF\XREF_HOST_B.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 26/50] 03_BROKEN\CORRUPT_01.dwg: {'DXF': 'Failed', 'Geometry': 'Failed', 'Text': 'Failed'}
+  [analysis 27/50] 03_BROKEN\CORRUPT_02.dwg: {'DXF': 'Failed', 'Geometry': 'Failed', 'Text': 'Failed'}
+  [analysis 28/50] 03_BROKEN\EMPTY.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 29/50] 03_BROKEN\EMPTY_COPY.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 30/50] 03_BROKEN\MISSING_HOST_A.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 31/50] 03_BROKEN\MISSING_HOST_B.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 32/50] 03_BROKEN\NM_MID.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 33/50] 04_CIRCULAR\CIRC_A.dwg: {'DXF': 'Warning', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 34/50] 04_CIRCULAR\CIRC_B.dwg: {'DXF': 'Warning', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 35/50] 05_UNITS\INCH.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 36/50] 05_UNITS\SITE_INCH.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 37/50] 05_UNITS\SITE_METRIC.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 38/50] 05_UNITS\UNITLESS.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 39/50] 06_DUPES\a\PLAN.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 40/50] 06_DUPES\b\PLAN.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 41/50] 06_DUPES\SIMPLE_COPY.dwg: {'DXF': 'Verified', 'Geometry': 'Warning', 'Text': 'Verified'}
+  [analysis 42/50] 07_TEXT\MISSING_SHX_A.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Warning'}
+  [analysis 43/50] 07_TEXT\MISSING_SHX_B.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Warning'}
+  [analysis 44/50] 08_LARGE\LARGE.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 45/50] 09_SHEETS\S-301_RevA.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 46/50] 09_SHEETS\S-301_RevB.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 47/50] 09_SHEETS\S-301_RevC.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 48/50] 09_SHEETS\S-401_RevA.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 49/50] 09_SHEETS\S-401_RevB.dwg: {'DXF': 'Verified', 'Geometry': 'Verified', 'Text': 'Verified'}
+  [analysis 50/50] 10_CUSTOM\CUSTOM_OBJ.dxf: {'DXF': 'Verified', 'Geometry': 'Warning', 'Text': 'Verified'}
+[stage] DXF                  Running
+[stage] DXF                  Incomplete  (INCOMPLETE)
+[stage] Geometry             Running
+[stage] Geometry             Incomplete  (INCOMPLETE)
+[stage] Text                 Running
+[stage] Text                 Incomplete  (INCOMPLETE)
+[stage] PDF                  Running
+  [pdf 1/50] 01_ARCH\ARABIC_TEXT.dwg: Verified
+  [pdf 2/50] 01_ARCH\ELEVATION_S.dwg: Verified
+  [pdf 3/50] 01_ARCH\ELEVATION_N.dwg: Warning
+  [pdf 4/50] 01_ARCH\FIFTY.dwg: Warning
+  [pdf 5/50] 01_ARCH\FLOOR_02.dwg: Warning
+  [pdf 6/50] 01_ARCH\FLOOR_01.dwg: Warning
+  [pdf 7/50] 01_ARCH\MULTILAYOUT_A.dwg: Verified
+  [pdf 8/50] 01_ARCH\SIMPLE_A.dwg: Warning
+  [pdf 9/50] 01_ARCH\SIMPLE_B.dwg: Warning
+  [pdf 10/50] 01_ARCH\MULTILAYOUT_B.dwg: Verified
+  [pdf 11/50] 01_ARCH\مخطط_معماري_01.dwg: Warning
+  [pdf 12/50] 01_ARCH\مخطط_معماري_02.dwg: Verified
+  [pdf 13/50] 01_ARCH\SIMPLE_C.dwg: Warning
+  [pdf 14/50] 02_XREF\GRID.dwg: Verified
+  [pdf 15/50] 02_XREF\DOORS.dwg: Verified
+  [pdf 16/50] 02_XREF\LEVEL1.dwg: Verified
+  [pdf 17/50] 02_XREF\LEVEL2.dwg: Verified
+  [pdf 18/50] 02_XREF\MID.dwg: Verified
+  [pdf 19/50] 02_XREF\TOWER_DETAIL.dwg: Verified
+  [pdf 20/50] 02_XREF\TOWER_PLAN.dwg: Verified
+  [pdf 21/50] 02_XREF\LEVEL3.dwg: Warning
+  [pdf 22/50] 02_XREF\TOWER_SECTION.dwg: Verified
+  [pdf 23/50] 02_XREF\XREF_HOST_A.dwg: Verified
+  [pdf 24/50] 03_BROKEN\CORRUPT_01.dwg: Failed
+  [pdf 25/50] 03_BROKEN\CORRUPT_02.dwg: Failed
+  [pdf 26/50] 02_XREF\UNLOADED_HOST.dwg: Verified
+  [pdf 27/50] 03_BROKEN\EMPTY.dwg: Verified
+  [pdf 28/50] 02_XREF\XREF_HOST_B.dwg: Verified
+  [pdf 29/50] 03_BROKEN\EMPTY_COPY.dwg: Verified
+  [pdf 30/50] 03_BROKEN\MISSING_HOST_A.dwg: Verified
+  [pdf 31/50] 03_BROKEN\MISSING_HOST_B.dwg: Verified
+  [pdf 32/50] 03_BROKEN\NM_MID.dwg: Verified
+  [pdf 33/50] 05_UNITS\INCH.dwg: Verified
+  [pdf 34/50] 05_UNITS\SITE_INCH.dwg: Verified
+  [pdf 35/50] 05_UNITS\SITE_METRIC.dwg: Verified
+  [pdf 36/50] 05_UNITS\UNITLESS.dwg: Verified
+  [pdf 37/50] 06_DUPES\a\PLAN.dwg: Verified
+  [pdf 38/50] 06_DUPES\b\PLAN.dwg: Verified
+  [pdf 39/50] 06_DUPES\SIMPLE_COPY.dwg: Warning
+  [pdf 40/50] 07_TEXT\MISSING_SHX_A.dwg: Verified
+  [pdf 41/50] 07_TEXT\MISSING_SHX_B.dwg: Verified
+  [pdf 42/50] 04_CIRCULAR\CIRC_A.dwg: Warning
+  [pdf 43/50] 04_CIRCULAR\CIRC_B.dwg: Warning
+  [pdf 44/50] 09_SHEETS\S-301_RevB.dwg: Verified
+  [pdf 45/50] 09_SHEETS\S-301_RevA.dwg: Verified
+  [pdf 46/50] 09_SHEETS\S-301_RevC.dwg: Verified
+  [pdf 47/50] 09_SHEETS\S-401_RevA.dwg: Verified
+  [pdf 48/50] 10_CUSTOM\CUSTOM_OBJ.dxf: Verified
+  [pdf 49/50] 09_SHEETS\S-401_RevB.dwg: Verified
+  [pdf 50/50] 08_LARGE\LARGE.dwg: Verified
+[stage] PDF                  Incomplete  (INCOMPLETE)
+[stage] JSON                 Running
+[stage] JSON                 Verified  (VERIFIED)
+[stage] QA                   Running
+[stage] QA                   Incomplete  (INCOMPLETE)
+[stage] Final Verification   Running
+[stage] Final Verification   Warning  (REQUIRES_REVIEW)
+
+======================================================================
+{
+  "total_drawings": 50,
+  "verified": 27,
+  "warnings": 18,
+  "incomplete": 3,
+  "failed": 2,
+  "missing_xrefs": 3,
+  "unsupported_entities": 1,
+  "unreadable_texts": 0,
+  "unit_conflicts": 0,
+  "revision_conflicts": 8,
+  "verdict": "PROJECT REQUIRES REVIEW"
+}
+
+PROJECT REQUIRES REVIEW
+report: D:\kharafinational\cad_ai_preprocessor\tests\_out\project50_run2_AI_PROJECT\00_MANIFEST\processing_report.html
+
+real	1m17.613s
+user	0m0.030s
+sys	0m0.000s

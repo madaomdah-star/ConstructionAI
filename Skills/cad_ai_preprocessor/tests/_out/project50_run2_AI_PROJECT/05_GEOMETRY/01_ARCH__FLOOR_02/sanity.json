@@ -1,0 +1,65 @@
+{
+ "counts": {
+  "INFINITE_CONSTRUCTION_LINE": 2,
+  "ZERO_LENGTH": 1,
+  "ZERO_AREA_CLOSED": 1,
+  "SELF_INTERSECTION": 1,
+  "DISTANT_ENTITY": 1
+ },
+ "items": {
+  "INFINITE_CONSTRUCTION_LINE": [
+   {
+    "handle": "3D",
+    "type": "XLINE",
+    "layer": "G-GRID",
+    "layout": "Model",
+    "block": null
+   },
+   {
+    "handle": "3E",
+    "type": "RAY",
+    "layer": "G-GRID",
+    "layout": "Model",
+    "block": null
+   }
+  ],
+  "ZERO_LENGTH": [
+   {
+    "handle": "61",
+    "type": "LINE",
+    "layer": "A-TEXT",
+    "layout": "Model",
+    "block": null
+   }
+  ],
+  "ZERO_AREA_CLOSED": [
+   {
+    "handle": "63",
+    "type": "LWPOLYLINE",
+    "layer": "S-WALL",
+    "layout": "Model",
+    "block": null
+   }
+  ],
+  "SELF_INTERSECTION": [
+   {
+    "handle": "63",
+    "type": "LWPOLYLINE",
+    "layer": "S-WALL",
+    "layout": "Model",
+    "block": null
+   }
+  ],
+  "DISTANT_ENTITY": [
+   {
+    "handle": "62",
+    "type": "LINE",
+    "layer": "A-TEXT",
+    "layout": "Model",
+    "block": null,
+    "distance_in_spans": 1225.3186274509803
+   }
+  ]
+ },
+ "unsupported": []
+}

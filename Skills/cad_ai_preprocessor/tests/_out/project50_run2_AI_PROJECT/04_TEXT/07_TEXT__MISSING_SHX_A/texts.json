@@ -1,0 +1,63 @@
+{
+ "schema_version": "1.0",
+ "kind": "texts",
+ "drawing_id": "F2d2db45aa6ea",
+ "text_count": 2,
+ "text_quality_score": 1.0,
+ "texts": [
+  {
+   "id": "F2d2db45aa6ea:T:31",
+   "raw_text": "TEXT USING A MISSING SHX FONT",
+   "clean_text": "TEXT USING A MISSING SHX FONT",
+   "entity_type": "TEXT",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F2d2db45aa6ea",
+    "drawing": "07_TEXT\\MISSING_SHX_A.dwg",
+    "handle": "31",
+    "layer": "A-ANNO",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": "NOFONT",
+   "height": 50.0,
+   "insert": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scope": "layout"
+  },
+  {
+   "id": "F2d2db45aa6ea:T:32",
+   "raw_text": "%%c250 PIPE @ 1:%%p0.5%% SLOPE",
+   "clean_text": "Ø250 PIPE @ 1:±0.5%% SLOPE",
+   "entity_type": "TEXT",
+   "scripts": [
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F2d2db45aa6ea",
+    "drawing": "07_TEXT\\MISSING_SHX_A.dwg",
+    "handle": "32",
+    "layer": "A-ANNO",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": null,
+   "height": 50.0,
+   "insert": [
+    0.0,
+    -100.0,
+    0.0
+   ],
+   "scope": "layout"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+MISSING_HOST_A.dwg
+ └─ GHOST  [MISSING] (attachment, x1) [MISSING]
+MISSING_HOST_B.dwg
+ └─ NM_MID.dwg (attachment, x1)
+     └─ GHOST2  [MISSING] (attachment, x1) [MISSING]
+TOWER_PLAN.dwg
+ ├─ DOORS.dwg (attachment, x2)
+ └─ MID.dwg (overlay, x1)
+     └─ GRID.dwg (attachment, x1)
+UNLOADED_HOST.dwg
+ ├─ DOORS.dwg (attachment, x2) [UNLOADED]
+ └─ MID.dwg (overlay, x1)
+     └─ GRID.dwg (attachment, x1)
+XREF_HOST_A.dwg
+ ├─ DOORS.dwg (attachment, x2)
+ └─ MID.dwg (overlay, x1)
+     └─ GRID.dwg (attachment, x1)
+XREF_HOST_B.dwg
+ ├─ DOORS.dwg (attachment, x2)
+ └─ MID.dwg (overlay, x1)
+     └─ GRID.dwg (attachment, x1)
+CIRC_A.dwg
+ └─ CIRC_B.dwg (attachment, x1)
+     └─ CIRC_A.dwg (attachment, x1)  [CIRCULAR]

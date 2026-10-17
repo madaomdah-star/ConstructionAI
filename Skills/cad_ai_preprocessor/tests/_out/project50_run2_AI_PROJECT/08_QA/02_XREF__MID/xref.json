@@ -1,0 +1,15 @@
+{
+ "stage": "xref",
+ "status": "VERIFIED",
+ "checks": [
+  {
+   "name": "xref_GRID",
+   "status": "VERIFIED",
+   "expected": "resolved",
+   "found": "RESOLVED",
+   "detail": ""
+  }
+ ],
+ "findings": [],
+ "metrics": {}
+}

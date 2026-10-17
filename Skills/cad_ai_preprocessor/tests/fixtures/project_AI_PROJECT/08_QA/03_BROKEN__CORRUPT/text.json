@@ -1,0 +1,15 @@
+{
+ "stage": "text",
+ "status": "FAILED",
+ "checks": [
+  {
+   "name": "prerequisite",
+   "status": "FAILED",
+   "expected": "DWG probe",
+   "found": "failed",
+   "detail": ""
+  }
+ ],
+ "findings": [],
+ "metrics": {}
+}

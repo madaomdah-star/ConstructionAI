@@ -1,0 +1,936 @@
+{
+ "schema_version": "1.0",
+ "kind": "drawing",
+ "drawing_id": "F74ce238adf39",
+ "source": {
+  "rel_path": "09_SHEETS\\S-201_RevC.dwg",
+  "full_path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\09_SHEETS\\S-201_RevC.dwg",
+  "sha256": "8e39bd04d2ce98c1c9caf985e42588994db440dd25fdaed3f8ab73caac5bac06",
+  "modified_utc": 1791537261.0,
+  "selected_by_user": true,
+  "added_as_xref_dependency": false,
+  "authoritative_reader": "AutoCAD 2027 Core Console (AutoLISP probe, read-only)"
+ },
+ "status": "VERIFIED",
+ "stage_status": {
+  "dwg_probe": "VERIFIED",
+  "xref": "VERIFIED",
+  "dxf_export": "VERIFIED",
+  "geometry": "VERIFIED",
+  "text": "VERIFIED",
+  "pdf": "VERIFIED",
+  "json": "VERIFIED"
+ },
+ "cad_fact": {
+  "header": {
+   "DWGNAME": "S-201_RevC.dwg",
+   "DWGPREFIX": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\09_SHEETS\\",
+   "ACADVER": "26.0",
+   "INSUNITS": "4",
+   "MEASUREMENT": "1",
+   "LUNITS": "2",
+   "LUPREC": "4",
+   "AUNITS": "0",
+   "INSBASE": "0,0,0",
+   "EXTMIN": "-0.0000000000000071,-200,0",
+   "EXTMAX": "6000,600,0",
+   "LIMMIN": "0,0,0",
+   "LIMMAX": "420,297,0",
+   "DIMSCALE": "1",
+   "DIMLFAC": "1",
+   "LTSCALE": "1",
+   "DWGCODEPAGE": "ANSI_1252",
+   "TDCREATE": "2458532.237326389",
+   "TDUPDATE": "2461323.509965278",
+   "PROXYGRAPHICS": "1",
+   "PSTYLEMODE": "1",
+   "TILEMODE": "1",
+   "CANNOSCALE": "1:1",
+   "CANNOSCALEVALUE": "1",
+   "XLOADCTL": "2",
+   "MIRRTEXT": "1",
+   "FONTALT": "simplex.shx",
+   "PDMODE": "0"
+  },
+  "layers": [
+   {
+    "name": "0",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "27",
+    "true_color": null
+   },
+   {
+    "name": "Defpoints",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": false,
+    "handle": "28",
+    "true_color": null
+   },
+   {
+    "name": "S-CONC",
+    "color": 1,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "2F",
+    "true_color": null
+   },
+   {
+    "name": "S-REBAR",
+    "color": 6,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "30",
+    "true_color": null
+   },
+   {
+    "name": "S-ANNO",
+    "color": 2,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "31",
+    "true_color": null
+   },
+   {
+    "name": "VIEWPORTS",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "5E",
+    "true_color": null
+   }
+  ],
+  "text_styles": [
+   {
+    "name": "Standard",
+    "font": "txt",
+    "bigfont": "",
+    "flags": 0,
+    "height": 0.0,
+    "handle": "29"
+   }
+  ],
+  "layouts": [
+   {
+    "name": "Layout1",
+    "tab_order": 1,
+    "handle": "1E",
+    "device": "HP LaserJet 1020",
+    "paper": "A3",
+    "style_sheet": "",
+    "paper_w": 420.0,
+    "paper_h": 297.0,
+    "paper_units": 1,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     7.5,
+     20.0,
+     7.5,
+     20.0
+    ],
+    "is_model": false
+   },
+   {
+    "name": "Model",
+    "tab_order": 0,
+    "handle": "1A",
+    "device": "HP LaserJet 1020",
+    "paper": "A3",
+    "style_sheet": "",
+    "paper_w": 420.0,
+    "paper_h": 297.0,
+    "paper_units": 1,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     7.5,
+     20.0,
+     7.5,
+     20.0
+    ],
+    "is_model": true
+   },
+   {
+    "name": "SHEET",
+    "tab_order": 3,
+    "handle": "48",
+    "device": "DWG To PDF.pc3",
+    "paper": "ezdxf_(420.00_x_297.00_MM)",
+    "style_sheet": "",
+    "paper_w": 420.0,
+    "paper_h": 297.0,
+    "paper_units": 1,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "is_model": false
+   }
+  ],
+  "blocks": [
+   {
+    "name": "TITLEBLOCK",
+    "flags": 2,
+    "xref_path": "",
+    "base_point": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "entity_count": 12,
+    "type_counts": {
+     "LWPOLYLINE": 1,
+     "ATTDEF": 11
+    },
+    "handle": "33",
+    "is_xref": false,
+    "is_overlay": false
+   }
+  ],
+  "entity_counts_by_layout": {
+   "Layout1": {},
+   "Model": {
+    "LWPOLYLINE": 1,
+    "LINE": 1,
+    "TEXT": 2
+   },
+   "SHEET": {
+    "VIEWPORT": 2,
+    "INSERT": 1
+   }
+  },
+  "xref_definitions": []
+ },
+ "derived": {
+  "extraction_stats": {
+   "layout_entities": 7,
+   "block_definition_entities": 12,
+   "type_counts": {
+    "LWPOLYLINE": 2,
+    "LINE": 1,
+    "TEXT": 2,
+    "VIEWPORT": 2,
+    "INSERT": 1,
+    "ATTDEF": 11
+   },
+   "texts": 24,
+   "unsupported": 0,
+   "sanity_counts": {}
+  },
+  "model_content_core_bbox": [
+   [
+    0.0,
+    -227.37825216811208
+   ],
+   [
+    6000.0,
+    300.0
+   ]
+  ],
+  "dxf": {
+   "size_bytes": 88597,
+   "ascii": true,
+   "sections": [
+    "HEADER",
+    "CLASSES",
+    "TABLES",
+    "BLOCKS",
+    "ENTITIES",
+    "OBJECTS",
+    "ACDSDATA"
+   ],
+   "recovered": false,
+   "audit_errors": [],
+   "version": "AC1032"
+  },
+  "text_quality": {
+   "text_quality_score": 1.0,
+   "score_definition": "texts without encoding/garbling problems / all texts (empty texts reported separately)",
+   "text_count": 24,
+   "problem_texts": 0,
+   "empty_texts": 11,
+   "missing_fonts": {},
+   "autocad_font_substitutions": [],
+   "styles": [
+    {
+     "style": "Standard",
+     "font": "txt",
+     "bigfont": "",
+     "font_found": "C:\\Program Files\\Autodesk\\AutoCAD 2027\\Fonts\\txt.shx",
+     "bigfont_found": null,
+     "missing": []
+    }
+   ],
+   "styles_in_use": {
+    "Standard": 24
+   }
+  }
+ },
+ "ai_inference": {
+  "title_block": {
+   "source_kind": "block_attributes",
+   "fields": {
+    "project": {
+     "value": "KHARAFI NATIONAL - TEST",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "F74ce238adf39",
+      "drawing": "09_SHEETS\\S-201_RevC.dwg",
+      "handle": "4D",
+      "layer": "0",
+      "layout": "SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "4B",
+      "tag": "PROJECT"
+     }
+    },
+    "drawing_number": {
+     "value": "S-201",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "F74ce238adf39",
+      "drawing": "09_SHEETS\\S-201_RevC.dwg",
+      "handle": "4E",
+      "layer": "0",
+      "layout": "SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "4B",
+      "tag": "DWG_NO"
+     }
+    },
+    "drawing_title": {
+     "value": "BEAM B1 REINFORCEMENT DETAILS",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "F74ce238adf39",
+      "drawing": "09_SHEETS\\S-201_RevC.dwg",
+      "handle": "4F",
+      "layer": "0",
+      "layout": "SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "4B",
+      "tag": "TITLE"
+     }
+    },
+    "revision": {
+     "value": "C",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "F74ce238adf39",
+      "drawing": "09_SHEETS\\S-201_RevC.dwg",
+      "handle": "50",
+      "layer": "0",
+      "layout": "SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "4B",
+      "tag": "REV"
+     }
+    },
+    "date": {
+     "value": "2026-03-15",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "F74ce238adf39",
+      "drawing": "09_SHEETS\\S-201_RevC.dwg",
+      "handle": "51",
+      "layer": "0",
+      "layout": "SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "4B",
+      "tag": "DATE"
+     }
+    },
+    "scale": {
+     "value": "1:20",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "F74ce238adf39",
+      "drawing": "09_SHEETS\\S-201_RevC.dwg",
+      "handle": "52",
+      "layer": "0",
+      "layout": "SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "4B",
+      "tag": "SCALE"
+     }
+    },
+    "discipline": {
+     "value": "STRUCTURE",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "F74ce238adf39",
+      "drawing": "09_SHEETS\\S-201_RevC.dwg",
+      "handle": "53",
+      "layer": "0",
+      "layout": "SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "4B",
+      "tag": "DISCIPLINE"
+     }
+    },
+    "status": {
+     "value": "SHOP DRAWING",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "F74ce238adf39",
+      "drawing": "09_SHEETS\\S-201_RevC.dwg",
+      "handle": "54",
+      "layer": "0",
+      "layout": "SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "4B",
+      "tag": "STATUS"
+     }
+    },
+    "designer": {
+     "value": "HA",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "F74ce238adf39",
+      "drawing": "09_SHEETS\\S-201_RevC.dwg",
+      "handle": "55",
+      "layer": "0",
+      "layout": "SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "4B",
+      "tag": "DRAWN"
+     }
+    },
+    "checker": {
+     "value": "MK",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "F74ce238adf39",
+      "drawing": "09_SHEETS\\S-201_RevC.dwg",
+      "handle": "56",
+      "layer": "0",
+      "layout": "SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "4B",
+      "tag": "CHECKED"
+     }
+    },
+    "approver": {
+     "value": "RS",
+     "reason": null,
+     "kind": "CAD_FACT",
+     "source": {
+      "drawing_id": "F74ce238adf39",
+      "drawing": "09_SHEETS\\S-201_RevC.dwg",
+      "handle": "57",
+      "layer": "0",
+      "layout": "SHEET",
+      "block": "TITLEBLOCK",
+      "parent_handle": "4B",
+      "tag": "APPROVED"
+     }
+    },
+    "consultant": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "contractor": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "client": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    }
+   },
+   "status_flags": [
+    {
+     "flag": "SHOP_DRAWING",
+     "evidence": "matched /SHOP\\s*DRAWING/ in status/paper-space text"
+    }
+   ]
+  },
+  "classification": {
+   "kind": "AI_INFERENCE",
+   "disciplines": [
+    {
+     "category": "STRUCTURE",
+     "confidence": 0.9146,
+     "evidence": [
+      "title block DISCIPLINE = 'STRUCTURE'",
+      "file name 'S-201_RevC' starts with discipline letter 'S'",
+      "layer 'S-CONC' (1 entities): layer prefix 'S-' (NCS/AIA discipline designator)",
+      "layer 'S-REBAR' (1 entities): layer prefix 'S-' (NCS/AIA discipline designator)",
+      "layer 'S-ANNO' (2 entities): layer prefix 'S-' (NCS/AIA discipline designator)",
+      "3 annotation text(s) contain structure keywords"
+     ]
+    },
+    {
+     "category": "ANNOTATION",
+     "confidence": 0.0338,
+     "evidence": [
+      "layer 'S-ANNO' (2 entities): layer name matches /\\bANNO/"
+     ]
+    },
+    {
+     "category": "REBAR",
+     "confidence": 0.0288,
+     "evidence": [
+      "layer 'S-REBAR' (1 entities): layer name matches /\\bREBAR/",
+      "2 annotation text(s) contain rebar keywords"
+     ]
+    },
+    {
+     "category": "CONCRETE",
+     "confidence": 0.0228,
+     "evidence": [
+      "layer 'S-CONC' (1 entities): layer name matches /\\bCONC/",
+      "1 annotation text(s) contain concrete keywords"
+     ]
+    }
+   ],
+   "confidence_definition": "category evidence weight / total evidence weight; weights: title block 5.0, file name 2.0, layer 1.0 x entity share, text 0.5 x min(hits,10)/10",
+   "layer_classification": {
+    "0": [],
+    "Defpoints": [],
+    "S-CONC": [
+     {
+      "category": "STRUCTURE",
+      "evidence": "layer prefix 'S-' (NCS/AIA discipline designator)"
+     },
+     {
+      "category": "CONCRETE",
+      "evidence": "layer name matches /\\bCONC/"
+     }
+    ],
+    "S-REBAR": [
+     {
+      "category": "STRUCTURE",
+      "evidence": "layer prefix 'S-' (NCS/AIA discipline designator)"
+     },
+     {
+      "category": "REBAR",
+      "evidence": "layer name matches /\\bREBAR/"
+     }
+    ],
+    "S-ANNO": [
+     {
+      "category": "STRUCTURE",
+      "evidence": "layer prefix 'S-' (NCS/AIA discipline designator)"
+     },
+     {
+      "category": "ANNOTATION",
+      "evidence": "layer name matches /\\bANNO/"
+     }
+    ],
+    "VIEWPORTS": []
+   },
+   "note": "inference only - not an engineering fact"
+  },
+  "rule": "AI_INFERENCE values are never CAD facts; check evidence before use"
+ },
+ "units": {
+  "unit": "mm",
+  "confidence": 1.0,
+  "method": "INSUNITS",
+  "evidence": [
+   "INSUNITS=4",
+   "MEASUREMENT=1"
+  ],
+  "evidence_detail": [
+   {
+    "source": "insunits",
+    "unit": "mm",
+    "detail": "INSUNITS=4"
+   },
+   {
+    "source": "measurement",
+    "system": "metric",
+    "detail": "MEASUREMENT=1"
+   }
+  ],
+  "conflicts": [],
+  "confidence_definition": "agreeing evidence sources / evidence sources that state a unit",
+  "metres_per_unit": 0.001
+ },
+ "chunks": [
+  {
+   "chunk_id": "Model__S-ANNO__001",
+   "file": "chunks/Model__S-ANNO__001.json",
+   "layout": "Model",
+   "layer": "S-ANNO",
+   "entity_count": 2,
+   "type_counts": {
+    "TEXT": 2
+   },
+   "bbox": [
+    0.0,
+    -227.37825216811208,
+    0.0,
+    2247.0980653769175,
+    596.1307538358906,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__S-CONC__001",
+   "file": "chunks/Model__S-CONC__001.json",
+   "layout": "Model",
+   "layer": "S-CONC",
+   "entity_count": 1,
+   "type_counts": {
+    "LWPOLYLINE": 1
+   },
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    6000.0,
+    300.0,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__S-REBAR__001",
+   "file": "chunks/Model__S-REBAR__001.json",
+   "layout": "Model",
+   "layer": "S-REBAR",
+   "entity_count": 1,
+   "type_counts": {
+    "LINE": 1
+   },
+   "bbox": [
+    50.0,
+    50.0,
+    0.0,
+    5950.0,
+    50.0,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "SHEET__0__001",
+   "file": "chunks/SHEET__0__001.json",
+   "layout": "SHEET",
+   "layer": "0",
+   "entity_count": 1,
+   "type_counts": {
+    "INSERT": 1
+   },
+   "bbox": [
+    230.0,
+    10.0,
+    0.0,
+    410.0,
+    70.0,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "SHEET__VIEWPORTS__001",
+   "file": "chunks/SHEET__VIEWPORTS__001.json",
+   "layout": "SHEET",
+   "layer": "VIEWPORTS",
+   "entity_count": 2,
+   "type_counts": {
+    "VIEWPORT": 2
+   },
+   "bbox": null
+  },
+  {
+   "chunk_id": "BLOCKDEF__BLOCK__0__001",
+   "file": "chunks/BLOCKDEF__BLOCK__0__001.json",
+   "layout": "*BLOCK*",
+   "layer": "0",
+   "entity_count": 12,
+   "type_counts": {
+    "LWPOLYLINE": 1,
+    "ATTDEF": 11
+   },
+   "bbox": [
+    0.0,
+    0.0,
+    0.0,
+    180.0,
+    60.0,
+    0.0
+   ]
+  }
+ ],
+ "outputs": {
+  "dxf": "01_DXF\\09_SHEETS__S-201_RevC.dxf",
+  "texts": "04_TEXT/09_SHEETS__S-201_RevC/texts.json",
+  "quantities": "05_GEOMETRY/09_SHEETS__S-201_RevC/quantities.json",
+  "spatial_index": "07_SPATIAL_INDEX/09_SHEETS__S-201_RevC",
+  "pdf": [
+   {
+    "layout": "Model",
+    "plan": {
+     "index": 0,
+     "layout": "Model",
+     "is_model": true,
+     "plot": true,
+     "skip_reason": null,
+     "media": "ISO full bleed A1 (841.00 x 594.00 MM)",
+     "orientation": "L",
+     "area": "E",
+     "scale": "F",
+     "offset": "C",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [
+      "Model space has no paper size of its own: plotted to extents, fit to ISO A1 (landscape by extents aspect)",
+      "no plot style table (colours preserved for visual QA)"
+     ],
+     "warnings": [],
+     "expected_page_mm": [
+      841.0,
+      594.0
+     ],
+     "out_name": "L00_Model",
+     "window": null
+    },
+    "plotted": true,
+    "isolated_retry": false,
+    "status": "VERIFIED",
+    "pdf": "02_PDF\\09_SHEETS__S-201_RevC\\09_SHEETS__S-201_RevC__L00_Model.pdf",
+    "validation": {
+     "path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\_out\\project_AI_PROJECT\\02_PDF\\09_SHEETS__S-201_RevC\\09_SHEETS__S-201_RevC__L00_Model.pdf",
+     "exists": true,
+     "opens": true,
+     "checks": [
+      {
+       "name": "page_count",
+       "ok": true,
+       "expected": 1,
+       "found": 1
+      },
+      {
+       "name": "page_1_size",
+       "ok": true,
+       "expected": [
+        841.0,
+        594.0
+       ],
+       "found": [
+        841.02,
+        594.08
+       ]
+      },
+      {
+       "name": "page_1_non_empty",
+       "ok": true
+      }
+     ],
+     "suspicious": [],
+     "status": "VERIFIED",
+     "size_bytes": 3452,
+     "page_count": 1,
+     "pages": [
+      {
+       "page": 1,
+       "width_mm": 841.02,
+       "height_mm": 594.08,
+       "ink_ratio": 0.003601,
+       "vector_paths": 52,
+       "text_words": 0,
+       "images": 0,
+       "page_size_ok": true
+      }
+     ]
+    },
+    "preview": {
+     "png": "09_PREVIEWS\\09_SHEETS__S-201_RevC\\model.png",
+     "width_px": 2000,
+     "height_px": 1413
+    }
+   },
+   {
+    "layout": "Layout1",
+    "plan": {
+     "index": 1,
+     "layout": "Layout1",
+     "is_model": false,
+     "plot": false,
+     "skip_reason": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot",
+     "media": null,
+     "orientation": "L",
+     "area": "L",
+     "scale": "1:1",
+     "offset": "0,0",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [],
+     "warnings": [],
+     "expected_page_mm": null,
+     "out_name": "L01_Layout1",
+     "window": null
+    },
+    "plotted": false,
+    "isolated_retry": false,
+    "status": "NOT_PLOTTED",
+    "reason": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot"
+   },
+   {
+    "layout": "SHEET",
+    "plan": {
+     "index": 2,
+     "layout": "SHEET",
+     "is_model": false,
+     "plot": true,
+     "skip_reason": null,
+     "media": "ISO full bleed A3 (420.00 x 297.00 MM)",
+     "orientation": "L",
+     "area": "L",
+     "scale": "1:1",
+     "offset": "0,0",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [
+      "layout paper 420.0 x 297.0 mm mapped to 'ISO full bleed A3 (420.00 x 297.00 MM)' (landscape), plotted at 1:1, area Layout",
+      "layout assigns no plot style table; none used"
+     ],
+     "warnings": [],
+     "expected_page_mm": [
+      420.0,
+      297.0
+     ],
+     "out_name": "L02_SHEET",
+     "window": null
+    },
+    "plotted": true,
+    "isolated_retry": false,
+    "status": "VERIFIED",
+    "pdf": "02_PDF\\09_SHEETS__S-201_RevC\\09_SHEETS__S-201_RevC__L02_SHEET.pdf",
+    "validation": {
+     "path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\_out\\project_AI_PROJECT\\02_PDF\\09_SHEETS__S-201_RevC\\09_SHEETS__S-201_RevC__L02_SHEET.pdf",
+     "exists": true,
+     "opens": true,
+     "checks": [
+      {
+       "name": "page_count",
+       "ok": true,
+       "expected": 1,
+       "found": 1
+      },
+      {
+       "name": "page_1_size",
+       "ok": true,
+       "expected": [
+        420.0,
+        297.0
+       ],
+       "found": [
+        420.16,
+        297.04
+       ]
+      },
+      {
+       "name": "page_1_non_empty",
+       "ok": true
+      }
+     ],
+     "suspicious": [],
+     "status": "VERIFIED",
+     "size_bytes": 7070,
+     "page_count": 1,
+     "pages": [
+      {
+       "page": 1,
+       "width_mm": 420.16,
+       "height_mm": 297.04,
+       "ink_ratio": 0.017301,
+       "vector_paths": 172,
+       "text_words": 0,
+       "images": 0,
+       "page_size_ok": true
+      }
+     ]
+    },
+    "preview": {
+     "png": "09_PREVIEWS\\09_SHEETS__S-201_RevC\\layout_01.png",
+     "width_px": 2000,
+     "height_px": 1414
+    }
+   }
+  ],
+  "qa_dir": "08_QA/09_SHEETS__S-201_RevC"
+ },
+ "completeness": {
+  "geometry_extraction": 1.0,
+  "text_extraction": 1.0,
+  "layer_extraction": 1.0,
+  "block_extraction": 1.0,
+  "xref_extraction": 1.0,
+  "layout_extraction": 1.0,
+  "unsupported_entities": 0,
+  "overall": 1.0,
+  "note": "percentages describe extraction coverage only; the drawing status (VERIFIED) is decided by the quality gates - e.g. a missing XREF makes a drawing INCOMPLETE regardless of percentage"
+ },
+ "findings": [
+  {
+   "stage": "text",
+   "severity": "INFO",
+   "code": "TEXT_EMPTY",
+   "message": "11 empty text object(s) in 09_SHEETS\\S-201_RevC.dwg.",
+   "expected": "text content",
+   "found": "['36', '37', '38', '39', '3A', '3B', '3C', '3D', '3E', '3F', '40']",
+   "why_it_matters": "empty texts carry no information; listed for completeness",
+   "affected": {
+    "drawing": "09_SHEETS\\S-201_RevC.dwg"
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": false,
+   "technical": null
+  }
+ ]
+}

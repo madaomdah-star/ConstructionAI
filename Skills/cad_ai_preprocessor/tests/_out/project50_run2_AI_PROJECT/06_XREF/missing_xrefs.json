@@ -1,0 +1,83 @@
+{
+ "schema_version": "1.0",
+ "missing": [
+  {
+   "id": "Fce14d9932a6e:GHOST",
+   "host_file_id": "Fce14d9932a6e",
+   "host_drawing": "03_BROKEN\\MISSING_HOST_A.dwg",
+   "xref_name": "GHOST",
+   "stored_path": ".\\GHOST.dwg",
+   "reference_type": "attachment",
+   "autocad_state": "not_found",
+   "autocad_loaded_path": null,
+   "resolution_method": "not_found",
+   "resolved_path": null,
+   "candidates": [],
+   "child_file_id": null,
+   "found": false,
+   "is_direct": true,
+   "nesting": "direct",
+   "block_base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loaded_entity_count": null,
+   "instance_count": 1,
+   "host_units": "inch",
+   "status": "MISSING"
+  },
+  {
+   "id": "Fa8e8c4786778:GHOST2",
+   "host_file_id": "Fa8e8c4786778",
+   "host_drawing": "03_BROKEN\\MISSING_HOST_B.dwg",
+   "xref_name": "GHOST2",
+   "stored_path": ".\\GHOST2.dwg",
+   "reference_type": "attachment",
+   "autocad_state": "not_found",
+   "autocad_loaded_path": null,
+   "resolution_method": "not_found",
+   "resolved_path": null,
+   "candidates": [],
+   "child_file_id": null,
+   "found": false,
+   "is_direct": false,
+   "nesting": "nested_or_unreferenced",
+   "block_base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loaded_entity_count": null,
+   "instance_count": 0,
+   "host_units": "inch",
+   "status": "MISSING"
+  },
+  {
+   "id": "F7f7a668fb9f5:GHOST2",
+   "host_file_id": "F7f7a668fb9f5",
+   "host_drawing": "03_BROKEN\\NM_MID.dwg",
+   "xref_name": "GHOST2",
+   "stored_path": ".\\GHOST2.dwg",
+   "reference_type": "attachment",
+   "autocad_state": "not_found",
+   "autocad_loaded_path": null,
+   "resolution_method": "not_found",
+   "resolved_path": null,
+   "candidates": [],
+   "child_file_id": null,
+   "found": false,
+   "is_direct": true,
+   "nesting": "direct",
+   "block_base_point": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loaded_entity_count": null,
+   "instance_count": 1,
+   "host_units": "inch",
+   "status": "MISSING"
+  }
+ ]
+}

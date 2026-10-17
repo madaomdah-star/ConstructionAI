@@ -1,0 +1,84 @@
+Redirect stdout (file: C:\Users\Hamdy\AppData\Local\Temp\accc203122).
+AcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto
+AutoCAD Core Engine Console - Copyright 2026 Autodesk, Inc.  All rights reserved. (X.60.0.0)
+
+Execution Path:
+C:\Program Files\Autodesk\AutoCAD 2027\accoreconsole.exe
+Current Directory: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\_build\cc\XREF_HOST_build
+
+Version Number: X.60.0.0 (UNICODE)
+LogFilePath has been set to the working folder.
+CoreHeartBeat
+Regenerating model.
+Drawing created using acad.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command:
+Command:
+
+Command:
+Command: FILEDIA
+
+Enter new value for FILEDIA <0>: 0
+
+Command: -XREF
+
+Enter an option [?/Bind/Detach/Path/pathType/Unload/Reload/Overlay/Attach/Show] <Attach>: O
+
+Enter name of file to overlay: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project\02_XREF\MID.dwg
+
+Overlay Xref "MID": D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project\02_XREF\MID.dwg
+"MID" loaded.
+
+Attach Xref "GRID": D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project\02_XREF\GRID.dwg
+"GRID" loaded.
+
+Specify insertion point or [Scale/X/Y/Z/Rotate/PScale/PX/PY/PZ/PRotate]: 0,0
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 1
+Enter Y scale factor <use X scale factor>: 1
+ Specify rotation angle <0>: 0
+
+Command: -XREF
+
+Enter an option [?/Bind/Detach/Path/pathType/Unload/Reload/Overlay/Attach/Show] <Attach>: A
+
+Enter name of file to attach: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project\02_XREF\DOORS.dwg
+
+Attach Xref "DOORS": D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project\02_XREF\DOORS.dwg
+"DOORS" loaded.
+
+Specify insertion point or [Scale/X/Y/Z/Rotate/PScale/PX/PY/PZ/PRotate]: 100,50
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 2
+Enter Y scale factor <use X scale factor>: 2
+ Specify rotation angle <0>: 15
+
+Command: -XREF
+
+Enter an option [?/Bind/Detach/Path/pathType/Unload/Reload/Overlay/Attach/Show] <Attach>: A
+
+Enter name of file to attach: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project\02_XREF\DOORS.dwg
+
+Xref "DOORS" has already been defined.
+Using existing definition.
+Specify insertion point or [Scale/X/Y/Z/Rotate/PScale/PX/PY/PZ/PRotate]: 800,50
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 1
+Enter Y scale factor <use X scale factor>: 1
+ Specify rotation angle <0>: 0
+
+Command: _LINE
+
+Specify first point: 0,0
+
+Specify next point or [Undo]: 1000,1000
+
+Specify next point or [Undo]:
+
+Command: SAVEAS
+
+Current file format: AutoCAD 2018 Drawing
+Enter file format [R14(LT98&LT97)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)/Standards/DXF/Template] <2018>: 2018
+Save drawing as <D:\kharafinational\cad_ai_preprocessor\tests\fixtures\_build\cc\XREF_HOST_build\Drawing1.dwg>: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project\02_XREF\XREF_HOST.dwg
+

@@ -1,0 +1,47 @@
+{
+ "stage": "pdf",
+ "status": "VERIFIED_WITH_WARNINGS",
+ "checks": [
+  {
+   "name": "layout_Model_L00_Model_pdf",
+   "status": "VERIFIED",
+   "expected": "valid PDF",
+   "found": "VERIFIED",
+   "detail": ""
+  },
+  {
+   "name": "layout_Model_L00_Model_core_pdf",
+   "status": "VERIFIED",
+   "expected": "valid PDF",
+   "found": "VERIFIED",
+   "detail": ""
+  },
+  {
+   "name": "layout_Layout1_accounted",
+   "status": "VERIFIED",
+   "expected": "PDF or explicit reason",
+   "found": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot",
+   "detail": ""
+  }
+ ],
+ "findings": [
+  {
+   "stage": "pdf",
+   "severity": "WARNING",
+   "code": "CONTENT_TOO_SMALL_ON_SHEET",
+   "message": "01_ARCH\\مخطط_معماري_01.dwg / Model: CONTENT_TOO_SMALL_ON_SHEET: the main content occupies 0.0420% of the plotted extents (distant entities stretch the extents); an additional window plot of the content core is produced",
+   "expected": "faithful plot configuration",
+   "found": "CONTENT_TOO_SMALL_ON_SHEET: the main content occupies 0.0420% of the plotted extents (distant entities stretch the extents); an additional window plot of the content core is produced",
+   "why_it_matters": "the PDF differs from how the layout is normally plotted",
+   "affected": {
+    "drawing": "01_ARCH\\مخطط_معماري_01.dwg",
+    "layout": "Model"
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": false,
+   "technical": null
+  }
+ ],
+ "metrics": {}
+}

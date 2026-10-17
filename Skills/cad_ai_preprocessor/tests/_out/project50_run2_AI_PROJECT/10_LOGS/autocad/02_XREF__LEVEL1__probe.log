@@ -1,0 +1,91 @@
+Redirect stdout (file: C:\Users\Hamdy\AppData\Local\Temp\accc388842).
+AcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto
+AutoCAD Core Engine Console - Copyright 2026 Autodesk, Inc.  All rights reserved. (X.60.0.0)
+
+Execution Path:
+C:\Program Files\Autodesk\AutoCAD 2027\accoreconsole.exe
+Current Directory: D:\kharafinational\cad_ai_preprocessor\tests\_out\project50_run2_AI_PROJECT\_work\Feaa7a99b6932
+
+Version Number: X.60.0.0 (UNICODE)
+LogFilePath has been set to the working folder.
+CoreHeartBeat
+Regenerating model.
+
+**** System Variable Changed ****
+3 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command:
+Command:
+
+Command:
+Command: FILEDIA
+
+Enter new value for FILEDIA <0>: 0
+
+Command: CMDDIA
+
+Enter new value for CMDDIA <0>: 0
+
+Command: (defun cadai:s (x) (cond ((null x) "") ((= (type x) 'STR) (vl-string-translate (strcat (chr 9) (chr 10) (chr 13)) " " x)) ((= (type x) 'INT) (itoa x)) ((= (type x) 'REAL) (rtos x 2 16)) (T (vl-princ-to-string x))))
+CADAI:S
+
+Command: (defun cadai:pt (p) (if (and p (listp p)) (strcat (cadai:s (car p)) "," (cadai:s (cadr p)) "," (cadai:s (if (caddr p) (caddr p) 0.0))) ""))
+CADAI:PT
+
+Command: (defun cadai:w (lst / r) (setq r (cadai:s (car lst))) (foreach x (cdr lst) (setq r (strcat r (chr 9) (cadai:s x)))) (write-line r cadai:f))
+CADAI:W
+
+Command: (defun cadai:g (code ed) (cdr (assoc code ed)))
+CADAI:G
+
+Command: (defun cadai:mtext (ed / s) (setq s "") (foreach pr ed (if (= (car pr) 3) (setq s (strcat s (cdr pr))))) (strcat s (if (cadai:g 1 ed) (cadai:g 1 ed) "")))
+CADAI:MTEXT
+
+Command: (defun cadai:hist-add (key hist / pr) (if (setq pr (assoc key hist)) (subst (cons key (1+ (cdr pr))) pr hist) (cons (cons key 1) hist)))
+CADAI:HIST-ADD
+
+Command: (defun cadai:hist-str (hist / r) (setq r "") (foreach pr hist (setq r (strcat r (if (= r "") "" ";") (car pr) "=" (itoa (cdr pr))))) r)
+CADAI:HIST-STR
+
+Command: (defun cadai:header ( / v val) (foreach v '("DWGNAME" "DWGPREFIX" "ACADVER" "INSUNITS" "MEASUREMENT" "LUNITS" "LUPREC" "AUNITS" "INSBASE" "EXTMIN" "EXTMAX" "LIMMIN" "LIMMAX" "DIMSCALE" "DIMLFAC" "LTSCALE" "DWGCODEPAGE" "TDCREATE" "TDUPDATE" "PROXYGRAPHICS" "PSTYLEMODE" "TILEMODE" "CANNOSCALE" "CANNOSCALEVALUE" "XLOADCTL" "MIRRTEXT" "FONTALT" "PDMODE") (setq val (getvar v)) (cadai:w (list "H" v (if (and val (listp val)) (cadai:pt val) val)))))
+CADAI:HEADER
+
+Command: (defun cadai:tables ( / r ed o) (setq r (tblnext "LAYER" T)) (while r (setq o (tblobjname "LAYER" (cadai:g 2 r)) ed (if o (entget o) nil)) (cadai:w (list "LAYER" (cadai:g 2 r) (cadai:g 62 r) (cadai:g 6 r) (cadai:g 370 ed) (cadai:g 70 r) (cadai:g 290 ed) (cadai:g 5 ed) (cadai:g 420 ed))) (setq r (tblnext "LAYER"))) (setq r (tblnext "STYLE" T)) (while r (setq o (tblobjname "STYLE" (cadai:g 2 r)) ed (if o (entget o) nil)) (cadai:w (list "STYLE" (cadai:g 2 r) (cadai:g 3 r) (cadai:g 4 r) (cadai:g 70 r) (cadai:g 40 r) (cadai:g 5 ed))) (setq r (tblnext "STYLE"))) (setq r (tblnext "LTYPE" T)) (while r (setq o (tblobjname "LTYPE" (cadai:g 2 r)) ed (if o (entget o) nil)) (cadai:w (list "LTYPE" (cadai:g 2 r) (cadai:g 5 ed))) (setq r (tblnext "LTYPE"))))
+CADAI:TABLES
+
+Command: (defun cadai:blocks ( / r e n hist ed bo) (setq r (tblnext "BLOCK" T)) (while r (setq n 0 hist nil e (cadai:g -2 r)) (while e (setq ed (entget e)) (if (and ed (/= (cadai:g 0 ed) "ENDBLK")) (progn (setq n (1+ n)) (setq hist (cadai:hist-add (cadai:g 0 ed) hist)))) (setq e (entnext e))) (setq bo (tblobjname "BLOCK" (cadai:g 2 r))) (cadai:w (list "BLOCK" (cadai:g 2 r) (cadai:g 70 r) (cadai:g 1 r) (cadai:pt (cadai:g 10 r)) n (cadai:hist-str hist) (if bo (cadai:g 5 (entget bo)) ""))) (setq r (tblnext "BLOCK"))))
+CADAI:BLOCKS
+
+Command: (defun cadai:layouts ( / d pr ed key) (setq d (dictsearch (namedobjdict) "ACAD_LAYOUT")) (foreach pr d (if (= (car pr) 3) (setq key (cdr pr))) (if (= (car pr) 350) (progn (setq ed (entget (cdr pr))) (cadai:w (list "LAYOUT" key (cadai:g 71 ed) (cadai:g 5 ed) (cadai:g 2 ed) (cadai:g 4 ed) (cadai:g 7 ed) (cadai:g 44 ed) (cadai:g 45 ed) (cadai:g 72 ed) (cadai:g 73 ed) (cadai:g 74 ed)))))))
+CADAI:LAYOUTS
+
+Command: (defun cadai:attribs (en parent / e ed) (setq e (entnext en)) (while (and e (setq ed (entget e)) (= (cadai:g 0 ed) "ATTRIB")) (cadai:w (list "A" parent (cadai:g 5 ed) (cadai:g 2 ed) (cadai:g 1 ed) (cadai:g 8 ed))) (setq e (entnext e))))
+CADAI:ATTRIBS
+
+Command: (defun cadai:entities ( / ss i en ed typ h lay) (setq ss (ssget "_X") i 0) (if ss (while (< i (sslength ss)) (setq en (ssname ss i) ed (entget en) typ (cadai:g 0 ed) h (cadai:g 5 ed) lay (cadai:g 410 ed)) (if (null lay) (setq lay (if (= 1 (cadai:g 67 ed)) "*PAPER*" "Model"))) (cadai:w (list "E" h typ lay (cadai:g 8 ed))) (cond ((member typ '("TEXT" "ATTDEF")) (cadai:w (list "T" h typ (cadai:g 1 ed)))) ((= typ "MTEXT") (cadai:w (list "T" h typ (cadai:mtext ed)))) ((= typ "DIMENSION") (cadai:w (list "T" h typ (cadai:g 1 ed)))) ((= typ "MULTILEADER") (cadai:w (list "T" h typ (cadai:g 304 ed)))) ((= typ "INSERT") (cadai:w (list "I" h (cadai:g 2 ed) (cadai:pt (cadai:g 10 ed)) (cadai:g 41 ed) (cadai:g 42 ed) (cadai:g 43 ed) (cadai:g 50 ed) (cadai:pt (cadai:g 210 ed)) (cadai:g 8 ed) lay)) (if (= 1 (cadai:g 66 ed)) (cadai:attribs en h)))) (setq i (1+ i)))) (cadai:w (list "END" (if ss (sslength ss) 0))))
+CADAI:ENTITIES
+
+Command: (defun cadai:probe () (cadai:w (list "BEGIN" "cadai-probe" "1")) (cadai:header) (cadai:tables) (cadai:blocks) (cadai:layouts) (cadai:entities))
+CADAI:PROBE
+
+Command: (defun cadai:run (outpath / res) (setq cadai:f (open outpath "w" "utf8")) (setq res (vl-catch-all-apply 'cadai:probe nil)) (if (vl-catch-all-error-p res) (cadai:w (list "ERR" (vl-catch-all-error-message res)))) (close cadai:f) (princ))
+CADAI:RUN
+
+Command: (cadai:run "D:/kharafinational/cad_ai_preprocessor/tests/_out/project50_run2_AI_PROJECT/_work/Feaa7a99b6932/probe.tsv")
+
+Command: DXFOUT
+Enter DXF file name <D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project50\02_XREF\LEVEL1.dxf>: D:\kharafinational\cad_ai_preprocessor\tests\_out\project50_run2_AI_PROJECT\_work\Feaa7a99b6932\export.dxf
+
+Current DXF settings: Precision= 16 Format= ASCII Preview= No Version= 2018
+
+Enter decimal places of accuracy (0 to 16) or [Binary/select Objects/Preview/Version] <16>: V
+
+Enter version [R12(LT2)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)] <2018>: 2018
+
+Enter decimal places of accuracy (0 to 16) or [Binary/select Objects/Preview/Version] <16>: 16
+
+Command: (princ "@@SESSION_END")
+@@SESSION_END"@@SESSION_END"
+

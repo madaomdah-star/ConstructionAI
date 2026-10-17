@@ -1,0 +1,62 @@
+{
+ "stage": "geometry",
+ "status": "VERIFIED_WITH_WARNINGS",
+ "checks": [
+  {
+   "name": "all_layout_entities_extracted",
+   "status": "VERIFIED",
+   "expected": 15,
+   "found": 15,
+   "detail": ""
+  },
+  {
+   "name": "geometry_errors",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  }
+ ],
+ "findings": [
+  {
+   "stage": "geometry",
+   "severity": "WARNING",
+   "code": "GEOMETRY_DUPLICATE_GEOMETRY",
+   "message": "1 case(s) of identical geometry repeated in 01_ARCH\\MULTILAYOUT_B.dwg.",
+   "expected": "valid geometry",
+   "found": "handles [['47', '5B', '6F']]",
+   "why_it_matters": "geometry is reported as-is (never repaired); lengths, areas and extents involving these entities need human judgement",
+   "affected": {
+    "drawing": "01_ARCH\\MULTILAYOUT_B.dwg",
+    "handles": [
+     [
+      "47",
+      "5B",
+      "6F"
+     ]
+    ]
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": false,
+   "technical": null
+  }
+ ],
+ "metrics": {
+  "layout_entities": 15,
+  "block_definition_entities": 12,
+  "type_counts": {
+   "VIEWPORT": 6,
+   "TEXT": 4,
+   "INSERT": 3,
+   "LINE": 2,
+   "LWPOLYLINE": 1,
+   "ATTDEF": 11
+  },
+  "texts": 48,
+  "unsupported": 0,
+  "sanity_counts": {
+   "DUPLICATE_GEOMETRY": 1
+  }
+ }
+}

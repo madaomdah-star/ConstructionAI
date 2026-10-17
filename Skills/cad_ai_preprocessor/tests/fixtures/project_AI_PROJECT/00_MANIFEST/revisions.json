@@ -1,0 +1,72 @@
+{
+ "groups": [
+  {
+   "group": "A-A1",
+   "members": [
+    {
+     "drawing_id": "F6a70f5f6f00a",
+     "rel_path": "01_ARCH\\MULTILAYOUT.dwg",
+     "filename_base": "MULTILAYOUT",
+     "filename_revision": null,
+     "titleblock_drawing_number": "A-A1",
+     "titleblock_revision": "0",
+     "titleblock_date": "2026-09-30",
+     "modified_utc": 1791009411.0,
+     "sha256": "c712520be138453e45ea2522014eef97f5d7fd48f37b5f8b6c4d5c87005d9538"
+    }
+   ],
+   "latest_by_filename": null,
+   "latest_by_titleblock": "01_ARCH\\MULTILAYOUT.dwg",
+   "latest": "01_ARCH\\MULTILAYOUT.dwg",
+   "latest_reason": "title-block revision order, no contradictions",
+   "contradictions": []
+  },
+  {
+   "group": "S-201",
+   "members": [
+    {
+     "drawing_id": "F13ad6f6e7017",
+     "rel_path": "09_SHEETS\\S-201_RevA.dwg",
+     "filename_base": "S-201",
+     "filename_revision": "A",
+     "titleblock_drawing_number": "S-201",
+     "titleblock_revision": "A",
+     "titleblock_date": "2026-01-10",
+     "modified_utc": 1791009463.0,
+     "sha256": "6ab67b0634647b8838fab11bf74ec046af26c603501cda0bd22dcfaaf798c522"
+    },
+    {
+     "drawing_id": "F84f1212b8309",
+     "rel_path": "09_SHEETS\\S-201_RevB.dwg",
+     "filename_base": "S-201",
+     "filename_revision": "B",
+     "titleblock_drawing_number": "S-201",
+     "titleblock_revision": "A",
+     "titleblock_date": "2026-02-01",
+     "modified_utc": 1791009467.0,
+     "sha256": "e67775a707569fa412f14edbf845c5f89d6d483b6b68a218ef83989299e69e4b"
+    },
+    {
+     "drawing_id": "F74ce238adf39",
+     "rel_path": "09_SHEETS\\S-201_RevC.dwg",
+     "filename_base": "S-201",
+     "filename_revision": "C",
+     "titleblock_drawing_number": "S-201",
+     "titleblock_revision": "C",
+     "titleblock_date": "2026-03-15",
+     "modified_utc": 1791009472.0,
+     "sha256": "18d35fece8fbd38fecaa92607bf6aa2c0198f42c880998f5ed9dcfc17500faa8"
+    }
+   ],
+   "latest_by_filename": "09_SHEETS\\S-201_RevC.dwg",
+   "latest_by_titleblock": "09_SHEETS\\S-201_RevC.dwg",
+   "latest": null,
+   "latest_reason": "not determined: contradictions must be reviewed",
+   "contradictions": [
+    "09_SHEETS\\S-201_RevB.dwg: file name says revision B but title block says A",
+    "title-block revision repeated across files: ['A', 'A', 'C']"
+   ]
+  }
+ ],
+ "contradiction_count": 2
+}

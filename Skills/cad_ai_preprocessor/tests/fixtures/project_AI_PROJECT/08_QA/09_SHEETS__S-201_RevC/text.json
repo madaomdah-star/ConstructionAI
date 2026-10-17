@@ -1,0 +1,39 @@
+{
+ "stage": "text",
+ "status": "VERIFIED",
+ "checks": [
+  {
+   "name": "text_count_vs_dwg",
+   "status": "VERIFIED",
+   "expected": 13,
+   "found": 13,
+   "detail": "TEXT/MTEXT/ATTDEF/DIMENSION/MULTILEADER + ATTRIB in layouts"
+  },
+  {
+   "name": "text_quality",
+   "status": "VERIFIED",
+   "expected": "no garbled/unreadable text",
+   "found": "0 problem text(s)",
+   "detail": ""
+  }
+ ],
+ "findings": [
+  {
+   "stage": "text",
+   "severity": "INFO",
+   "code": "TEXT_EMPTY",
+   "message": "11 empty text object(s) in 09_SHEETS\\S-201_RevC.dwg.",
+   "expected": "text content",
+   "found": "['36', '37', '38', '39', '3A', '3B', '3C', '3D', '3E', '3F', '40']",
+   "why_it_matters": "empty texts carry no information; listed for completeness",
+   "affected": {
+    "drawing": "09_SHEETS\\S-201_RevC.dwg"
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": false,
+   "technical": null
+  }
+ ],
+ "metrics": {}
+}

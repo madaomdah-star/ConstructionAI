@@ -1,0 +1,33 @@
+{
+ "stage": "geometry",
+ "status": "VERIFIED",
+ "checks": [
+  {
+   "name": "all_layout_entities_extracted",
+   "status": "VERIFIED",
+   "expected": 120000,
+   "found": 120000,
+   "detail": ""
+  },
+  {
+   "name": "geometry_errors",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  }
+ ],
+ "findings": [],
+ "metrics": {
+  "layout_entities": 120000,
+  "block_definition_entities": 0,
+  "type_counts": {
+   "LINE": 100000,
+   "TEXT": 15000,
+   "CIRCLE": 5000
+  },
+  "texts": 15000,
+  "unsupported": 0,
+  "sanity_counts": {}
+ }
+}

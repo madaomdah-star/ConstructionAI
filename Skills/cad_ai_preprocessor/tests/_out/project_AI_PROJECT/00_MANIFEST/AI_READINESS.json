@@ -1,0 +1,64 @@
+{
+ "overall_status": "INCOMPLETE",
+ "verdict": "PROJECT REQUIRES REVIEW",
+ "readiness": {
+  "project_discovery": 1.0,
+  "drawings_readable": 0.962963,
+  "xref_integrity": 0.769231,
+  "dxf_fidelity": 1.0,
+  "geometry": 0.999992,
+  "text": 1.0,
+  "pdf": 0.941176,
+  "json": 1.0,
+  "traceability": 1.0,
+  "source_protection": 1.0
+ },
+ "readiness_definitions": {
+  "project_discovery": "files indexed / files discovered on disk",
+  "drawings_readable": "drawings AutoCAD could open and probe / drawings processed",
+  "xref_integrity": "XREF definitions resolved to an existing file (loaded or unloaded) / all XREF definitions",
+  "dxf_fidelity": "DXFs whose DWG<->DXF handle-level comparison passed (incl. explained differences) / DXFs",
+  "geometry": "entity records fully interpreted without extraction error / all entity records",
+  "text": "texts without encoding/garbling problems / all texts",
+  "pdf": "plotted PDFs that passed validation without suspicion / planned plots",
+  "json": "JSON files that parse and pass schema validation / JSON files",
+  "traceability": "sample drawings whose every handle/text/attribute matched DWG<->JSON / samples",
+  "source_protection": "AutoCAD sessions after which the source SHA-256 was unchanged / sessions"
+ },
+ "blocking_issues": [
+  {
+   "drawing": "03_BROKEN\\CORRUPT.dwg",
+   "status": "FAILED",
+   "reason": "AutoCAD could not open or read 03_BROKEN\\CORRUPT.dwg (Core Console exit code 53). The file may be corrupt, from an unsupported version, or require an object enabler."
+  },
+  {
+   "drawing": "03_BROKEN\\MISSING_HOST.dwg",
+   "status": "INCOMPLETE",
+   "reason": "XREF 'GHOST' referenced by 03_BROKEN\\MISSING_HOST.dwg cannot be found."
+  },
+  {
+   "drawing": "03_BROKEN\\NESTED_MISSING_HOST.dwg",
+   "status": "INCOMPLETE",
+   "reason": "XREF 'GHOST2' referenced by 03_BROKEN\\NESTED_MISSING_HOST.dwg cannot be found."
+  },
+  {
+   "drawing": "03_BROKEN\\NM_MID.dwg",
+   "status": "INCOMPLETE",
+   "reason": "XREF 'GHOST2' referenced by 03_BROKEN\\NM_MID.dwg cannot be found."
+  }
+ ],
+ "warnings": [
+  "3 drawing(s) with zero-length geometry",
+  "3 GEOMETRY_ZERO_AREA_CLOSED",
+  "3 drawing(s) with self-intersecting outlines",
+  "3 drawing(s) with entities far from the main area",
+  "3 model plot(s) where content is tiny on the sheet",
+  "2 unloaded external reference(s)",
+  "2 DXF(s) missing a circular XREF attachment",
+  "2 PDF_SUSPICIOUS_PAGE",
+  "1 GEOMETRY_DUPLICATE_GEOMETRY",
+  "1 text style(s) with missing fonts",
+  "1 unsupported/custom object(s)"
+ ],
+ "note": "every readiness value is a measured ratio (see readiness_definitions); null = not applicable"
+}

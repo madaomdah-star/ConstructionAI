@@ -1,0 +1,15 @@
+{
+ "stage": "xref",
+ "status": "VERIFIED",
+ "checks": [
+  {
+   "name": "xref_definitions",
+   "status": "VERIFIED",
+   "expected": "none",
+   "found": 0,
+   "detail": ""
+  }
+ ],
+ "findings": [],
+ "metrics": {}
+}

@@ -1,0 +1,20 @@
+{
+  "target": 50,
+  "drawings": 50,
+  "verify": {
+    "02_XREF/XREF_HOST_A.dwg": {
+      "ok": true,
+      "error": null,
+      "entities": 4
+    },
+    "02_XREF/MID.dwg": {
+      "ok": true,
+      "error": null,
+      "entities": 2
+    },
+    "01_ARCH/FIFTY.dwg": {
+      "ok": true,
+      "error": null
+    }
+  }
+}

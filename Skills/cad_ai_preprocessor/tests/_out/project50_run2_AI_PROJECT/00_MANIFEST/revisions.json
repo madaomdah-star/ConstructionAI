@@ -1,0 +1,112 @@
+{
+ "groups": [
+  {
+   "group": "A-A1",
+   "members": [
+    {
+     "drawing_id": "Ff98971f6e9c7",
+     "rel_path": "01_ARCH\\MULTILAYOUT_A.dwg",
+     "filename_base": "MULTILAYOUT_A",
+     "filename_revision": null,
+     "titleblock_drawing_number": "A-A1",
+     "titleblock_revision": "0",
+     "titleblock_date": "2026-09-30",
+     "modified_utc": 1791537211.0,
+     "sha256": "a7c3c8f52d916c8b71c071aa75a7d5a5886a2fc1a2d255a8d4e687bd1d26f27c"
+    },
+    {
+     "drawing_id": "Fd2b03ae75a44",
+     "rel_path": "01_ARCH\\MULTILAYOUT_B.dwg",
+     "filename_base": "MULTILAYOUT_B",
+     "filename_revision": null,
+     "titleblock_drawing_number": "A-A1",
+     "titleblock_revision": "0",
+     "titleblock_date": "2026-09-30",
+     "modified_utc": 1791537211.0,
+     "sha256": "a7c3c8f52d916c8b71c071aa75a7d5a5886a2fc1a2d255a8d4e687bd1d26f27c"
+    }
+   ],
+   "latest_by_filename": null,
+   "latest_by_titleblock": "01_ARCH\\MULTILAYOUT_B.dwg",
+   "latest": null,
+   "latest_reason": "not determined: contradictions must be reviewed",
+   "contradictions": [
+    "title-block revision repeated across files: ['0', '0']",
+    "two revisions have identical content (same SHA-256)"
+   ]
+  },
+  {
+   "group": "S-201",
+   "members": [
+    {
+     "drawing_id": "Fc12c16bd33c8",
+     "rel_path": "09_SHEETS\\S-301_RevA.dwg",
+     "filename_base": "S-301",
+     "filename_revision": "A",
+     "titleblock_drawing_number": "S-201",
+     "titleblock_revision": "A",
+     "titleblock_date": "2026-01-10",
+     "modified_utc": 1791537254.0,
+     "sha256": "f3da13e04ccd905b493da39213ad084feb33932714ca7107ec210a7dad2f2d94"
+    },
+    {
+     "drawing_id": "F34277950d1be",
+     "rel_path": "09_SHEETS\\S-301_RevB.dwg",
+     "filename_base": "S-301",
+     "filename_revision": "B",
+     "titleblock_drawing_number": "S-201",
+     "titleblock_revision": "A",
+     "titleblock_date": "2026-02-01",
+     "modified_utc": 1791537258.0,
+     "sha256": "ef0c73a1188d0c933de7d73f3b66a303927312b2272d1ad246b5b312d9413a2f"
+    },
+    {
+     "drawing_id": "F2d9794e421f6",
+     "rel_path": "09_SHEETS\\S-301_RevC.dwg",
+     "filename_base": "S-301",
+     "filename_revision": "C",
+     "titleblock_drawing_number": "S-201",
+     "titleblock_revision": "C",
+     "titleblock_date": "2026-03-15",
+     "modified_utc": 1791537261.0,
+     "sha256": "8e39bd04d2ce98c1c9caf985e42588994db440dd25fdaed3f8ab73caac5bac06"
+    },
+    {
+     "drawing_id": "Fbb1fd2fa7066",
+     "rel_path": "09_SHEETS\\S-401_RevA.dwg",
+     "filename_base": "S-401",
+     "filename_revision": "A",
+     "titleblock_drawing_number": "S-201",
+     "titleblock_revision": "A",
+     "titleblock_date": "2026-01-10",
+     "modified_utc": 1791537254.0,
+     "sha256": "f3da13e04ccd905b493da39213ad084feb33932714ca7107ec210a7dad2f2d94"
+    },
+    {
+     "drawing_id": "F6fa036356795",
+     "rel_path": "09_SHEETS\\S-401_RevB.dwg",
+     "filename_base": "S-401",
+     "filename_revision": "B",
+     "titleblock_drawing_number": "S-201",
+     "titleblock_revision": "C",
+     "titleblock_date": "2026-03-15",
+     "modified_utc": 1791537261.0,
+     "sha256": "8e39bd04d2ce98c1c9caf985e42588994db440dd25fdaed3f8ab73caac5bac06"
+    }
+   ],
+   "latest_by_filename": "09_SHEETS\\S-301_RevC.dwg",
+   "latest_by_titleblock": "09_SHEETS\\S-401_RevB.dwg",
+   "latest": null,
+   "latest_reason": "not determined: contradictions must be reviewed",
+   "contradictions": [
+    "09_SHEETS\\S-301_RevB.dwg: file name says revision B but title block says A",
+    "09_SHEETS\\S-401_RevB.dwg: file name says revision B but title block says C",
+    "title-block revision repeated across files: ['A', 'A', 'A', 'C', 'C']",
+    "latest by file name (09_SHEETS\\S-301_RevC.dwg) differs from latest by title block (09_SHEETS\\S-401_RevB.dwg)",
+    "two revisions have identical content (same SHA-256)",
+    "revision A is dated before revision A"
+   ]
+  }
+ ],
+ "contradiction_count": 8
+}

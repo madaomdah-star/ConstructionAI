@@ -1,0 +1,52 @@
+{
+ "text_quality_score": null,
+ "score_definition": "texts without encoding/garbling problems / all texts (empty texts reported separately)",
+ "text_count": 0,
+ "problem_texts": 0,
+ "empty_texts": 0,
+ "missing_fonts": {},
+ "autocad_font_substitutions": [],
+ "styles": [
+  {
+   "style": "Standard",
+   "font": "arial.ttf",
+   "bigfont": "",
+   "font_found": "C:\\Windows\\Fonts\\arial.ttf",
+   "bigfont_found": null,
+   "missing": []
+  },
+  {
+   "style": "Annotative",
+   "font": "arial.ttf",
+   "bigfont": "",
+   "font_found": "C:\\Windows\\Fonts\\arial.ttf",
+   "bigfont_found": null,
+   "missing": []
+  },
+  {
+   "style": "MID|Standard",
+   "font": "arial.ttf",
+   "bigfont": "",
+   "font_found": "C:\\Windows\\Fonts\\arial.ttf",
+   "bigfont_found": null,
+   "missing": []
+  },
+  {
+   "style": "MID|Annotative",
+   "font": "arial.ttf",
+   "bigfont": "",
+   "font_found": "C:\\Windows\\Fonts\\arial.ttf",
+   "bigfont_found": null,
+   "missing": []
+  },
+  {
+   "style": "GRID|Standard",
+   "font": "txt",
+   "bigfont": "",
+   "font_found": "C:\\Program Files\\Autodesk\\AutoCAD 2027\\Fonts\\txt.shx",
+   "bigfont_found": null,
+   "missing": []
+  }
+ ],
+ "styles_in_use": {}
+}

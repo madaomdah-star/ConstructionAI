@@ -1,0 +1,627 @@
+2026-10-03 09:57:26,601 INFO === run P3478f3955b root=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project out=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT version=0.1.0+p1
+2026-10-03 09:57:26,773 INFO gate project_discovery -> REQUIRES_REVIEW
+2026-10-03 09:57:33,410 INFO gate autocad_environment -> VERIFIED
+2026-10-03 09:58:03,247 INFO gate xref_resolution -> INCOMPLETE
+2026-10-03 09:58:31,889 INFO gate dxf_export -> FAILED
+2026-10-03 09:58:31,903 INFO gate entity_extraction -> FAILED
+2026-10-03 09:58:31,921 INFO gate text_extraction -> FAILED
+2026-10-03 09:59:13,637 INFO gate pdf_output -> FAILED
+2026-10-03 09:59:41,047 INFO gate json_validation -> VERIFIED
+2026-10-03 10:00:01,787 INFO === run P3478f3955b root=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project out=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT version=0.1.0+p1
+2026-10-03 10:00:12,584 INFO === run P3478f3955b root=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project out=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT version=0.1.0+p1
+2026-10-03 10:00:23,497 INFO === run P3478f3955b root=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project out=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT version=0.1.0+p1
+2026-10-03 10:00:23,668 INFO gate project_discovery -> REQUIRES_REVIEW
+2026-10-03 10:00:29,944 INFO gate autocad_environment -> VERIFIED
+2026-10-03 10:00:29,960 ERROR unhandled exception in dwg_probe (01_ARCH\ARABIC.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 62224.
+
+2026-10-03 10:00:29,961 ERROR unhandled exception in dwg_probe (01_ARCH\SIMPLE.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 44232.
+
+2026-10-03 10:00:29,962 ERROR unhandled exception in dwg_probe (01_ARCH\MULTILAYOUT.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 39112.
+
+2026-10-03 10:00:29,963 ERROR unhandled exception in dwg_probe (01_ARCH\مخطط_معماري.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 62224.
+
+2026-10-03 10:00:29,965 ERROR unhandled exception in dwg_probe (02_XREF\DOORS.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 44232.
+
+2026-10-03 10:00:29,966 ERROR unhandled exception in dwg_probe (02_XREF\GRID.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 39112.
+
+2026-10-03 10:00:29,968 ERROR unhandled exception in dwg_probe (02_XREF\MID.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 62224.
+
+2026-10-03 10:00:29,970 ERROR unhandled exception in dwg_probe (02_XREF\XREF_HOST.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 39112.
+
+2026-10-03 10:00:29,969 ERROR unhandled exception in dwg_probe (02_XREF\UNLOADED_HOST.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 44232.
+
+2026-10-03 10:00:29,972 ERROR unhandled exception in dwg_probe (03_BROKEN\EMPTY.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 39112.
+
+2026-10-03 10:00:29,972 ERROR unhandled exception in dwg_probe (03_BROKEN\MISSING_HOST.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 44232.
+
+2026-10-03 10:00:29,975 ERROR unhandled exception in dwg_probe (03_BROKEN\NM_MID.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 44232.
+
+2026-10-03 10:00:29,976 ERROR unhandled exception in dwg_probe (03_BROKEN\NESTED_MISSING_HOST.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 39112.
+
+2026-10-03 10:00:29,978 ERROR unhandled exception in dwg_probe (04_CIRCULAR\CIRC_A.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 44232.
+
+2026-10-03 10:00:29,980 ERROR unhandled exception in dwg_probe (04_CIRCULAR\CIRC_B.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 39112.
+
+2026-10-03 10:00:29,981 ERROR unhandled exception in dwg_probe (05_UNITS\INCH.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 44232.
+
+2026-10-03 10:00:29,982 ERROR unhandled exception in dwg_probe (05_UNITS\UNITLESS.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 39112.
+
+2026-10-03 10:00:29,984 ERROR unhandled exception in dwg_probe (06_DUPES\b\PLAN.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 39112.
+
+2026-10-03 10:00:29,984 ERROR unhandled exception in dwg_probe (06_DUPES\a\PLAN.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 44232.
+
+2026-10-03 10:00:29,985 ERROR unhandled exception in dwg_probe (06_DUPES\SIMPLE_COPY.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 39112.
+
+2026-10-03 10:00:29,986 ERROR unhandled exception in dwg_probe (07_TEXT\MISSING_SHX.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 44232.
+
+2026-10-03 10:00:29,987 ERROR unhandled exception in dwg_probe (08_LARGE\LARGE.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 39112.
+
+2026-10-03 10:00:29,988 ERROR unhandled exception in dwg_probe (09_SHEETS\S-201_RevA.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 44232.
+
+2026-10-03 10:00:29,989 ERROR unhandled exception in dwg_probe (09_SHEETS\S-201_RevB.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 39112.
+
+2026-10-03 10:00:29,990 ERROR unhandled exception in dwg_probe (09_SHEETS\S-201_RevC.dwg):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 44232.
+
+2026-10-03 10:00:29,991 ERROR unhandled exception in dwg_probe (10_CUSTOM\CUSTOM_OBJ.dxf):
+Traceback (most recent call last):
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 186, in guarded
+    return fn(*a, **kw)
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\pipeline.py", line 340, in _probe_one
+    and console_keep.is_file() and self.db.checkpoint_valid(
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.project_id, d.file_id, "dwg_probe", d.sha256, PIPELINE_VERSION)):
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 272, in checkpoint_valid
+    rows = self.query(
+        "SELECT status FROM checkpoints WHERE project_id=? AND file_id=? AND stage=? "
+        "AND source_sha256=? AND pipeline_version=?",
+        (project_id, file_id, stage, source_sha256, pipeline_version),
+    )
+  File "D:\kharafinational\cad_ai_preprocessor\cad_ai\db.py", line 213, in query
+    return list(self.conn.execute(sql, params))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+sqlite3.ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 55688 and this is thread id 39112.
+
+2026-10-03 10:00:32,324 INFO gate xref_resolution -> INCOMPLETE
+2026-10-03 10:00:32,328 INFO gate dxf_export -> FAILED
+2026-10-03 10:00:32,341 INFO gate entity_extraction -> FAILED
+2026-10-03 10:00:32,355 INFO gate text_extraction -> FAILED
+2026-10-03 10:00:32,370 INFO gate pdf_output -> FAILED
+2026-10-03 10:00:33,834 INFO gate json_validation -> FAILED
+2026-10-03 10:00:33,863 INFO gate cross_format_consistency -> FAILED
+2026-10-03 10:00:33,879 INFO gate final_ai_package -> FAILED
+2026-10-03 10:00:33,915 INFO === done: PROJECT REQUIRES REVIEW
+2026-10-03 10:00:58,569 INFO === run P3478f3955b root=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project out=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT version=0.1.0+p1
+2026-10-03 10:00:58,748 INFO gate project_discovery -> REQUIRES_REVIEW
+2026-10-03 10:01:04,810 INFO gate autocad_environment -> VERIFIED
+2026-10-03 10:01:33,954 INFO gate xref_resolution -> INCOMPLETE
+2026-10-03 10:02:02,742 INFO gate dxf_export -> INCOMPLETE
+2026-10-03 10:02:02,756 INFO gate entity_extraction -> INCOMPLETE
+2026-10-03 10:02:02,769 INFO gate text_extraction -> INCOMPLETE
+2026-10-03 10:02:44,746 INFO gate pdf_output -> INCOMPLETE
+2026-10-03 10:03:11,154 INFO gate json_validation -> VERIFIED
+2026-10-03 10:03:22,523 INFO gate cross_format_consistency -> FAILED
+2026-10-03 10:03:22,547 INFO gate final_ai_package -> REQUIRES_REVIEW
+2026-10-03 10:03:22,623 INFO === done: PROJECT REQUIRES REVIEW
+2026-10-03 10:04:08,060 INFO === run P3478f3955b root=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project out=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT version=0.1.0+p1
+2026-10-03 10:04:08,238 INFO gate project_discovery -> REQUIRES_REVIEW
+2026-10-03 10:04:14,434 INFO gate autocad_environment -> VERIFIED
+2026-10-03 10:04:16,807 INFO gate xref_resolution -> INCOMPLETE
+2026-10-03 10:04:45,048 INFO gate dxf_export -> INCOMPLETE
+2026-10-03 10:04:45,061 INFO gate entity_extraction -> INCOMPLETE
+2026-10-03 10:04:45,075 INFO gate text_extraction -> INCOMPLETE
+2026-10-03 10:04:56,075 INFO gate pdf_output -> INCOMPLETE
+2026-10-03 10:05:19,822 INFO gate json_validation -> VERIFIED
+2026-10-03 10:05:30,562 INFO gate cross_format_consistency -> INCOMPLETE
+2026-10-03 10:05:30,580 INFO gate final_ai_package -> REQUIRES_REVIEW
+2026-10-03 10:05:30,651 INFO === done: PROJECT REQUIRES REVIEW
+2026-10-03 10:10:53,549 INFO === run P3478f3955b root=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project out=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT version=0.1.0+p1
+2026-10-03 10:10:53,725 INFO gate project_discovery -> REQUIRES_REVIEW
+2026-10-03 10:10:59,949 INFO gate autocad_environment -> VERIFIED
+2026-10-03 10:11:02,137 INFO gate xref_resolution -> INCOMPLETE
+2026-10-03 10:11:29,074 INFO gate dxf_export -> INCOMPLETE
+2026-10-03 10:11:29,090 INFO gate entity_extraction -> INCOMPLETE
+2026-10-03 10:11:29,103 INFO gate text_extraction -> INCOMPLETE
+2026-10-03 10:11:58,464 INFO gate pdf_output -> INCOMPLETE
+2026-10-03 10:12:20,238 INFO gate json_validation -> VERIFIED
+2026-10-03 10:12:30,905 INFO gate cross_format_consistency -> INCOMPLETE
+2026-10-03 10:12:30,941 INFO gate final_ai_package -> REQUIRES_REVIEW
+2026-10-03 10:12:31,013 INFO === done: PROJECT REQUIRES REVIEW
+2026-10-03 10:12:48,200 INFO === run P3478f3955b root=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project out=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT version=0.1.0+p1
+2026-10-03 10:12:48,369 INFO gate project_discovery -> REQUIRES_REVIEW
+2026-10-03 10:12:54,382 INFO gate autocad_environment -> VERIFIED
+2026-10-03 10:12:56,893 INFO gate xref_resolution -> INCOMPLETE
+2026-10-03 10:13:24,086 INFO gate dxf_export -> INCOMPLETE
+2026-10-03 10:13:24,101 INFO gate entity_extraction -> INCOMPLETE
+2026-10-03 10:13:24,115 INFO gate text_extraction -> INCOMPLETE
+2026-10-03 10:13:54,160 INFO gate pdf_output -> INCOMPLETE
+2026-10-03 10:14:18,325 INFO gate json_validation -> VERIFIED
+2026-10-03 10:14:18,863 INFO === run P3478f3955b root=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project out=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT version=0.1.0+p1
+2026-10-03 10:14:18,931 INFO gate project_discovery -> REQUIRES_REVIEW
+2026-10-03 10:14:24,878 INFO gate autocad_environment -> VERIFIED
+2026-10-03 10:14:27,113 INFO gate xref_resolution -> INCOMPLETE
+2026-10-03 10:14:31,253 INFO gate cross_format_consistency -> INCOMPLETE
+2026-10-03 10:14:31,289 INFO gate final_ai_package -> REQUIRES_REVIEW
+2026-10-03 10:14:31,370 INFO === done: PROJECT REQUIRES REVIEW
+2026-10-03 10:14:52,483 INFO === run P3478f3955b root=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project out=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT version=0.1.0+p1
+2026-10-03 10:14:52,528 INFO gate project_discovery -> REQUIRES_REVIEW
+2026-10-03 10:14:55,384 INFO gate dxf_export -> INCOMPLETE
+2026-10-03 10:14:55,397 INFO gate entity_extraction -> INCOMPLETE
+2026-10-03 10:14:55,410 INFO gate text_extraction -> INCOMPLETE
+2026-10-03 10:14:58,714 INFO gate autocad_environment -> VERIFIED
+2026-10-03 10:15:01,198 INFO gate xref_resolution -> INCOMPLETE
+2026-10-03 10:15:28,801 INFO gate pdf_output -> INCOMPLETE
+2026-10-03 10:15:34,084 INFO gate dxf_export -> INCOMPLETE
+2026-10-03 10:15:34,099 INFO gate entity_extraction -> INCOMPLETE
+2026-10-03 10:15:34,115 INFO gate text_extraction -> INCOMPLETE
+2026-10-03 10:15:55,426 INFO gate json_validation -> VERIFIED
+2026-10-03 10:16:06,465 INFO gate pdf_output -> INCOMPLETE
+2026-10-03 10:16:08,646 INFO gate cross_format_consistency -> INCOMPLETE
+2026-10-03 10:16:08,665 INFO gate final_ai_package -> REQUIRES_REVIEW
+2026-10-03 10:16:08,735 INFO === done: PROJECT REQUIRES REVIEW
+2026-10-03 10:16:30,137 INFO gate json_validation -> VERIFIED
+2026-10-03 10:16:41,666 INFO gate cross_format_consistency -> INCOMPLETE
+2026-10-03 10:16:41,705 INFO gate final_ai_package -> REQUIRES_REVIEW
+2026-10-03 10:16:41,778 INFO === done: PROJECT REQUIRES REVIEW
+2026-10-03 10:32:09,377 INFO === run P3478f3955b root=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project out=D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project_AI_PROJECT version=0.1.0+p1
+2026-10-03 10:32:09,453 INFO gate project_discovery -> REQUIRES_REVIEW
+2026-10-03 10:32:18,649 INFO gate autocad_environment -> VERIFIED
+2026-10-03 10:32:22,714 INFO gate xref_resolution -> INCOMPLETE
+2026-10-03 10:33:06,484 INFO gate dxf_export -> INCOMPLETE
+2026-10-03 10:33:06,501 INFO gate entity_extraction -> INCOMPLETE
+2026-10-03 10:33:06,517 INFO gate text_extraction -> INCOMPLETE
+2026-10-03 10:33:47,070 INFO gate pdf_output -> INCOMPLETE
+2026-10-03 10:34:19,673 INFO gate json_validation -> VERIFIED
+2026-10-03 10:34:34,861 INFO gate cross_format_consistency -> INCOMPLETE
+2026-10-03 10:34:34,882 INFO gate final_ai_package -> REQUIRES_REVIEW
+2026-10-03 10:34:34,965 INFO === done: PROJECT REQUIRES REVIEW

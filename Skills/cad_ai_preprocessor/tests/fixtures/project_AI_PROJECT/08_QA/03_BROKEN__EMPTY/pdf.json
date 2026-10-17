@@ -1,0 +1,22 @@
+{
+ "stage": "pdf",
+ "status": "VERIFIED",
+ "checks": [
+  {
+   "name": "layout_Model_accounted",
+   "status": "VERIFIED",
+   "expected": "PDF or explicit reason",
+   "found": "MODEL_EMPTY: model space contains no entities; nothing to plot",
+   "detail": ""
+  },
+  {
+   "name": "layout_Layout1_accounted",
+   "status": "VERIFIED",
+   "expected": "PDF or explicit reason",
+   "found": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot",
+   "detail": ""
+  }
+ ],
+ "findings": [],
+ "metrics": {}
+}

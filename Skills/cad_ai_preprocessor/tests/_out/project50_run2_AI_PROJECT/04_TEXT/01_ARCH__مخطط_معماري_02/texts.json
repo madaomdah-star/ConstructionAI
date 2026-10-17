@@ -1,0 +1,121 @@
+{
+ "schema_version": "1.0",
+ "kind": "texts",
+ "drawing_id": "F350b0dfe1af0",
+ "text_count": 4,
+ "text_quality_score": 1.0,
+ "texts": [
+  {
+   "id": "F350b0dfe1af0:T:31",
+   "raw_text": "جدار خرساني مسلح",
+   "clean_text": "جدار خرساني مسلح",
+   "entity_type": "TEXT",
+   "scripts": [
+    "arabic"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F350b0dfe1af0",
+    "drawing": "01_ARCH\\مخطط_معماري_02.dwg",
+    "handle": "31",
+    "layer": "A-NOTE-AR",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": "ARABIC_TTF",
+   "height": 30.0,
+   "insert": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scope": "layout"
+  },
+  {
+   "id": "F350b0dfe1af0:T:32",
+   "raw_text": "خط التصريف الرئيسي\\Pقطر ٢٥٠ مم\\PLevel -2.50",
+   "clean_text": "خط التصريف الرئيسي\nقطر ٢٥٠ مم\nLevel -2.50",
+   "entity_type": "MTEXT",
+   "scripts": [
+    "arabic",
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F350b0dfe1af0",
+    "drawing": "01_ARCH\\مخطط_معماري_02.dwg",
+    "handle": "32",
+    "layer": "A-NOTE-AR",
+    "layout": "Model",
+    "block": null
+   },
+   "style": "ARABIC_TTF",
+   "height": 30.0,
+   "insert": [
+    0.0,
+    -100.0,
+    0.0
+   ],
+   "scope": "layout"
+  },
+  {
+   "id": "F350b0dfe1af0:T:33",
+   "raw_text": "ENGLISH NOTE MIXED عربي",
+   "clean_text": "ENGLISH NOTE MIXED عربي",
+   "entity_type": "TEXT",
+   "scripts": [
+    "arabic",
+    "latin"
+   ],
+   "issues": [],
+   "source": {
+    "drawing_id": "F350b0dfe1af0",
+    "drawing": "01_ARCH\\مخطط_معماري_02.dwg",
+    "handle": "33",
+    "layer": "A-NOTE-AR",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": "ARABIC_TTF",
+   "height": 20.0,
+   "insert": [
+    0.0,
+    -250.0,
+    0.0
+   ],
+   "scope": "layout"
+  },
+  {
+   "id": "F350b0dfe1af0:T:34",
+   "raw_text": "",
+   "clean_text": "",
+   "entity_type": "TEXT",
+   "scripts": [],
+   "issues": [
+    {
+     "code": "EMPTY_TEXT",
+     "detail": "text object contains no visible characters"
+    }
+   ],
+   "source": {
+    "drawing_id": "F350b0dfe1af0",
+    "drawing": "01_ARCH\\مخطط_معماري_02.dwg",
+    "handle": "34",
+    "layer": "A-NOTE-AR",
+    "layout": "Model",
+    "block": null
+   },
+   "tag": null,
+   "style": null,
+   "height": 20.0,
+   "insert": [
+    0.0,
+    -300.0,
+    0.0
+   ],
+   "scope": "layout"
+  }
+ ]
+}

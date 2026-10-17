@@ -1,0 +1,224 @@
+{
+ "stage": "dxf_export",
+ "status": "VERIFIED_WITH_WARNINGS",
+ "checks": [
+  {
+   "name": "dxf_exists",
+   "status": "VERIFIED",
+   "expected": "file exists",
+   "found": true,
+   "detail": ""
+  },
+  {
+   "name": "dxf_size",
+   "status": "VERIFIED",
+   "expected": ">= 2048 bytes",
+   "found": 79661,
+   "detail": ""
+  },
+  {
+   "name": "dxf_ascii",
+   "status": "VERIFIED",
+   "expected": "ASCII DXF",
+   "found": "ASCII",
+   "detail": ""
+  },
+  {
+   "name": "dxf_sections",
+   "status": "VERIFIED",
+   "expected": [
+    "HEADER",
+    "TABLES",
+    "BLOCKS",
+    "ENTITIES",
+    "OBJECTS"
+   ],
+   "found": [
+    "HEADER",
+    "CLASSES",
+    "TABLES",
+    "BLOCKS",
+    "ENTITIES",
+    "OBJECTS",
+    "ACDSDATA"
+   ],
+   "detail": ""
+  },
+  {
+   "name": "dxf_parse",
+   "status": "VERIFIED",
+   "expected": "strict parse",
+   "found": "ok",
+   "detail": ""
+  },
+  {
+   "name": "units_insunits",
+   "status": "VERIFIED",
+   "expected": 4,
+   "found": 4,
+   "detail": ""
+  },
+  {
+   "name": "layer_names",
+   "status": "VERIFIED",
+   "expected": 4,
+   "found": 4,
+   "detail": ""
+  },
+  {
+   "name": "layer_properties",
+   "status": "VERIFIED",
+   "expected": "identical",
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "entity_handles",
+   "status": "VERIFIED",
+   "expected": 1,
+   "found": 1,
+   "detail": ""
+  },
+  {
+   "name": "entity_types",
+   "status": "VERIFIED",
+   "expected": "identical per handle",
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "entity_layout_membership",
+   "status": "VERIFIED",
+   "expected": "identical per handle",
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "entity_layers",
+   "status": "VERIFIED",
+   "expected": "identical per handle",
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "model_space_counts",
+   "status": "VERIFIED",
+   "expected": {
+    "CIRCLE": 1
+   },
+   "found": {
+    "CIRCLE": 1
+   },
+   "detail": ""
+  },
+  {
+   "name": "layouts",
+   "status": "VERIFIED",
+   "expected": 2,
+   "found": 2,
+   "detail": ""
+  },
+  {
+   "name": "block_names",
+   "status": "VERIFIED",
+   "expected": 1,
+   "found": 1,
+   "detail": ""
+  },
+  {
+   "name": "block_contents",
+   "status": "VERIFIED",
+   "expected": "identical entity counts",
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "xref_paths",
+   "status": "VERIFIED",
+   "expected": "identical",
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "text_values",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "attribute_values",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  },
+  {
+   "name": "extents",
+   "status": "VERIFIED",
+   "expected": {
+    "min": [
+     -50.0,
+     -50.0,
+     0.0
+    ],
+    "max": [
+     50.0,
+     50.0,
+     0.0
+    ]
+   },
+   "found": {
+    "min": [
+     -50.0,
+     -50.0,
+     0.0
+    ],
+    "max": [
+     50.0,
+     50.0,
+     0.0
+    ]
+   },
+   "detail": ""
+  }
+ ],
+ "findings": [
+  {
+   "stage": "dxf_export",
+   "severity": "WARNING",
+   "code": "DXF_CIRCULAR_XREF_DROPPED",
+   "message": "AutoCAD broke a circular XREF (circ_a) when opening 04_CIRCULAR\\CIRC_B.dwg; the DXF does not contain that attachment.",
+   "expected": "all XREF attachments present in DXF",
+   "found": "1 XREF insert(s) omitted: ['33']",
+   "why_it_matters": "tools reading only the DXF will not see this reference; the relationship is preserved in xref_graph.json from the DWG itself",
+   "affected": {
+    "drawing": "04_CIRCULAR\\CIRC_B.dwg",
+    "dxf": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\_out\\project50_run2_AI_PROJECT\\01_DXF\\04_CIRCULAR__CIRC_B.dxf",
+    "handles": [
+     "33"
+    ]
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": true,
+   "technical": null
+  }
+ ],
+ "metrics": {
+  "explained_differences": [
+   "33: INSERT of circular XREF broken by AutoCAD; omitted from DXF",
+   "CIRC_A: circular XREF definition dropped by AutoCAD DXFOUT"
+  ],
+  "dwg_entities": 2,
+  "dxf_entities": 1,
+  "dwg_layers": 4,
+  "dxf_layers": 4,
+  "dwg_layouts": 2,
+  "dxf_layouts": 2,
+  "dwg_texts": 0,
+  "dxf_texts": 0,
+  "dwg_blocks": 1,
+  "dxf_blocks": 1
+ }
+}

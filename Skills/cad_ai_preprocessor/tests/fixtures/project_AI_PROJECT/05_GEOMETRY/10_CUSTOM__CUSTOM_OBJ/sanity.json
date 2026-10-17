@@ -1,0 +1,19 @@
+{
+ "counts": {},
+ "items": {},
+ "unsupported": [
+  {
+   "status": "UNSUPPORTED_OBJECT",
+   "object_class": "ACME_CUSTOM_WALL",
+   "class_info": null,
+   "handle": "FFFF0",
+   "layer": "S-WALL",
+   "layout": "Model",
+   "block": null,
+   "bbox": null,
+   "proxy_graphics": "no proxy graphics available",
+   "reason": "object class has no interpreter in this software (custom/third-party/proxy object)",
+   "drawing": "10_CUSTOM\\CUSTOM_OBJ.dxf"
+  }
+ ]
+}

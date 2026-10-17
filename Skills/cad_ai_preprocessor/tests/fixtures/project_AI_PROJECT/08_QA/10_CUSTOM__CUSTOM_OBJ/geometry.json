@@ -1,0 +1,52 @@
+{
+ "stage": "geometry",
+ "status": "REQUIRES_REVIEW",
+ "checks": [
+  {
+   "name": "all_layout_entities_extracted",
+   "status": "VERIFIED",
+   "expected": 2,
+   "found": 2,
+   "detail": ""
+  },
+  {
+   "name": "geometry_errors",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  }
+ ],
+ "findings": [
+  {
+   "stage": "geometry",
+   "severity": "WARNING",
+   "code": "UNSUPPORTED_OBJECT",
+   "message": "ACME_CUSTOM_WALL object (handle FFFF0) on layer S-WALL cannot be fully interpreted.",
+   "expected": "an interpretable CAD object",
+   "found": "object class has no interpreter in this software (custom/third-party/proxy object)",
+   "why_it_matters": "its geometry/meaning is not available to the AI; only its existence, layer and location (if known) are recorded",
+   "affected": {
+    "drawing": "10_CUSTOM\\CUSTOM_OBJ.dxf",
+    "handle": "FFFF0",
+    "layer": "S-WALL",
+    "class": "ACME_CUSTOM_WALL"
+   },
+   "auto_resolvable": false,
+   "requires_review": true,
+   "affects_ai_reliability": true,
+   "technical": null
+  }
+ ],
+ "metrics": {
+  "layout_entities": 2,
+  "block_definition_entities": 0,
+  "type_counts": {
+   "LINE": 1,
+   "ACME_CUSTOM_WALL": 1
+  },
+  "texts": 0,
+  "unsupported": 1,
+  "sanity_counts": {}
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "stage": "xref",
+ "status": "FAILED",
+ "checks": [
+  {
+   "name": "xref_analysed",
+   "status": "FAILED",
+   "expected": "probe data",
+   "found": "missing",
+   "detail": ""
+  }
+ ],
+ "findings": [],
+ "metrics": {}
+}

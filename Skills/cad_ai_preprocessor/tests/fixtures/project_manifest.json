@@ -1,0 +1,317 @@
+{
+  "project": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project",
+  "results": {
+    "01_ARCH/SIMPLE.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 1.95
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {
+          "LWPOLYLINE": 2,
+          "LINE": 4,
+          "INSERT": 2,
+          "DIMENSION": 1,
+          "MTEXT": 1,
+          "TEXT": 1,
+          "HATCH": 1,
+          "RAY": 1,
+          "XLINE": 1,
+          "3DFACE": 1,
+          "POINT": 1,
+          "SPLINE": 1,
+          "ELLIPSE": 1,
+          "ARC": 1,
+          "CIRCLE": 1
+        },
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "01_ARCH/ARABIC.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 1.74
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {
+          "LINE": 1,
+          "TEXT": 3,
+          "MTEXT": 1
+        },
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "01_ARCH/MULTILAYOUT.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 1.81
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {
+          "TEXT": 1,
+          "LINE": 2
+        },
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "02_XREF/GRID.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 1.65
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {
+          "LINE": 8,
+          "CIRCLE": 5,
+          "TEXT": 5
+        },
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "02_XREF/DOORS.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 1.74
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {
+          "INSERT": 3
+        },
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "05_UNITS/INCH.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 1.76
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {
+          "TEXT": 1,
+          "LWPOLYLINE": 1
+        },
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "05_UNITS/UNITLESS.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 1.74
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {
+          "TEXT": 1,
+          "LWPOLYLINE": 1
+        },
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "03_BROKEN/EMPTY.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 1.77
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {},
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "07_TEXT/MISSING_SHX.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 1.77
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {
+          "TEXT": 2
+        },
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "08_LARGE/LARGE.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 3.08
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {
+          "CIRCLE": 5000,
+          "TEXT": 15000,
+          "LINE": 100000
+        },
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "09_SHEETS/S-201_RevA.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 1.83
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {
+          "TEXT": 2,
+          "LINE": 1,
+          "LWPOLYLINE": 1
+        },
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "09_SHEETS/S-201_RevB.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 1.8
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {
+          "TEXT": 2,
+          "LINE": 1,
+          "LWPOLYLINE": 1
+        },
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "09_SHEETS/S-201_RevC.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 1.81
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {
+          "TEXT": 2,
+          "LINE": 1,
+          "LWPOLYLINE": 1
+        },
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "06_DUPES/a/PLAN.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 1.84
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {
+          "LINE": 8,
+          "CIRCLE": 5,
+          "TEXT": 5
+        },
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "06_DUPES/b/PLAN.dwg": {
+      "convert": {
+        "run_ok": true,
+        "error": null,
+        "elapsed_s": 1.79
+      },
+      "verify": {
+        "probe_ok": true,
+        "error": null,
+        "model_counts": {
+          "INSERT": 3
+        },
+        "mismatches": {}
+      },
+      "verified": true
+    },
+    "02_XREF/MID.dwg": {
+      "run_ok": true,
+      "error": null,
+      "elapsed_s": 1.77
+    },
+    "02_XREF/XREF_HOST.dwg": {
+      "run_ok": true,
+      "error": null,
+      "elapsed_s": 1.82
+    },
+    "02_XREF/UNLOADED_HOST.dwg": {
+      "run_ok": true,
+      "error": null,
+      "elapsed_s": 1.93
+    },
+    "03_BROKEN/MISSING_HOST.dwg": {
+      "run_ok": true,
+      "error": null,
+      "elapsed_s": 1.81
+    },
+    "03_BROKEN/NM_MID.dwg": {
+      "run_ok": true,
+      "error": null,
+      "elapsed_s": 1.75
+    },
+    "03_BROKEN/NESTED_MISSING_HOST.dwg": {
+      "run_ok": true,
+      "error": null,
+      "elapsed_s": 1.76
+    },
+    "04_CIRCULAR/CIRC_A.dwg": {
+      "run_ok": true,
+      "error": null,
+      "elapsed_s": 1.81
+    },
+    "04_CIRCULAR/CIRC_B.dwg": {
+      "run_ok": true,
+      "error": null,
+      "elapsed_s": 1.85
+    },
+    "10_CUSTOM/CUSTOM_OBJ.dxf": {
+      "written": true
+    }
+  }
+}

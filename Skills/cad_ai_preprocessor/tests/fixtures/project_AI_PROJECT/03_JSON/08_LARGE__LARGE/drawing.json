@@ -1,0 +1,1043 @@
+{
+ "schema_version": "1.0",
+ "kind": "drawing",
+ "drawing_id": "Fe815e3e5601b",
+ "source": {
+  "rel_path": "08_LARGE\\LARGE.dwg",
+  "full_path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\08_LARGE\\LARGE.dwg",
+  "sha256": "f7172c426b6ba2e73ffaaac3efc106e99a75a10b7bedd6987c788b1df0879dd3",
+  "modified_utc": 1791009452.0,
+  "selected_by_user": true,
+  "added_as_xref_dependency": false,
+  "authoritative_reader": "AutoCAD 2027 Core Console (AutoLISP probe, read-only)"
+ },
+ "status": "VERIFIED",
+ "stage_status": {
+  "dwg_probe": "VERIFIED",
+  "xref": "VERIFIED",
+  "dxf_export": "VERIFIED",
+  "geometry": "VERIFIED",
+  "text": "VERIFIED",
+  "pdf": "VERIFIED",
+  "json": "VERIFIED"
+ },
+ "cad_fact": {
+  "header": {
+   "DWGNAME": "LARGE.dwg",
+   "DWGPREFIX": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project\\08_LARGE\\",
+   "ACADVER": "26.0",
+   "INSUNITS": "4",
+   "MEASUREMENT": "1",
+   "LUNITS": "2",
+   "LUPREC": "4",
+   "AUNITS": "0",
+   "INSBASE": "0,0,0",
+   "EXTMIN": "-212.2856676830584,-488.0838746890709,0",
+   "EXTMAX": "504742.4410729494,304851.3900183807,0",
+   "LIMMIN": "0,0,0",
+   "LIMMAX": "420,297,0",
+   "DIMSCALE": "1",
+   "DIMLFAC": "1",
+   "LTSCALE": "1",
+   "DWGCODEPAGE": "ANSI_1252",
+   "TDCREATE": "2458532.237326389",
+   "TDUPDATE": "2461317.401064815",
+   "PROXYGRAPHICS": "1",
+   "PSTYLEMODE": "1",
+   "TILEMODE": "1",
+   "CANNOSCALE": "1:1",
+   "CANNOSCALEVALUE": "1",
+   "XLOADCTL": "2",
+   "MIRRTEXT": "1",
+   "FONTALT": "simplex.shx",
+   "PDMODE": "0"
+  },
+  "layers": [
+   {
+    "name": "0",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "27",
+    "true_color": null
+   },
+   {
+    "name": "Defpoints",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": false,
+    "handle": "28",
+    "true_color": null
+   },
+   {
+    "name": "L-PLANT",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "2F",
+    "true_color": null
+   },
+   {
+    "name": "C-ROAD",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "30",
+    "true_color": null
+   },
+   {
+    "name": "E-LIGHT",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "31",
+    "true_color": null
+   },
+   {
+    "name": "D-DRAIN",
+    "color": 7,
+    "is_off": false,
+    "linetype": "Continuous",
+    "lineweight": -3,
+    "is_frozen": false,
+    "is_locked": false,
+    "flags": 0,
+    "plot": true,
+    "handle": "32",
+    "true_color": null
+   }
+  ],
+  "text_styles": [
+   {
+    "name": "Standard",
+    "font": "txt",
+    "bigfont": "",
+    "flags": 0,
+    "height": 0.0,
+    "handle": "29"
+   }
+  ],
+  "layouts": [
+   {
+    "name": "Layout1",
+    "tab_order": 1,
+    "handle": "1E",
+    "device": "HP LaserJet 1020",
+    "paper": "A3",
+    "style_sheet": "",
+    "paper_w": 420.0,
+    "paper_h": 297.0,
+    "paper_units": 1,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     7.5,
+     20.0,
+     7.5,
+     20.0
+    ],
+    "is_model": false
+   },
+   {
+    "name": "Model",
+    "tab_order": 0,
+    "handle": "1A",
+    "device": "HP LaserJet 1020",
+    "paper": "A3",
+    "style_sheet": "",
+    "paper_w": 420.0,
+    "paper_h": 297.0,
+    "paper_units": 1,
+    "rotation": 0,
+    "plot_type": 5,
+    "margins": [
+     7.5,
+     20.0,
+     7.5,
+     20.0
+    ],
+    "is_model": true
+   }
+  ],
+  "blocks": [],
+  "entity_counts_by_layout": {
+   "Layout1": {},
+   "Model": {
+    "LINE": 100000,
+    "TEXT": 15000,
+    "CIRCLE": 5000
+   }
+  },
+  "xref_definitions": []
+ },
+ "derived": {
+  "extraction_stats": {
+   "layout_entities": 120000,
+   "block_definition_entities": 0,
+   "type_counts": {
+    "LINE": 100000,
+    "TEXT": 15000,
+    "CIRCLE": 5000
+   },
+   "texts": 15000,
+   "unsupported": 0,
+   "sanity_counts": {}
+  },
+  "model_content_core_bbox": [
+   [
+    -212.28566768305825,
+    -488.0838746890709
+   ],
+   [
+    504742.4410729494,
+    304851.3900183807
+   ]
+  ],
+  "dxf": {
+   "size_bytes": 22797989,
+   "ascii": true,
+   "sections": [
+    "HEADER",
+    "CLASSES",
+    "TABLES",
+    "BLOCKS",
+    "ENTITIES",
+    "OBJECTS",
+    "ACDSDATA"
+   ],
+   "recovered": false,
+   "audit_errors": [],
+   "version": "AC1032"
+  },
+  "text_quality": {
+   "text_quality_score": 1.0,
+   "score_definition": "texts without encoding/garbling problems / all texts (empty texts reported separately)",
+   "text_count": 15000,
+   "problem_texts": 0,
+   "empty_texts": 0,
+   "missing_fonts": {},
+   "autocad_font_substitutions": [],
+   "styles": [
+    {
+     "style": "Standard",
+     "font": "txt",
+     "bigfont": "",
+     "font_found": "C:\\Program Files\\Autodesk\\AutoCAD 2027\\Fonts\\txt.shx",
+     "bigfont_found": null,
+     "missing": []
+    }
+   ],
+   "styles_in_use": {
+    "Standard": 15000
+   }
+  }
+ },
+ "ai_inference": {
+  "title_block": {
+   "source_kind": null,
+   "fields": {
+    "project": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "drawing_number": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "drawing_title": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "revision": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "date": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "discipline": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "scale": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "status": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "designer": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "checker": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "approver": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "consultant": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "contractor": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    },
+    "client": {
+     "value": null,
+     "reason": "no title-block attribute or labelled text found",
+     "kind": null,
+     "source": null
+    }
+   },
+   "status_flags": []
+  },
+  "classification": {
+   "kind": "AI_INFERENCE",
+   "disciplines": [
+    {
+     "category": "LANDSCAPE",
+     "confidence": 0.3333,
+     "evidence": [
+      "layer 'L-PLANT' (40000 entities): layer prefix 'L-' (NCS/AIA discipline designator)",
+      "layer 'L-PLANT' (40000 entities): layer name matches /\\bPLANT/"
+     ]
+    },
+    {
+     "category": "CIVIL",
+     "confidence": 0.2083,
+     "evidence": [
+      "layer 'C-ROAD' (25000 entities): layer prefix 'C-' (NCS/AIA discipline designator)",
+      "layer 'C-ROAD' (25000 entities): layer name matches /\\bROAD/"
+     ]
+    },
+    {
+     "category": "DRAINAGE",
+     "confidence": 0.2083,
+     "evidence": [
+      "layer 'D-DRAIN' (25000 entities): layer prefix 'D-' (NCS/AIA discipline designator)",
+      "layer 'D-DRAIN' (25000 entities): layer name matches /\\bDRAIN/"
+     ]
+    },
+    {
+     "category": "ELECTRICAL",
+     "confidence": 0.125,
+     "evidence": [
+      "layer 'E-LIGHT' (30000 entities): layer prefix 'E-' (NCS/AIA discipline designator)"
+     ]
+    },
+    {
+     "category": "LIGHTING",
+     "confidence": 0.125,
+     "evidence": [
+      "layer 'E-LIGHT' (30000 entities): layer name matches /\\bLIGHT/"
+     ]
+    }
+   ],
+   "confidence_definition": "category evidence weight / total evidence weight; weights: title block 5.0, file name 2.0, layer 1.0 x entity share, text 0.5 x min(hits,10)/10",
+   "layer_classification": {
+    "0": [],
+    "Defpoints": [],
+    "L-PLANT": [
+     {
+      "category": "LANDSCAPE",
+      "evidence": "layer prefix 'L-' (NCS/AIA discipline designator)"
+     },
+     {
+      "category": "LANDSCAPE",
+      "evidence": "layer name matches /\\bPLANT/"
+     }
+    ],
+    "C-ROAD": [
+     {
+      "category": "CIVIL",
+      "evidence": "layer prefix 'C-' (NCS/AIA discipline designator)"
+     },
+     {
+      "category": "CIVIL",
+      "evidence": "layer name matches /\\bROAD/"
+     }
+    ],
+    "E-LIGHT": [
+     {
+      "category": "ELECTRICAL",
+      "evidence": "layer prefix 'E-' (NCS/AIA discipline designator)"
+     },
+     {
+      "category": "LIGHTING",
+      "evidence": "layer name matches /\\bLIGHT/"
+     }
+    ],
+    "D-DRAIN": [
+     {
+      "category": "DRAINAGE",
+      "evidence": "layer prefix 'D-' (NCS/AIA discipline designator)"
+     },
+     {
+      "category": "DRAINAGE",
+      "evidence": "layer name matches /\\bDRAIN/"
+     }
+    ]
+   },
+   "note": "inference only - not an engineering fact"
+  },
+  "rule": "AI_INFERENCE values are never CAD facts; check evidence before use"
+ },
+ "units": {
+  "unit": "mm",
+  "confidence": 1.0,
+  "method": "INSUNITS",
+  "evidence": [
+   "INSUNITS=4",
+   "MEASUREMENT=1"
+  ],
+  "evidence_detail": [
+   {
+    "source": "insunits",
+    "unit": "mm",
+    "detail": "INSUNITS=4"
+   },
+   {
+    "source": "measurement",
+    "system": "metric",
+    "detail": "MEASUREMENT=1"
+   }
+  ],
+  "conflicts": [],
+  "confidence_definition": "agreeing evidence sources / evidence sources that state a unit",
+  "metres_per_unit": 0.001
+ },
+ "chunks": [
+  {
+   "chunk_id": "Model__C-ROAD__001",
+   "file": "chunks/Model__C-ROAD__001.json",
+   "layout": "Model",
+   "layer": "C-ROAD",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 5000
+   },
+   "bbox": [
+    29.4957379265437,
+    15.66030602848656,
+    0.0,
+    103364.0241605435,
+    304015.8853849133,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__C-ROAD__002",
+   "file": "chunks/Model__C-ROAD__002.json",
+   "layout": "Model",
+   "layer": "C-ROAD",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 5000
+   },
+   "bbox": [
+    98551.0941124283,
+    83.53307213034844,
+    0.0,
+    202831.766384097,
+    304666.2007734453,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__C-ROAD__003",
+   "file": "chunks/Model__C-ROAD__003.json",
+   "layout": "Model",
+   "layer": "C-ROAD",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 5000
+   },
+   "bbox": [
+    198404.6337302901,
+    25.2931378445953,
+    0.0,
+    305744.9231978218,
+    304354.6500469058,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__C-ROAD__004",
+   "file": "chunks/Model__C-ROAD__004.json",
+   "layout": "Model",
+   "layer": "C-ROAD",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 5000
+   },
+   "bbox": [
+    301036.2772019777,
+    15.84500259639299,
+    0.0,
+    405567.3759706787,
+    304034.3526191099,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__C-ROAD__005",
+   "file": "chunks/Model__C-ROAD__005.json",
+   "layout": "Model",
+   "layer": "C-ROAD",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 5000
+   },
+   "bbox": [
+    400890.2680877288,
+    39.25176236244666,
+    0.0,
+    504388.6737826266,
+    304679.178969107,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__D-DRAIN__001",
+   "file": "chunks/Model__D-DRAIN__001.json",
+   "layout": "Model",
+   "layer": "D-DRAIN",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 5000
+   },
+   "bbox": [
+    25.63475665207093,
+    81.22143003657102,
+    0.0,
+    103363.2395485462,
+    304456.1448115016,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__D-DRAIN__002",
+   "file": "chunks/Model__D-DRAIN__002.json",
+   "layout": "Model",
+   "layer": "D-DRAIN",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 5000
+   },
+   "bbox": [
+    98831.51998258909,
+    9.040486956379821,
+    0.0,
+    202745.8031106565,
+    304056.1246691412,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__D-DRAIN__003",
+   "file": "chunks/Model__D-DRAIN__003.json",
+   "layout": "Model",
+   "layer": "D-DRAIN",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 5000
+   },
+   "bbox": [
+    198426.4559131688,
+    17.54223772233443,
+    0.0,
+    301826.4501986203,
+    304851.3900183807,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__D-DRAIN__004",
+   "file": "chunks/Model__D-DRAIN__004.json",
+   "layout": "Model",
+   "layer": "D-DRAIN",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 5000
+   },
+   "bbox": [
+    297256.9754019762,
+    380.0764635942144,
+    0.0,
+    400002.474377811,
+    303970.3376290902,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__D-DRAIN__005",
+   "file": "chunks/Model__D-DRAIN__005.json",
+   "layout": "Model",
+   "layer": "D-DRAIN",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 5000
+   },
+   "bbox": [
+    395662.6172291597,
+    152.7232356917984,
+    0.0,
+    504742.4410729494,
+    304312.4800471936,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__E-LIGHT__001",
+   "file": "chunks/Model__E-LIGHT__001.json",
+   "layout": "Model",
+   "layer": "E-LIGHT",
+   "entity_count": 5000,
+   "type_counts": {
+    "CIRCLE": 811,
+    "LINE": 4189
+   },
+   "bbox": [
+    -212.28566768305825,
+    79.58870925416363,
+    0.0,
+    84608.82500998389,
+    303965.8945205561,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__E-LIGHT__002",
+   "file": "chunks/Model__E-LIGHT__002.json",
+   "layout": "Model",
+   "layer": "E-LIGHT",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 4164,
+    "CIRCLE": 836
+   },
+   "bbox": [
+    80626.23719179526,
+    3.6894824041334573,
+    0.0,
+    170967.362370806,
+    304221.0386638109,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__E-LIGHT__003",
+   "file": "chunks/Model__E-LIGHT__003.json",
+   "layout": "Model",
+   "layer": "E-LIGHT",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 4117,
+    "CIRCLE": 883
+   },
+   "bbox": [
+    166365.1126632745,
+    23.51858216119718,
+    0.0,
+    253455.8962708661,
+    304496.5206330488,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__E-LIGHT__004",
+   "file": "chunks/Model__E-LIGHT__004.json",
+   "layout": "Model",
+   "layer": "E-LIGHT",
+   "entity_count": 5000,
+   "type_counts": {
+    "CIRCLE": 806,
+    "LINE": 4194
+   },
+   "bbox": [
+    248809.0598626441,
+    27.87357666874657,
+    0.0,
+    336240.7170532776,
+    304239.1805300577,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__E-LIGHT__005",
+   "file": "chunks/Model__E-LIGHT__005.json",
+   "layout": "Model",
+   "layer": "E-LIGHT",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 4188,
+    "CIRCLE": 812
+   },
+   "bbox": [
+    331985.0988659876,
+    91.19730140471779,
+    0.0,
+    420596.9505294876,
+    304592.3859394048,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__E-LIGHT__006",
+   "file": "chunks/Model__E-LIGHT__006.json",
+   "layout": "Model",
+   "layer": "E-LIGHT",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 4148,
+    "CIRCLE": 852
+   },
+   "bbox": [
+    416377.8090283377,
+    -488.0838746890709,
+    0.0,
+    504615.7000890394,
+    303877.2007872494,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__L-PLANT__001",
+   "file": "chunks/Model__L-PLANT__001.json",
+   "layout": "Model",
+   "layer": "L-PLANT",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 3120,
+    "TEXT": 1880
+   },
+   "bbox": [
+    8.40077222141744,
+    10.71353187132029,
+    0.0,
+    65290.6703070478,
+    303918.0880780954,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__L-PLANT__002",
+   "file": "chunks/Model__L-PLANT__002.json",
+   "layout": "Model",
+   "layer": "L-PLANT",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 3124,
+    "TEXT": 1876
+   },
+   "bbox": [
+    60890.80604523212,
+    -19.411191860272538,
+    0.0,
+    128311.2998620491,
+    304678.5512193729,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__L-PLANT__003",
+   "file": "chunks/Model__L-PLANT__003.json",
+   "layout": "Model",
+   "layer": "L-PLANT",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 3086,
+    "TEXT": 1914
+   },
+   "bbox": [
+    123882.7359081399,
+    -58.52526456014765,
+    0.0,
+    191351.8113692443,
+    304601.0070711749,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__L-PLANT__004",
+   "file": "chunks/Model__L-PLANT__004.json",
+   "layout": "Model",
+   "layer": "L-PLANT",
+   "entity_count": 5000,
+   "type_counts": {
+    "TEXT": 1880,
+    "LINE": 3120
+   },
+   "bbox": [
+    186632.5784878145,
+    -16.672123214043353,
+    0.0,
+    253963.8853217601,
+    303614.5640675366,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__L-PLANT__005",
+   "file": "chunks/Model__L-PLANT__005.json",
+   "layout": "Model",
+   "layer": "L-PLANT",
+   "entity_count": 5000,
+   "type_counts": {
+    "TEXT": 1870,
+    "LINE": 3130
+   },
+   "bbox": [
+    249675.5551795147,
+    266.4834901117706,
+    0.0,
+    317308.323151842,
+    304204.299550659,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__L-PLANT__006",
+   "file": "chunks/Model__L-PLANT__006.json",
+   "layout": "Model",
+   "layer": "L-PLANT",
+   "entity_count": 5000,
+   "type_counts": {
+    "TEXT": 1915,
+    "LINE": 3085
+   },
+   "bbox": [
+    312717.5174865952,
+    15.24612410842563,
+    0.0,
+    378935.3698449467,
+    303939.5196149979,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__L-PLANT__007",
+   "file": "chunks/Model__L-PLANT__007.json",
+   "layout": "Model",
+   "layer": "L-PLANT",
+   "entity_count": 5000,
+   "type_counts": {
+    "TEXT": 1828,
+    "LINE": 3172
+   },
+   "bbox": [
+    374500.4136695513,
+    -68.47749552338703,
+    0.0,
+    441379.2411892472,
+    303450.2807284914,
+    0.0
+   ]
+  },
+  {
+   "chunk_id": "Model__L-PLANT__008",
+   "file": "chunks/Model__L-PLANT__008.json",
+   "layout": "Model",
+   "layer": "L-PLANT",
+   "entity_count": 5000,
+   "type_counts": {
+    "LINE": 3163,
+    "TEXT": 1837
+   },
+   "bbox": [
+    436837.0319583063,
+    4.829217450530443,
+    0.0,
+    504674.5135442478,
+    303591.5754809785,
+    0.0
+   ]
+  }
+ ],
+ "outputs": {
+  "dxf": "01_DXF\\08_LARGE__LARGE.dxf",
+  "texts": "04_TEXT/08_LARGE__LARGE/texts.json",
+  "quantities": "05_GEOMETRY/08_LARGE__LARGE/quantities.json",
+  "spatial_index": "07_SPATIAL_INDEX/08_LARGE__LARGE",
+  "pdf": [
+   {
+    "layout": "Model",
+    "plan": {
+     "index": 0,
+     "layout": "Model",
+     "is_model": true,
+     "plot": true,
+     "skip_reason": null,
+     "media": "ISO full bleed A1 (841.00 x 594.00 MM)",
+     "orientation": "L",
+     "area": "E",
+     "scale": "F",
+     "offset": "C",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [
+      "Model space has no paper size of its own: plotted to extents, fit to ISO A1 (landscape by extents aspect)",
+      "no plot style table (colours preserved for visual QA)"
+     ],
+     "warnings": [],
+     "expected_page_mm": [
+      841.0,
+      594.0
+     ],
+     "out_name": "L00_Model",
+     "window": null
+    },
+    "plotted": true,
+    "isolated_retry": false,
+    "status": "VERIFIED",
+    "pdf": "02_PDF\\08_LARGE__LARGE\\08_LARGE__LARGE__L00_Model.pdf",
+    "validation": {
+     "path": "D:\\kharafinational\\cad_ai_preprocessor\\tests\\fixtures\\project_AI_PROJECT\\02_PDF\\08_LARGE__LARGE\\08_LARGE__LARGE__L00_Model.pdf",
+     "exists": true,
+     "opens": true,
+     "checks": [
+      {
+       "name": "page_count",
+       "ok": true,
+       "expected": 1,
+       "found": 1
+      },
+      {
+       "name": "page_1_size",
+       "ok": true,
+       "expected": [
+        841.0,
+        594.0
+       ],
+       "found": [
+        841.02,
+        594.08
+       ]
+      },
+      {
+       "name": "page_1_non_empty",
+       "ok": true
+      }
+     ],
+     "suspicious": [],
+     "status": "VERIFIED",
+     "size_bytes": 6608483,
+     "page_count": 1,
+     "pages": [
+      {
+       "page": 1,
+       "width_mm": 841.02,
+       "height_mm": 594.08,
+       "ink_ratio": 0.517758,
+       "vector_paths": 213000,
+       "text_words": 0,
+       "images": 0,
+       "page_size_ok": true
+      }
+     ]
+    },
+    "preview": {
+     "png": "09_PREVIEWS\\08_LARGE__LARGE\\model.png",
+     "width_px": 2000,
+     "height_px": 1413
+    }
+   },
+   {
+    "layout": "Layout1",
+    "plan": {
+     "index": 1,
+     "layout": "Layout1",
+     "is_model": false,
+     "plot": false,
+     "skip_reason": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot",
+     "media": null,
+     "orientation": "L",
+     "area": "L",
+     "scale": "1:1",
+     "offset": "0,0",
+     "style_table": ".",
+     "lineweights": true,
+     "reasons": [],
+     "warnings": [],
+     "expected_page_mm": null,
+     "out_name": "L01_Layout1",
+     "window": null
+    },
+    "plotted": false,
+    "isolated_retry": false,
+    "status": "NOT_PLOTTED",
+    "reason": "LAYOUT_EMPTY: layout 'Layout1' contains no entities besides its paper-space viewport; nothing to plot"
+   }
+  ],
+  "qa_dir": "08_QA/08_LARGE__LARGE"
+ },
+ "completeness": {
+  "geometry_extraction": 1.0,
+  "text_extraction": 1.0,
+  "layer_extraction": 1.0,
+  "block_extraction": 1.0,
+  "xref_extraction": 1.0,
+  "layout_extraction": 1.0,
+  "unsupported_entities": 0,
+  "overall": 1.0,
+  "note": "percentages describe extraction coverage only; the drawing status (VERIFIED) is decided by the quality gates - e.g. a missing XREF makes a drawing INCOMPLETE regardless of percentage"
+ },
+ "findings": []
+}

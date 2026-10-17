@@ -1,0 +1,32 @@
+Redirect stdout (file: C:\Users\Hamdy\AppData\Local\Temp\accc350162).
+AcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto
+AutoCAD Core Engine Console - Copyright 2026 Autodesk, Inc.  All rights reserved. (X.60.0.0)
+
+Execution Path:
+C:\Program Files\Autodesk\AutoCAD 2027\accoreconsole.exe
+Current Directory: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\_build\cc\S-201_RevA_conv
+
+Version Number: X.60.0.0 (UNICODE)
+LogFilePath has been set to the working folder.
+CoreHeartBeat
+Regenerating model.
+
+**** System Variable Changed ****
+3 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command:
+Command:
+
+Command:
+Command: FILEDIA
+
+Enter new value for FILEDIA <0>: 0
+
+Command: SAVEAS
+
+Current file format: AutoCAD 2018 Drawing
+Enter file format [R14(LT98&LT97)/2000(LT2000)/2004(LT2004)/2007(LT2007)/2010(LT2010)/2013(LT2013)/2018(LT2018)/Standards/DXF/Template] <2018>: 2018
+Save drawing as <D:\kharafinational\cad_ai_preprocessor\tests\fixtures\_build\src\S-201_RevA.dwg>: D:\kharafinational\cad_ai_preprocessor\tests\fixtures\project\09_SHEETS\S-201_RevA.dwg
+

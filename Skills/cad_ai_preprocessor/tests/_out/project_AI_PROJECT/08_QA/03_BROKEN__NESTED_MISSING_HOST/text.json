@@ -1,0 +1,22 @@
+{
+ "stage": "text",
+ "status": "VERIFIED",
+ "checks": [
+  {
+   "name": "text_count_vs_dwg",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": "TEXT/MTEXT/ATTDEF/DIMENSION/MULTILEADER + ATTRIB in layouts"
+  },
+  {
+   "name": "text_quality",
+   "status": "VERIFIED",
+   "expected": "no garbled/unreadable text",
+   "found": "0 problem text(s)",
+   "detail": ""
+  }
+ ],
+ "findings": [],
+ "metrics": {}
+}

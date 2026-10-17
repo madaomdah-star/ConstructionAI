@@ -1,0 +1,15 @@
+{
+ "stage": "pdf",
+ "status": "FAILED",
+ "checks": [
+  {
+   "name": "prerequisite",
+   "status": "FAILED",
+   "expected": "DXF facts",
+   "found": "missing",
+   "detail": ""
+  }
+ ],
+ "findings": [],
+ "metrics": {}
+}

@@ -1,0 +1,64 @@
+{
+ "samples": [
+  {
+   "role": "simple",
+   "drawing": "03_BROKEN\\NESTED_MISSING_HOST.dwg",
+   "status": "VERIFIED",
+   "entities_compared": 1,
+   "texts_compared": 0,
+   "attributes_compared": 0,
+   "geometry_spot_checks": 1,
+   "problems": []
+  },
+  {
+   "role": "complex",
+   "drawing": "01_ARCH\\SIMPLE.dwg",
+   "status": "VERIFIED",
+   "entities_compared": 20,
+   "texts_compared": 3,
+   "attributes_compared": 2,
+   "geometry_spot_checks": 13,
+   "problems": []
+  },
+  {
+   "role": "with_xrefs",
+   "drawing": "02_XREF\\UNLOADED_HOST.dwg",
+   "status": "VERIFIED",
+   "entities_compared": 4,
+   "texts_compared": 0,
+   "attributes_compared": 0,
+   "geometry_spot_checks": 4,
+   "problems": []
+  },
+  {
+   "role": "many_layouts",
+   "drawing": "01_ARCH\\MULTILAYOUT.dwg",
+   "status": "VERIFIED",
+   "entities_compared": 15,
+   "texts_compared": 4,
+   "attributes_compared": 33,
+   "geometry_spot_checks": 9,
+   "problems": []
+  },
+  {
+   "role": "arabic_text",
+   "drawing": "01_ARCH\\ARABIC.dwg",
+   "status": "VERIFIED",
+   "entities_compared": 5,
+   "texts_compared": 4,
+   "attributes_compared": 0,
+   "geometry_spot_checks": 5,
+   "problems": []
+  },
+  {
+   "role": "large",
+   "drawing": "08_LARGE\\LARGE.dwg",
+   "status": "VERIFIED",
+   "entities_compared": 120000,
+   "texts_compared": 15000,
+   "attributes_compared": 0,
+   "geometry_spot_checks": 200,
+   "problems": []
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "stage": "geometry",
+ "status": "VERIFIED_WITH_WARNINGS",
+ "checks": [
+  {
+   "name": "all_layout_entities_extracted",
+   "status": "VERIFIED",
+   "expected": 20,
+   "found": 20,
+   "detail": ""
+  },
+  {
+   "name": "geometry_errors",
+   "status": "VERIFIED",
+   "expected": 0,
+   "found": 0,
+   "detail": ""
+  }
+ ],
+ "findings": [
+  {
+   "stage": "geometry",
+   "severity": "WARNING",
+   "code": "GEOMETRY_ZERO_LENGTH",
+   "message": "1 case(s) of zero-length geometry in 01_ARCH\\FIFTY.dwg.",
+   "expected": "valid geometry",
+   "found": "handles ['61']",
+   "why_it_matters": "geometry is reported as-is (never repaired); lengths, areas and extents involving these entities need human judgement",
+   "affected": {
+    "drawing": "01_ARCH\\FIFTY.dwg",
+    "handles": [
+     "61"
+    ]
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": true,
+   "technical": null
+  },
+  {
+   "stage": "geometry",
+   "severity": "WARNING",
+   "code": "GEOMETRY_ZERO_AREA_CLOSED",
+   "message": "1 case(s) of closed outline with zero area in 01_ARCH\\FIFTY.dwg.",
+   "expected": "valid geometry",
+   "found": "handles ['63']",
+   "why_it_matters": "geometry is reported as-is (never repaired); lengths, areas and extents involving these entities need human judgement",
+   "affected": {
+    "drawing": "01_ARCH\\FIFTY.dwg",
+    "handles": [
+     "63"
+    ]
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": true,
+   "technical": null
+  },
+  {
+   "stage": "geometry",
+   "severity": "WARNING",
+   "code": "GEOMETRY_SELF_INTERSECTION",
+   "message": "1 case(s) of self-intersecting outline in 01_ARCH\\FIFTY.dwg.",
+   "expected": "valid geometry",
+   "found": "handles ['63']",
+   "why_it_matters": "geometry is reported as-is (never repaired); lengths, areas and extents involving these entities need human judgement",
+   "affected": {
+    "drawing": "01_ARCH\\FIFTY.dwg",
+    "handles": [
+     "63"
+    ]
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": true,
+   "technical": null
+  },
+  {
+   "stage": "geometry",
+   "severity": "WARNING",
+   "code": "GEOMETRY_DISTANT_ENTITY",
+   "message": "1 case(s) of entity far away from the main drawing area (stretches extents) in 01_ARCH\\FIFTY.dwg.",
+   "expected": "valid geometry",
+   "found": "handles ['62']",
+   "why_it_matters": "geometry is reported as-is (never repaired); lengths, areas and extents involving these entities need human judgement",
+   "affected": {
+    "drawing": "01_ARCH\\FIFTY.dwg",
+    "handles": [
+     "62"
+    ]
+   },
+   "auto_resolvable": false,
+   "requires_review": false,
+   "affects_ai_reliability": true,
+   "technical": null
+  }
+ ],
+ "metrics": {
+  "layout_entities": 20,
+  "block_definition_entities": 3,
+  "type_counts": {
+   "LINE": 4,
+   "LWPOLYLINE": 2,
+   "CIRCLE": 2,
+   "ARC": 1,
+   "ELLIPSE": 1,
+   "SPLINE": 1,
+   "POINT": 1,
+   "3DFACE": 1,
+   "XLINE": 1,
+   "RAY": 1,
+   "HATCH": 1,
+   "TEXT": 1,
+   "MTEXT": 1,
+   "DIMENSION": 1,
+   "INSERT": 2,
+   "SOLID": 1,
+   "ATTDEF": 1
+  },
+  "texts": 6,
+  "unsupported": 0,
+  "sanity_counts": {
+   "INFINITE_CONSTRUCTION_LINE": 2,
+   "ZERO_LENGTH": 1,
+   "ZERO_AREA_CLOSED": 1,
+   "SELF_INTERSECTION": 1,
+   "DISTANT_ENTITY": 1
+  }
+ }
+}
